@@ -1,6 +1,95 @@
 {
   "records": [
     {
+      "date": "2026-11-24",
+      "date_display": "11月24日",
+      "weekday": "周二",
+      "news_count": 5,
+      "news": [
+        {
+          "title": "国内推出首个智能座舱 AI 分级评价体系，共分为 C1 到 C5 五级",
+          "url": "https://www.geekfan.net/news/1120311588/",
+          "site_name": "极客范",
+          "publish_date": "2026-11-20",
+          "tags": [
+            "中汽中心",
+            "座舱AI",
+            "分级标准",
+            "语音交互",
+            "主动服务",
+            "评测体系"
+          ],
+          "summary": "【事件概述】中汽中心基于《汽车座舱交互 AI 能力分级测试方法》团体标准，推出国内首个智能座舱 AI 能力分级评价体系，将座舱 AI 划分为 C1 至 C5 五个等级。该体系试图把过去各家车企自说自话的语音交互、主动服务、智能陪伴等能力，转化为可量化、可横向对比的测试标尺，覆盖从基础命令执行到多模态主动服务的递进能力。目前该体系属于行业测评标尺而非强制准入，车企可自愿参与对标并用于产品展示。\n\n【体验价值】对用户而言，统一分级降低了选购时的信息不对称，把模糊的“AI 很聪明”转化为可比较的等级，倒逼厂商在语音理解、主动服务等真实交互链路上做扎实，而非停留在发布会话术。\n\n【潜在槽点】分级标准若过度依赖实验室脚本场景，易与真实复杂车况脱节；C1-C5 的语义也可能被营销包装成新的参数竞赛，用户仍需警惕“高分低体验”。",
+          "summary_en": "【Event Overview】CATARC launched China's first cockpit AI capability grading system (C1–C5) based on a group standard, turning vague voice/active-service claims into a comparable benchmark. Participation is voluntary, not a mandatory access threshold.\n\n【Experience Value】A unified scale reduces purchase information asymmetry and pushes vendors toward real interaction quality rather than keynote rhetoric.\n\n【Potential Friction】Lab-scripted tests may diverge from real driving conditions, and C1–C5 could become a new spec-war marketing label."
+        },
+        {
+          "title": "AI语音助手多模态交互值得买吗？3个维度说清智能座舱真实体验+FAQ",
+          "url": "https://auto.sina.cn/2026-11-19/detail-inizhezx0353111.d.html",
+          "site_name": "新浪汽车",
+          "publish_date": "2026-11-19",
+          "tags": [
+            "多模态交互",
+            "语音助手",
+            "免唤醒",
+            "连续对话",
+            "本地协同",
+            "场景理解"
+          ],
+          "summary": "【事件概述】文章系统拆解了 AI 语音助手的多模态交互落地：融合语音、视觉与场景感知，把语音从“单轮命令执行”推进到“连续对话与场景理解”，并强调免唤醒连续对话、弱网本地协同、多入口冗余保障等工程细节。其核心创新在于交互范式的转变——语音不再是孤立入口，而是与座舱状态、用户习惯联动的连续服务流，弱网下仍能靠本地模型兜底。\n\n【体验价值】连续对话与免唤醒显著降低驾驶中的操作分心，多入口冗余让高频功能触达更短，场景理解使指令更接近自然表达，整体提升行车安全与交互流畅度。\n\n【潜在槽点】免唤醒易被环境语音误触发，连续对话的上下文边界模糊可能引发误操作；本地与云端协同的隐私边界、模型能力不一致也会造成体验割裂。",
+          "summary_en": "【Event Overview】The piece dissects multimodal voice assistant deployment: fusing voice, vision and context to move from single-turn commands to continuous, context-aware dialogue, with wake-word-free conversation, weak-network local fallback and redundant entry points.\n\n【Experience Value】Continuous dialogue reduces driving distraction, redundant entries shorten access to frequent functions, and context understanding makes commands more natural.\n\n【Potential Friction】Wake-word-free mode risks false triggers, dialogue context boundaries are fuzzy, and local/cloud capability gaps plus privacy boundaries can fragment the experience."
+        },
+        {
+          "title": "风云 A9 车载应用生态，拓展座舱多元使用场景",
+          "url": "https://www.toutiao.com/article/7710807183314797099/",
+          "site_name": "今日头条",
+          "publish_date": "2026-11-22",
+          "tags": [
+            "奇瑞",
+            "灵犀智舱",
+            "应用商店",
+            "车载生态",
+            "驻车场景",
+            "按需下载"
+          ],
+          "summary": "【事件概述】风云 A9 搭载灵犀智舱 2.0，内置开放的车载应用商店，按影音、出行、工具等场景分类适配车机使用，支持按需下载。其创新点在于把座舱从“导航+听歌”的固定功能集，扩展为可生长的应用生态，尤其强调驻车等待时的休闲场景，试图用应用商店模式延长座舱使用时长与内容消费链路。\n\n【体验价值】开放应用商店让座舱功能随需求扩展，驻车场景的影音与工具类应用填补等待时间，用户不必为低频功能预装买单，生态可生长性提升长期使用价值。\n\n【潜在槽点】车机应用适配质量参差，第三方应用可能破坏交互一致性；驻车娱乐与行车安全的场景切换若缺乏清晰边界，易造成误用与分心风险。",
+          "summary_en": "【Event Overview】Fengyun A9's Lingxi Cockpit 2.0 includes an open in-car app store with scenario-adapted apps for media, travel and tools, positioning the cockpit as a growable ecosystem and emphasizing parked-time entertainment.\n\n【Experience Value】On-demand apps extend cockpit functions without preloading low-frequency features, and parked scenarios add long-term value.\n\n【Potential Friction】Third-party app adaptation quality varies and may break interaction consistency; unclear boundaries between parked entertainment and driving safety invite misuse."
+        },
+        {
+          "title": "买纯电动汽车前别只看续航，车机系统自带的应用限制要先查清楚",
+          "url": "https://www.sohu.com/a/1103433095_122154728",
+          "site_name": "搜狐",
+          "publish_date": "2026-11-19",
+          "tags": [
+            "Android Automotive",
+            "应用商店",
+            "生态封闭",
+            "通用汽车",
+            "车机限制",
+            "选购决策"
+          ],
+          "summary": "【事件概述】文章指出部分车企（如通用）转向基于安卓深度定制的 Android Automotive 系统，它与手机投屏是两码事，更像一台独立平板——用户想装什么软件必须去车机自带应用商店下载。这一模式强化了车企对应用分发的控制权，也意味着车机生态的开放度成为购车决策中容易被忽视的关键变量，直接影响可用应用的范围与更新节奏。\n\n【体验价值】统一应用商店有利于审核与车规适配，降低恶意软件与兼容性风险，交互与权限管理更可控，长期看能保障系统稳定性与安全基线。\n\n【潜在槽点】封闭分发削弱用户选择权，热门应用缺失或更新滞后会直接拉低体验；生态锁定也让用户换车成本上升，形成隐性捆绑。",
+          "summary_en": "【Event Overview】The article notes some OEMs (e.g., GM) shifting to Android Automotive, which behaves like a standalone tablet requiring apps from the built-in store rather than phone mirroring—making ecosystem openness a hidden purchase factor.\n\n【Experience Value】A curated store improves vetting and automotive adaptation, reducing malware and compatibility risk with more controllable permissions.\n\n【Potential Friction】Closed distribution limits user choice; missing or lagging popular apps hurt experience, and ecosystem lock-in raises switching costs."
+        },
+        {
+          "title": "AR HUD抬头显示效果哪家强？3个维度说清虚实绑定与智驾联动+FAQ",
+          "url": "https://auto.sina.cn/2026-11-24/detail-inizvqte0076409.d.html",
+          "site_name": "新浪汽车",
+          "publish_date": "2026-11-24",
+          "tags": [
+            "AR-HUD",
+            "智驾联动",
+            "虚实绑定",
+            "信息层级",
+            "交互层",
+            "驾驶注意力"
+          ],
+          "summary": "【事件概述】文章从虚实绑定深度与智驾联动两个维度评估 AR-HUD，指出其正从“显示层”升级为“交互层”：不仅投射导航箭头、限速与车速，更与智驾系统联动成为交互窗口。核心创新在于信息层级克制与虚实贴合精度——显示过多反而干扰注意力，而智驾联动决定体验上限，把 HUD 从信息复读机变成驾驶决策的辅助界面。\n\n【体验价值】视线不离路面即可获取关键信息，虚实绑定提升导航直觉性，智驾联动让接管与状态提示更及时，整体降低认知负荷与分心风险。\n\n【潜在槽点】信息层级若失控易造成视觉过载；虚实贴合受路况与标定影响，抖动或错位反而增加困惑，且不同车型联动能力差异大，体验不稳定。",
+          "summary_en": "【Event Overview】The article evaluates AR-HUD on virtual-real binding depth and ADAS linkage, arguing it is upgrading from a display layer to an interaction layer—projecting navigation, speed limits and ADAS status as a decision-support interface.\n\n【Experience Value】Eyes-stay-on-road information access, intuitive navigation via spatial binding, and timely ADAS prompts reduce cognitive load and distraction.\n\n【Potential Friction】Uncontrolled information hierarchy causes visual overload; binding accuracy varies with road conditions and calibration, and cross-model linkage inconsistency undermines stability."
+        }
+      ],
+      "created_at": "2026-11-24 20:20:20"
+    },
+    {
       "date": "2026-11-19",
       "date_display": "11月19日",
       "weekday": "周四",
@@ -4281,85 +4370,6 @@
         }
       ],
       "created_at": "2026-08-08 11:40:21"
-    },
-    {
-      "date": "2026-08-07",
-      "date_display": "08月07日",
-      "weekday": "周五",
-      "news_count": 5,
-      "news": [
-        {
-          "title": "暑期汽车OTA升级大战！各家新版本看点梳理",
-          "url": "https://www.bitauto.com/article/1003112037048/",
-          "site_name": "BitAuto",
-          "publish_date": "2026-08-05",
-          "tags": [
-            "仰望",
-            "OTA",
-            "隐私保护",
-            "座舱细节"
-          ],
-          "summary": "【事件概述】2026年暑期，多家车企集中推送OTA升级，其中仰望U8针对2023款豪华版和2024款越野玩家版推出专属更新，聚焦座舱细节体验与隐私安全优化，而非性能或辅助驾驶。更新内容包括增强隐私模式、优化权限管理、细化座舱显示与交互反馈等，体现了高端车型在软件层面从“功能堆砌”向“体验精修”的转变。同期，魏牌V9X也推送全域OTA，强化安全与实用性，覆盖整车多个域控单元。此次OTA大战反映出行业竞争已从硬件参数转向软件迭代速度与精细化运营，用户可通过远程升级持续获得新功能，无需进店，显著提升车辆生命周期价值。\n\n【体验价值】从UX视角看，仰望U8的OTA聚焦隐私与细节，直接回应了用户对数据安全和个性化设置的深层需求。增强隐私模式让用户对车内数据采集有更强掌控感，细节优化则减少交互冗余，提升日常使用的顺手度。这种“润物细无声”的更新，比激进的功能添加更能培养用户忠诚度，也符合高端用户对品质感的期待。\n\n【潜在槽点】OTA虽便捷，但频繁更新可能带来学习成本，用户需适应界面或功能变化。隐私优化若设置层级过深，反而增加操作负担。此外，OTA依赖网络环境，下载失败或安装中断可能引发用户焦虑，车企需提供清晰的回滚机制和进度提示。",
-          "summary_en": "【Event Overview】During the 2026 summer, multiple automakers pushed OTA updates. Yangwang U8's update focused on cabin detail experience and privacy security, shifting from performance to refinement. Wey V9X also received full-domain OTA. This reflects industry competition moving from hardware specs to software iteration speed and operational precision. Users can get new features remotely without visiting service centers, enhancing vehicle lifecycle value.\n\n【Experience Value】From UX perspective, the privacy and detail focus addresses user needs for data control and personalization. Enhanced privacy mode gives users more control over data collection, while detail optimizations reduce interaction redundancy. Such subtle updates foster loyalty and meet premium users' expectations for quality.\n\n【Potential Friction】Frequent OTA may cause learning costs as users adapt to UI changes. Privacy settings buried deep could increase operation burden. Network dependency for downloads may cause anxiety if interrupted; clear rollback and progress indicators are needed."
-        },
-        {
-          "title": "座舱大模型横评：鸿蒙、小鹏、特斯拉，工程落地差距在哪？",
-          "url": "https://www.yoojia.com/article/9656970026339221234.html",
-          "site_name": "有驾",
-          "publish_date": "2026-08-05",
-          "tags": [
-            "华为",
-            "小鹏",
-            "特斯拉",
-            "大模型"
-          ],
-          "summary": "【事件概述】近半年，座舱大模型方案密集落地：华为鸿蒙座舱HarmonySpace 6于4月发布，特斯拉中国在7月底推送搭载豆包大模型的车机OTA，阿里千问也在特斯拉车机环境完成深度测试。小鹏自研的天玑AIOS 6.0持续迭代。该横评从工程落地角度对比各家方案，指出华为依托全栈自研和生态整合，实现多设备无缝流转；小鹏则强调端到端语音大模型，提升复杂意图理解能力；特斯拉引入豆包大模型，将控车与闲聊分离，分别由豆包和DeepSeek负责，以发挥各自优势。文章分析认为，工程落地差距主要体现在模型推理延迟、端侧部署效率、与车控系统的耦合度以及数据闭环能力上，这些直接决定了用户体验的流畅性和可靠性。\n\n【体验价值】大模型进入座舱，让语音助手从“命令执行”升级为“意图理解”，用户可用自然语言完成多步操作，如“我冷了”自动调温并关窗。多模态融合（语音+视觉）进一步降低交互门槛，提升驾驶安全性。不同方案的分工协作（如控车与闲聊分离）能优化响应速度和准确性，减少误操作，让用户感受到“更懂我”的智能体验。\n\n【潜在槽点】大模型推理可能引入延迟，尤其在弱网环境下，影响交互流畅度。多模型切换可能造成语义不一致，用户需适应不同助手的“性格”。此外，大模型依赖云端，存在隐私泄露风险，用户语音数据如何本地化处理是挑战。工程上，端侧部署受限于芯片算力，可能牺牲模型能力，导致体验打折。",
-          "summary_en": "【Event Overview】In recent months, cabin large models have been deployed rapidly: Huawei HarmonySpace 6 launched in April, Tesla China pushed Doubao-powered OTA in late July, and Alibaba Qwen tested on Tesla. XPeng's Tianji AIOS 6.0 iterates. The review compares engineering implementation, noting Huawei's ecosystem integration, XPeng's end-to-end voice model, and Tesla's separation of control and chat using Doubao and DeepSeek. Key gaps include inference latency, edge deployment efficiency, coupling with vehicle control, and data loop capability.\n\n【Experience Value】Large models upgrade voice assistants from command execution to intent understanding, enabling natural language multi-step operations. Multimodal fusion reduces interaction barriers and enhances safety. Division of labor between control and chat optimizes response speed and accuracy, making users feel the assistant is smarter.\n\n【Potential Friction】Inference latency may affect fluency, especially on weak networks. Multi-model switching could cause semantic inconsistency. Cloud dependency raises privacy concerns; local processing of voice data is a challenge. Edge deployment limited by chip compute may sacrifice model capability."
-        },
-        {
-          "title": "特斯拉正式引入豆包大模型，座舱AI短板真被补齐了？3个维度看清+FAQ",
-          "url": "https://k.sina.cn/article_7879849730_1d5acf70206801kg7g.html",
-          "site_name": "新浪",
-          "publish_date": "2026-08-03",
-          "tags": [
-            "特斯拉",
-            "豆包",
-            "DeepSeek",
-            "语音助手"
-          ],
-          "summary": "【事件概述】特斯拉中国在7月底的车机OTA中正式引入豆包大模型，用于导航设定、媒体播放操控、空调温度调节、语音查询车主手册四大类控车功能；而DeepSeek Chat则承担AI闲聊与资讯查询。这种“控车”与“聊天”分离的设计，旨在让各模型发挥所长：豆包在指令理解和车控执行上更精准，DeepSeek在开放域对话上更自然。更新后，用户可通过语音完成更复杂的控车指令，如“导航到最近充电站并调低空调”，同时享受更流畅的闲聊体验。文章从响应速度、意图识别准确率、多轮对话能力三个维度分析，认为特斯拉补齐了此前语音助手的短板，但仍有提升空间，如对模糊指令的处理和方言支持。\n\n【体验价值】从UX看，双模型分工显著提升了交互效率：控车指令响应更快、更准，减少误操作；闲聊场景更自然，增强情感连接。用户无需记忆特定命令词，可用日常语言表达需求，降低了学习成本。这种“专业分工”模式也为行业提供了新思路，即根据任务类型选择最优模型，而非单一模型包打天下。\n\n【潜在槽点】双模型切换可能带来语义割裂，用户从闲聊切到控车时，助手“性格”突变，影响连贯性。此外，豆包和DeepSeek的数据处理边界需明确，否则可能引发隐私担忧。若模型更新不同步，可能导致功能不一致。用户对“控车”和“聊天”的预期差异，也可能造成困惑，需清晰提示当前模式。",
-          "summary_en": "【Event Overview】Tesla China introduced Doubao large model in late July OTA for control functions (navigation, media, AC, manual query), while DeepSeek Chat handles casual conversation and info queries. This separation aims to leverage each model's strength: Doubao for precise command execution, DeepSeek for natural dialogue. Users can now issue complex commands like 'navigate to nearest charging station and lower AC' and enjoy smoother chat. Analysis covers response speed, intent accuracy, multi-turn capability, noting improvements but gaps in vague commands and dialect support.\n\n【Experience Value】Dual-model division boosts interaction efficiency: control commands are faster and more accurate, reducing errors; chat is more natural, enhancing emotional connection. Users don't need to memorize commands, lowering learning cost. This 'specialized division' offers a new industry approach.\n\n【Potential Friction】Switching between models may cause semantic discontinuity, affecting coherence. Data processing boundaries between Doubao and DeepSeek need clarity to avoid privacy concerns. Asynchronous model updates could cause inconsistency. Users may be confused by different 'personalities' for control vs. chat; clear mode indication is needed."
-        },
-        {
-          "title": "大模型在座舱领域的创新探讨",
-          "url": "https://www.eet-china.com/mp/a513905.html",
-          "site_name": "电子工程专辑",
-          "publish_date": "2026-08-01",
-          "tags": [
-            "吉利",
-            "阶跃星辰",
-            "语音大模型",
-            "Agent"
-          ],
-          "summary": "【事件概述】文章探讨大模型在座舱领域的创新，指出座舱助手正从“聊天机器人”进化为能理解复杂意图、主动执行任务的“超级助手”。例如，吉利银河M9搭载阶跃星辰端到端语音大模型，在2026年CES上被外国观众称为“最具活人感”的语音交互体验。该模型通过端到端训练，直接映射语音到动作，减少传统流水线的错误累积，支持多轮对话和上下文记忆，能主动推荐服务。文章还提到OpenClaw作为座舱Agent的“操作系统”，提供标准化接口，让第三方开发者能快速构建座舱应用，形成生态。这种Agent化趋势，使座舱从被动响应转向主动服务，如根据用户日程自动规划充电、推荐餐厅等。\n\n【体验价值】端到端语音大模型让交互更自然、更“像人”，减少机械感，提升用户情感满意度。主动服务能力则让座舱成为“贴心助理”，在用户未开口前就提供帮助，如低电量时自动推荐充电站。Agent操作系统降低开发门槛，丰富应用生态，用户可享受更多个性化服务，增强座舱的实用性和可玩性。\n\n【潜在槽点】主动服务若判断失误，可能打扰用户，如误推荐不感兴趣的内容，造成交互冗余。端到端模型的可解释性差，出错时难以调试，可能引发安全风险。Agent生态开放也带来安全挑战，第三方应用可能访问敏感数据，需严格权限管理。此外，过度拟人化可能让用户产生不切实际的期待，导致失望。",
-          "summary_en": "【Event Overview】The article explores large model innovation in cabins, noting assistants evolving from chatbots to 'super assistants' that understand complex intents and proactively execute tasks. Geely Galaxy M9 uses StepFun's end-to-end voice model, praised at CES 2026 for 'most human-like' interaction. The model maps speech directly to actions, reducing error accumulation, supporting multi-turn dialogue and context memory. OpenClaw is mentioned as an Agent OS, providing standardized interfaces for third-party developers to build cabin apps, fostering an ecosystem.\n\n【Experience Value】End-to-end voice models make interaction more natural and human-like, enhancing emotional satisfaction. Proactive services turn the cabin into a thoughtful assistant, e.g., recommending charging stations when battery is low. Agent OS lowers development barriers, enriching app ecosystem and personalization.\n\n【Potential Friction】Proactive services may misjudge and disturb users, causing interaction redundancy. End-to-end models lack interpretability, making debugging difficult and posing safety risks. Open ecosystem raises security concerns; third-party apps may access sensitive data, requiring strict permission management. Over-anthropomorphism may create unrealistic expectations."
-        },
-        {
-          "title": "AI语音助手多模态交互是什么？智能座舱实测4大模式，买车前看懂这3个...",
-          "url": "https://k.sina.com.cn/article_7879777156_1d5abdb8406801k2go.html",
-          "site_name": "新浪",
-          "publish_date": "2026-08-01",
-          "tags": [
-            "小度",
-            "多模态",
-            "语音助手",
-            "场景感知"
-          ],
-          "summary": "【事件概述】文章介绍AI语音助手多模态交互在智能座舱的落地，以百度“超能小度”为例，该系统于2025年11月发布，面向全系设备上线。多模态交互融合语音、视觉、空间环境感知，实现四大模式：语音+手势（如指向某处说“打开那个”）、语音+视线（如注视车窗说“关窗”）、语音+触控（如点击屏幕同时语音指令）、语音+场景（如根据车内温度自动建议调温）。实测显示，这些模式能显著提升交互效率，尤其在嘈杂环境或用户不便说话时，视觉和手势可作为补充。文章还分析了多模态交互的技术成熟度，指出视觉识别准确率、多模态融合算法是当前重点，并预测未来将更深度结合驾驶员状态监测，实现主动安全交互。\n\n【体验价值】多模态交互降低了单一语音的局限性，用户可根据场景选择最自然的交互方式，如手指+语音比纯语音更精准。视觉和空间感知让助手“看懂”环境，提供上下文相关响应，减少重复指令。这种融合提升了交互的直观性和效率，尤其对驾驶场景，减少分心，增强安全性。同时，多模态也支持无障碍使用，如语音障碍用户可用手势控制。\n\n【潜在槽点】多模态融合可能增加系统复杂度，导致误识别，如手势误判或视线追踪不准，引发错误操作。用户需学习不同模态的组合规则，增加认知负担。视觉和空间感知涉及车内摄像头，隐私风险高，用户可能担忧被监控。此外，多模态交互在极端场景（如强光、遮挡）下可靠性存疑，需冗余设计。",
-          "summary_en": "【Event Overview】The article introduces multimodal interaction for AI voice assistants in cabins, using Baidu's 'Super Xiaodu' as example. It integrates voice, vision, and spatial perception, enabling four modes: voice+gesture, voice+gaze, voice+touch, and voice+context. Tests show these modes improve efficiency, especially in noisy environments or when speaking is inconvenient. The article analyzes technical maturity, noting visual recognition accuracy and fusion algorithms as key, and predicts deeper integration with driver state monitoring.\n\n【Experience Value】Multimodal interaction reduces limitations of voice-only, allowing users to choose the most natural method, e.g., pointing+voice is more precise. Vision and spatial perception let the assistant 'see' the environment, providing context-aware responses, reducing repetition. This enhances intuitiveness and efficiency, reducing distraction and improving safety. It also supports accessibility for users with speech impairments.\n\n【Potential Friction】Multimodal fusion may increase system complexity, causing misrecognition like gesture errors or gaze tracking inaccuracies. Users need to learn combination rules, adding cognitive load. Vision and spatial perception involve in-car cameras, raising privacy concerns. Reliability in extreme conditions (bright light, occlusion) is questionable, requiring redundant design."
-        }
-      ],
-      "created_at": "2026-08-07 12:31:35"
     }
   ]
 }
