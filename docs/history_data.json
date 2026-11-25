@@ -1,6 +1,95 @@
 {
   "records": [
     {
+      "date": "2026-11-25",
+      "date_display": "11月25日",
+      "weekday": "周三",
+      "news_count": 5,
+      "news": [
+        {
+          "title": "比亚迪发布超级智能体迪迪虾，建立生态智能体开放平台支持A2A与MCP协议",
+          "url": "https://news.qq.com/rain/a/20261125A054HU00",
+          "site_name": "腾讯新闻",
+          "publish_date": "2026-11-25",
+          "tags": [
+            "比亚迪",
+            "DiLink",
+            "AI Agent",
+            "MCP协议",
+            "A2A协议",
+            "生态开放平台"
+          ],
+          "summary": "【事件概述】比亚迪正式发布超级智能体\"迪迪虾\"，其核心创新在于构建了生态智能体开放平台，同时支持A2A（Agent-to-Agent）和MCP（Model Context Protocol）两类协议。这意味着车机系统不再仅是单一语音助手的载体，而是可以接入第三方智能体生态的开放平台。迪迪虾定位为\"替用户点按烦琐操作\"的主动式智能体，能够跨应用、跨服务地完成用户意图的编排与执行，例如自动串联导航、充电、餐饮预订等多步骤任务。A2A协议使不同厂商的Agent之间可以互相通信协作，MCP协议则规范了模型与外部工具/数据源的调用接口，两者结合为车机场景下的\"智能体互联网\"奠定了协议基础。\n\n【体验价值】从UX视角看，迪迪虾将交互范式从\"用户逐条下指令\"推向\"用户表达意图、Agent自主编排\"，大幅降低了多任务场景下的操作步数与认知负荷。开放协议意味着第三方服务可以标准化接入，用户无需在多个APP间反复切换，体验连贯性显著提升。\n\n【潜在槽点】A2A/MCP协议的实际落地依赖第三方服务商的接入意愿与适配质量，生态冷启动期可能面临\"协议很美好、可用服务寥寥\"的尴尬。此外，Agent代为执行操作时的权限边界、误操作责任归属以及用户对\"被代劳\"的信任建立，都是需要跨越的门槛。",
+          "summary_en": "【Event Overview】BYD unveiled its super agent 'Didi Xia,' built on an open ecosystem platform supporting both A2A (Agent-to-Agent) and MCP (Model Context Protocol) protocols. The agent is designed to autonomously orchestrate multi-step, cross-app tasks on behalf of the user, moving the cockpit from a command-driven interface to an intent-driven agent hub. The dual-protocol approach aims to enable inter-agent collaboration and standardized tool invocation, laying groundwork for an 'agent internet' within the vehicle. \n\n【Experience Value】The paradigm shifts from step-by-step commands to intent expression with autonomous orchestration, reducing cognitive load and operation steps in multi-task scenarios. Standardized protocols enable third-party services to plug in seamlessly, improving continuity across services. \n\n【Potential Friction】Ecosystem cold-start is a real risk—protocols are only as useful as the services that adopt them. Permission boundaries, liability for agent missteps, and building user trust in delegated actions remain significant hurdles."
+        },
+        {
+          "title": "蔚来发布NOMI Intelligence 4.0，能够感知车内外环境并调用整车工具",
+          "url": "https://news.qq.com/rain/a/20261125A0CM4P00",
+          "site_name": "腾讯新闻",
+          "publish_date": "2026-11-25",
+          "tags": [
+            "蔚来",
+            "Banyan/Cedar",
+            "NOMI 4.0",
+            "多模态感知",
+            "Tool Calling",
+            "NWM 3.0"
+          ],
+          "summary": "【事件概述】蔚来在NIO IN 2026创新科技日上正式发布NOMI Intelligence 4.0，核心升级在于具备车内外环境感知能力并可调用整车工具链。与此同时，蔚来世界模型NWM 3.0将随Banyan榕、Cedar雪松、Coconut+椰子四平台的新系统版本陆续备案推送。NOMI 4.0的\"全场景情感智能\"定位意味着语音助手从被动响应升级为具备环境上下文理解的主动服务体——它能感知车外天气、路况、行人等环境信息，并结合车内乘员状态，主动调用空调、座椅、氛围灯、导航等整车工具进行场景化响应。NWM 3.0则为系统提供了更强的世界模型推理底座，支撑环境理解与决策的实时性。\n\n【体验价值】环境感知+整车工具调用的组合，使NOMI从\"你问我答\"进化为\"我懂你所需\"。情感智能的加入让交互更具温度，减少用户显式指令的负担，尤其在家庭出行场景中，主动式服务能显著提升座舱的\"伙伴感\"与使用黏性。\n\n【潜在槽点】主动服务的\"度\"极难把握——过度主动会变成打扰，感知偏差会导致误判（如误读乘员情绪触发不恰当响应）。四平台渐进适配也意味着老车主体验割裂，且环境感知涉及摄像头与传感器数据的持续采集，隐私边界需向用户清晰交代。",
+          "summary_en": "【Event Overview】NIO launched NOMI Intelligence 4.0, upgrading its voice assistant with in-cabin and external environment perception plus full-vehicle tool invocation. The NWM 3.0 world model will roll out across four platforms (Banyan, Cedar, Cedar S, Coconut+). NOMI 4.0's 'full-scenario emotional intelligence' positioning means the assistant can sense weather, road conditions, and occupant states, then proactively orchestrate vehicle functions like climate, seating, ambient lighting, and navigation. \n\n【Experience Value】The perception-plus-tool-calling combo shifts NOMI from reactive Q&A to anticipatory service. Emotional intelligence adds warmth, reducing explicit command burden—especially valuable in family scenarios, enhancing the cockpit's companion-like feel. \n\n【Potential Friction】Calibrating proactivity is extremely difficult—too much becomes intrusion, and perception errors cause mismatched responses. Staged rollout across four platforms fragments the experience for older owners, and continuous sensor data collection raises privacy boundary concerns."
+        },
+        {
+          "title": "零跑D系列OTA升级：语音交互全车随时聊",
+          "url": "https://news.yiche.com/hao/wenzhang/114825682",
+          "site_name": "易车",
+          "publish_date": "2026-11-21",
+          "tags": [
+            "零跑",
+            "Leapmotor OS",
+            "OTA",
+            "全车语音",
+            "连续对话",
+            "场景化交互"
+          ],
+          "summary": "【事件概述】零跑D系列迎来新一轮OTA升级，核心亮点是语音交互能力的大幅强化——实现\"全车随时聊\"。此次升级围绕用户真实场景展开，将\"好用、实用、爱用\"作为迭代主线。具体而言，语音系统支持全车多音区唤醒与连续对话，车内不同位置的乘员均可随时发起交互，系统能够区分音区并针对性响应。OTA还同步优化了座舱内多项功能的交互逻辑，使语音与车控的联动更加自然。零跑强调此次升级不是功能堆砌，而是从用户高频场景出发做体验打磨，例如行车中的导航调整、空调调节、媒体控制等均可通过自然语音完成，减少驾驶分心。\n\n【体验价值】全车多音区+连续对话的组合，解决了家庭出行中\"只有主驾能对话\"的痛点，后排乘客的语音需求得到尊重。连续对话减少了反复唤醒的打断感，交互节奏更接近人际沟通，对驾驶安全也有正向贡献。\n\n【潜在槽点】多音区同时说话时的声源分离与意图归属是技术难点，容易出现\"张冠李戴\"的误响应。连续对话在嘈杂环境下可能频繁误触发，且长时间开启麦克风阵列对功耗与隐私感知都是考验。此外，OTA后的语音能力提升是否覆盖老车型全系，需关注适配完整性。",
+          "summary_en": "【Event Overview】Leapmotor's D-series received an OTA update centered on 'chat-anytime, anywhere in the cabin' voice interaction. The upgrade enables multi-zone wake-up and continuous dialogue, allowing occupants in different seats to initiate interactions that the system can distinguish and respond to accordingly. The update also refines voice-to-vehicle-control linkage for high-frequency scenarios like navigation, climate, and media, aiming to reduce driver distraction through natural speech. \n\n【Experience Value】Multi-zone plus continuous dialogue solves the 'only the driver can talk' pain point, respecting rear-seat passengers' needs. Continuous dialogue reduces wake-word friction, making interaction rhythm closer to human conversation and contributing positively to driving safety. \n\n【Potential Friction】Simultaneous multi-zone speech poses source-separation and intent-attribution challenges, risking mismatched responses. Continuous dialogue may false-trigger in noisy environments, and prolonged mic-array activation raises power and privacy-perception concerns. Full backward compatibility across older models also needs verification."
+        },
+        {
+          "title": "大模型助手落地车机：端云协同与车控Tool Calling实践",
+          "url": "https://blog.csdn.net/weixin_29053577/article/details/171326772",
+          "site_name": "CSDN",
+          "publish_date": "2026-11-24",
+          "tags": [
+            "大模型",
+            "端云协同",
+            "Tool Calling",
+            "车控意图",
+            "安全白名单",
+            "流式链路"
+          ],
+          "summary": "【事件概述】该技术博客系统阐述了大模型助手在智能座舱中的工程化落地路径，聚焦三大核心：端云协同架构设计、车控意图识别与Tool Calling本地化改造、低延迟流式链路优化。在Tool Calling层面，文章详细讨论了参数归一化（将用户模糊表达映射为标准车控指令）、模糊澄清（当意图不明确时主动追问）、安全白名单（限制大模型可调用的车控功能范围以防误操作）等关键机制。端云协同方面，强调将时延敏感的车控指令在端侧闭环处理，而将语义泛化、多轮对话等重负载任务交由云端，通过流式传输降低首字延迟。文章还覆盖了多轮对话状态管理、异常降级策略等工程细节。\n\n【体验价值】端云协同+流式链路直接改善语音助手的响应速度与打断体验，首字延迟降低让交互更接近\"即时反馈\"。安全白名单机制在开放大模型能力的同时守住了车控安全的底线，参数归一化则让用户不必学习\"标准指令\"，用自然语言即可完成车控。\n\n【潜在槽点】端云协同的体验一致性依赖网络质量，弱网或隧道场景下的降级策略若不够平滑，用户会感知到明显的\"智商波动\"。安全白名单虽保障了安全，但也可能过度收窄可调用范围，导致用户觉得\"大模型还不如按键好使\"。模糊澄清若设计不当，会变成反复追问的交互冗余。",
+          "summary_en": "【Event Overview】This technical blog details the engineering path for deploying LLM assistants in cockpits, focusing on device-cloud collaboration, vehicle-control intent recognition with localized Tool Calling, and low-latency streaming optimization. Key mechanisms include parameter normalization (mapping fuzzy user expressions to standard vehicle commands), fuzzy clarification (proactive follow-up when intent is unclear), and safety whitelisting (restricting LLM-callable functions to prevent misoperation). Latency-sensitive commands close the loop on-device, while semantic generalization and multi-turn dialogue run in the cloud via streaming to reduce first-token latency. \n\n【Experience Value】Device-cloud plus streaming directly improves response speed and interruption experience, making interaction feel closer to instant feedback. Safety whitelisting preserves the bottom line of vehicle-control security while opening LLM capabilities, and parameter normalization frees users from learning 'standard commands.' \n\n【Potential Friction】Experience consistency depends on network quality—poor connectivity or tunnels can cause noticeable 'intelligence fluctuation' if degradation isn't smooth. Whitelisting may over-narrow callable scope, making the LLM feel less useful than physical buttons. Poorly designed clarification loops become repetitive interrogation."
+        },
+        {
+          "title": "AI语音助手多模态交互进化到哪一步了？150毫秒响应的真相与3类人选车",
+          "url": "https://cj.sina.com.cn/articles/view/7879923805/1d5ae185d06801rukt",
+          "site_name": "新浪财经",
+          "publish_date": "2026-11-24",
+          "tags": [
+            "多模态交互",
+            "端到端融合",
+            "150ms响应",
+            "大模型语义",
+            "驾驶安全分层",
+            "物理按键保底"
+          ],
+          "summary": "【事件概述】该报道深入拆解了AI语音助手多模态交互的最新进展，核心在于端到端融合架构替代传统\"ASR转文字→NLU理解→TTS播报\"的串联管线，将首次响应压至150毫秒级。传统串联路径每一环都有延迟与语义损耗，而端到端融合让语音、视觉、手势等多模态输入在同一模型中联合建模，减少信息在模块间的传递损失。报道还强调了驾驶安全分层设计——根据行车状态动态调整交互策略（如高速行驶时限制复杂多轮对话），以及大模型语义泛化能力让用户不必记忆固定指令。同时指出物理按键作为保底交互方式的重要性，形成\"语音为主、按键兜底\"的分层交互体系。\n\n【体验价值】150毫秒级响应将语音交互的\"等待感\"压缩到接近直觉反应，端到端融合让多模态输入（说+指+看）的协同更自然。驾驶安全分层设计体现了对真实行车场景的尊重，物理按键保底则避免了\"全语音化\"带来的极端场景风险，整体交互体系更稳健。\n\n【潜在槽点】150毫秒是理想工况下的实验室数据，真实车机在嘈杂环境、方言口音、网络波动下的表现可能大打折扣，宣传与体感落差会损害信任。端到端模型的黑箱特性使错误归因困难，出问题时难以定位是语音、语义还是车控环节。物理按键保底虽好，但部分新车型按键持续减配，\"保底\"可能名存实亡。",
+          "summary_en": "【Event Overview】This report dissects the latest advances in multimodal voice assistant interaction, centered on end-to-end fusion architecture replacing the traditional serial pipeline (ASR→NLU→TTS) to achieve ~150ms first response. End-to-end fusion jointly models voice, vision, and gesture inputs in a single model, reducing inter-module information loss. The report highlights driving-safety layered design—dynamically adjusting interaction strategy based on driving state (e.g., limiting complex multi-turn dialogue at highway speeds)—and LLM semantic generalization freeing users from memorizing fixed commands. Physical buttons are emphasized as a fallback, forming a 'voice-first, button-backup' layered interaction system. \n\n【Experience Value】150ms response compresses the 'waiting feel' to near-intuitive reaction, and end-to-end fusion makes multimodal input (speak+point+look) collaboration more natural. Safety layering respects real driving scenarios, while button fallback avoids extreme-scenario risks of 'all-voice' approaches. \n\n【Potential Friction】150ms is lab-ideal; real-world performance under noise, accents, and network fluctuation may degrade significantly, and the gap between marketing and felt experience erodes trust. End-to-end black-box models complicate error attribution. Button fallback is only as good as the buttons that remain—which are increasingly being cut."
+        }
+      ],
+      "created_at": "2026-11-25 19:06:09"
+    },
+    {
       "date": "2026-11-24",
       "date_display": "11月24日",
       "weekday": "周二",
@@ -4333,43 +4422,6 @@
         }
       ],
       "created_at": "2026-08-09 11:49:43"
-    },
-    {
-      "date": "2026-08-08",
-      "date_display": "08月08日",
-      "weekday": "周六",
-      "news_count": 2,
-      "news": [
-        {
-          "title": "比亚迪腾势Z9S预售：兼容多品牌手车互联 还首搭苹果CarPlay小窗模式",
-          "url": "https://www.sohu.com/a/1058350862_362225",
-          "site_name": "Sohu",
-          "publish_date": "2026-08-03",
-          "tags": [
-            "比亚迪",
-            "手车互联",
-            "CarPlay",
-            "多品牌兼容"
-          ],
-          "summary": "【事件概述】腾势Z9S在预售中公布了其手车互联生态的全面布局。该车型不仅实现了对华为、苹果、小米、OPPO、vivo、荣耀及三星等主流手机品牌的全覆盖，更率先搭载了苹果Apple CarPlay的“小窗模式”。这一模式打破了传统CarPlay全屏映射的局限，允许用户以悬浮小窗的形式在车机原生界面之上访问手机应用，如导航、音乐等。这意味着用户无需在车机系统和手机投屏之间进行全屏切换，即可同时使用车机原生功能（如车辆设置）和手机应用，实现了更高效、更不打断驾驶的多任务处理体验。\n\n【体验价值】“小窗模式”是手车互联交互逻辑的一次重要优化。它解决了用户在多任务场景下的切换痛点，例如在用车机导航的同时，通过小窗快速回复微信消息或切换手机音乐，减少了视线在屏幕间的跳跃，提升了驾驶专注度和操作效率。多品牌兼容则消除了用户换机时的生态壁垒，提供了普适性的无缝连接体验。\n\n【潜在槽点】小窗模式下的应用适配性可能存在问题，部分应用在小窗下显示不全或操作不便。同时，多品牌互联的深度不一，部分品牌可能仅支持基础投屏，而无法实现深度的数据互通（如日程、通话记录同步），导致宣传与体验存在落差。此外，在驾驶过程中操作小窗应用，仍需警惕分心风险。",
-          "summary_en": "【Event Overview】During the pre-sale of the Denza Z9S, its comprehensive hand-car connectivity ecosystem was unveiled. The model not only achieves full coverage for mainstream phone brands including Huawei, Apple, Xiaomi, OPPO, vivo, Honor, and Samsung, but also debuts Apple CarPlay's 'window mode'. This mode breaks the limitation of traditional full-screen CarPlay mapping, allowing users to access phone apps like navigation or music in a floating window over the car's native interface. This means users can use native car functions (e.g., vehicle settings) and phone apps simultaneously without switching between full-screen modes, enabling more efficient and less distracting multitasking.\n\n【Experience Value】'Window mode' is a significant optimization in the interaction logic of hand-car connectivity. It solves the user's pain point of switching between tasks, such as quickly replying to a WeChat message or changing music on the phone while using the car's navigation. This reduces eye movement between screens, enhancing driving focus and operational efficiency. Multi-brand compatibility removes the ecosystem barrier when users switch phones, providing a universal seamless connection experience.\n\n【Potential Friction】App adaptation under window mode may be problematic; some apps might display incorrectly or be difficult to operate in the small window. Additionally, the depth of multi-brand connectivity varies; some brands may only support basic screen mirroring without deep data interoperability (e.g., calendar, call log sync), leading to a gap between marketing claims and actual experience. Furthermore, operating window apps while driving still poses a distraction risk."
-        },
-        {
-          "title": "特斯拉接入豆包不稀奇，“沪模沪车”提速抢跑，全球首个AI原生汽车即将发布",
-          "url": "https://finance.sina.cn/stock/jdts/2026-08-02/detail-inikwuvn9905288.d.html?vt=4",
-          "site_name": "Finance",
-          "publish_date": "2026-08-02",
-          "tags": [
-            "特斯拉",
-            "豆包大模型",
-            "AI原生",
-            "驾舱一体"
-          ],
-          "summary": "【事件概述】报道指出，字节跳动旗下的豆包大模型已搭载于超过700万辆汽车，包括特斯拉。然而，目前豆包在特斯拉上的应用主要局限于座舱功能，如语音交互、信息查询等，尚不能实现车辆控制。文章引述业内人士观点，认为真正的“AI上车”需要打通智能座舱与自动驾驶，即实现“驾舱一体”。上海正在推动“沪模沪车”计划，加速本土AI大模型与汽车产业的深度融合，并预告全球首个“AI原生汽车”即将发布。该车型预计将原生集成大模型能力，实现座舱与智驾的底层贯通，让AI不仅能聊天，更能开车。\n\n【体验价值】将大模型从“语音助手”升级为“车辆控制中枢”，是交互体验的质变。用户可以用自然语言直接控制车辆，例如“把空调调低点，然后找个最近的充电站”，系统能理解复杂指令并跨域执行。这种“驾舱一体”的AI原生设计，让用户与车辆的沟通更像与一个智能副驾交流，极大降低了学习成本，提升了操作效率与驾驶安全。\n\n【潜在槽点】大模型直接控制车辆涉及极高的安全风险，模型的“幻觉”可能导致误操作。如何确保AI理解准确、执行安全，需要严格的规则约束和冗余校验机制。此外，大模型运行需要强大的算力支持，可能增加硬件成本并影响续航。用户对AI接管车辆控制的信任度建立，也是普及过程中的巨大挑战。",
-          "summary_en": "【Event Overview】The report points out that ByteDance's Doubao large model is now integrated into over 7 million vehicles, including Tesla. However, its current application in Tesla is mainly limited to cockpit functions like voice interaction and information queries, and it cannot yet control the vehicle. The article quotes industry insiders who believe that true 'AI on board' requires integrating the intelligent cockpit with autonomous driving, achieving 'cockpit-ADAS integration'. Shanghai is promoting the 'Shanghai Model, Shanghai Car' initiative to accelerate the deep integration of local AI large models with the automotive industry, and it previews the upcoming release of the world's first 'AI-native car'. This model is expected to natively integrate large model capabilities, achieving underlying connectivity between the cockpit and ADAS, enabling AI to not only chat but also drive.\n\n【Experience Value】Upgrading the large model from a 'voice assistant' to a 'vehicle control hub' represents a qualitative change in interaction experience. Users can directly control the vehicle using natural language, such as 'turn down the AC and find the nearest charging station', and the system can understand complex commands and execute them across domains. This 'cockpit-ADAS integrated' AI-native design makes communication with the vehicle feel more like talking to an intelligent co-driver, significantly lowering the learning curve, improving operational efficiency, and enhancing driving safety.\n\n【Potential Friction】Direct vehicle control by a large model involves extremely high safety risks, as the model's 'hallucinations' could lead to erroneous operations. Ensuring accurate understanding and safe execution requires strict rule constraints and redundant verification mechanisms. Furthermore, running a large model demands significant computing power, which could increase hardware costs and impact battery range. Building user trust in AI-controlled vehicle operations is also a major challenge for widespread adoption."
-        }
-      ],
-      "created_at": "2026-08-08 11:40:21"
     }
   ]
 }
