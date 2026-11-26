@@ -1,6 +1,81 @@
 {
   "records": [
     {
+      "date": "2026-11-26",
+      "date_display": "11月26日",
+      "weekday": "周四",
+      "news_count": 4,
+      "news": [
+        {
+          "title": "蔚来推出 NOMI Intelligence 4.0，Cedar 2.0.0 将于 12 月开始推送",
+          "url": "https://www.gate.com/zh/news/detail/nio-launches-nomi-intelligence-40-cedar-200-rollout-starts-december-25857115",
+          "site_name": "Gate",
+          "publish_date": "2026-11-25",
+          "tags": [
+            "蔚来",
+            "NOMI",
+            "AI大模型",
+            "情感交互",
+            "OTA",
+            "语音助手"
+          ],
+          "summary": "【事件概述】蔚来于11月25日NIO IN创新科技日正式发布NOMI Intelligence 4.0，定位为原生集成于车辆设计中的AI驱动情感智能系统。首个版本Cedar 2.0.0将于12月初提交监管审批后开始推送，而搭载Cedar S雪松与Banyan榕系统的存量车型需等到2027年第二季度才能完成适配。官方强调该系统并非简单语音助手升级，而是将AI能力深度嵌入座舱交互底层，覆盖语音理解、主动服务与情感陪伴等维度，后续还将赋能Coconut与Coconut+椰子系统。值得注意的是，官方材料未披露模型参数规模、独立评测数据及具体推送车型清单，实际落地节奏仍取决于备案结果。\n\n【体验价值】情感化AI助手将座舱交互从指令执行推向主动关怀，多轮对话与情绪感知有望显著降低驾驶中的操作分心，提升长途与拥堵场景下的陪伴感，是语音交互范式的一次实质性跃迁。\n\n【潜在槽点】存量车主需等待至2027年Q2，跨度近半年，易引发\"期货式OTA\"不满；情感计算涉及车内语音与情绪数据采集，隐私边界与数据留存策略若不透明，将放大用户信任风险。",
+          "summary_en": "【Event Overview】NIO officially launched NOMI Intelligence 4.0 at NIO IN on Nov 25, positioned as an AI-driven emotional intelligence system natively integrated into vehicle design. The first version, Cedar 2.0.0, will be submitted for regulatory approval in early December before rollout, while existing Cedar S and Banyan vehicles must wait until Q2 2027 for compatibility updates. NIO stresses this is not a mere voice assistant upgrade but deep AI embedding into the cockpit interaction layer, covering voice understanding, proactive service and emotional companionship, with future support for Coconut systems. Notably, no model parameters, independent benchmarks or specific vehicle lists were disclosed, and actual rollout depends on regulatory filing results.\n\n【Experience Value】An emotional AI assistant shifts cockpit interaction from command execution toward proactive care; multi-turn dialogue and emotion sensing can reduce driving distraction and enhance companionship on long trips and in congestion—a substantive leap in the voice interaction paradigm.\n\n【Potential Friction】Existing owners wait until Q2 2027—nearly half a year—risking \"vaporware OTA\" backlash; emotion computing involves in-cabin voice and sentiment data, and opaque privacy boundaries or retention policies will amplify trust risks."
+        },
+        {
+          "title": "国内推出首个智能座舱 AI 分级评价体系，共分为 C1 到 C5 五级",
+          "url": "https://www.geekfan.net/news/1120311588.html",
+          "site_name": "极客范",
+          "publish_date": "2026-11-20",
+          "tags": [
+            "中汽中心",
+            "座舱AI",
+            "分级标准",
+            "语音交互",
+            "主动服务",
+            "评测体系"
+          ],
+          "summary": "【事件概述】中汽中心基于《汽车座舱交互 AI 能力分级测试方法》团体标准，推出国内首个智能座舱 AI 分级评价体系，将座舱 AI 能力划分为 C1 至 C5 五个等级。该体系旨在解决此前各家车企自说自话宣传座舱 AI 能力、缺乏统一标尺的行业痛点，把用户主观感受到的语音交互、主动服务、智能陪伴等体验转化为可量化、可对比的客观指标。分级覆盖从基础语音指令响应到高阶主动服务与情感陪伴的完整能力光谱，为消费者选购、车企研发对标及第三方评测提供了共同语言。这一标准的出台标志着座舱 AI 从营销话术竞争进入规范化评价阶段，对推动交互设计向可验证的用户价值收敛具有里程碑意义。\n\n【体验价值】统一分级让用户能横向比较不同车型的座舱 AI 真实水平，减少被营销话术误导的风险，倒逼车企将资源投向可被测试验证的交互能力，而非堆砌概念。\n\n【潜在槽点】分级标准若过度依赖实验室测试场景，可能与真实用车环境的复杂语音、噪声、多任务并发脱节；C1-C5 的等级命名对普通用户缺乏直观语义，易沦为新的营销标签而非决策依据。",
+          "summary_en": "【Event Overview】CATARC, based on its group standard \"Test Methods for Automotive Cockpit Interaction AI Capability Grading,\" launched China's first cockpit AI grading system, dividing capability into five levels C1 through C5. It addresses the industry pain point of automakers making self-serving AI claims without a unified yardstick, converting subjective experiences of voice interaction, proactive service and intelligent companionship into quantifiable, comparable metrics. The grading spans the full capability spectrum from basic voice command response to advanced proactive service and emotional companionship, providing common language for consumers, R&D benchmarking and third-party evaluation. The standard marks cockpit AI moving from marketing rhetoric into standardized evaluation, a milestone for converging interaction design toward verifiable user value.\n\n【Experience Value】Unified grading lets users compare real cockpit AI levels across models, reducing misleading marketing risk and forcing automakers to invest in testable interaction capabilities rather than concept stacking.\n\n【Potential Friction】If grading relies too heavily on lab scenarios, it may diverge from real-world noise, complex speech and multitasking; C1-C5 naming lacks intuitive semantics for ordinary users and could become a new marketing label rather than a decision aid."
+        },
+        {
+          "title": "华为hicar手车互联详细安装教程，有需要的车友快去试试吧",
+          "url": "https://www.douyin.com/video/7711990408663079066",
+          "site_name": "Douyin",
+          "publish_date": "2026-11-25",
+          "tags": [
+            "华为",
+            "HiCar",
+            "手车互联",
+            "开源",
+            "比亚迪",
+            "无感连接",
+            "投屏"
+          ],
+          "summary": "【事件概述】开源社区出现OpenHC项目，使华为HiCar手车互联能力突破原厂限制，兼容适配安卓系统车机，覆盖比亚迪3.0/4.0老款车机及全品牌安卓车机。该方案支持无感互联、无需额外盒子或模块，可实现车道级导航、方控切歌，并将手机变为车机触控板以减少频繁点按车机屏幕。相关安装教程在抖音、B站等平台广泛传播，单条视频获3.9万点赞，反映出存量车主对手机-车机深度融合的强烈需求。其核心价值在于以软件方式激活原车隐藏能力，让老车型获得接近新势力的互联体验，同时规避了硬件改装成本。\n\n【体验价值】无感连接与手机充当触控板显著降低上车操作步骤，方控切歌与车道级导航将高频功能映射到物理按键与手机生态，减少驾驶中视线离开路面的时间，体验流畅度接近原生。\n\n【潜在槽点】开源方案缺乏官方质保与安全审计，签名与权限机制可能引入稳定性与隐私风险；安装门槛对普通用户偏高，教程碎片化，且车机系统升级后存在失效与兼容性回退的隐患。",
+          "summary_en": "【Event Overview】The open-source OpenHC project enables Huawei HiCar phone-vehicle connectivity beyond OEM limits, compatible with Android-based head units including BYD 3.0/4.0 legacy systems and all-brand Android units. It supports seamless connection without extra dongles or modules, lane-level navigation, steering-wheel song switching, and turns the phone into a head-unit touchpad to reduce frequent screen tapping. Installation tutorials spread widely on Douyin and Bilibili, with one video garnering 39k likes, reflecting strong demand among existing owners for deep phone-vehicle integration. Its core value lies in activating hidden OEM capabilities via software, giving older models near-new-force connectivity experience while avoiding hardware retrofit costs.\n\n【Experience Value】Seamless connection and phone-as-touchpad significantly cut steps after entering the car; steering-wheel controls and lane-level navigation map high-frequency functions to physical keys and the phone ecosystem, reducing eyes-off-road time with near-native fluidity.\n\n【Potential Friction】Open-source solutions lack official warranty and security audits; signing and permission mechanisms may introduce stability and privacy risks. Installation barriers are high for ordinary users, tutorials are fragmented, and head-unit updates risk breakage and compatibility regression."
+        },
+        {
+          "title": "小鹏G6的车机系统支持哪些APP？",
+          "url": "https://cj.sina.com.cn/articles/view/7879923803/1d5ae185b06801ozvm",
+          "site_name": "新浪财经网",
+          "publish_date": "2026-11-21",
+          "tags": [
+            "小鹏",
+            "AIOS",
+            "应用商店",
+            "云游戏",
+            "腾讯云",
+            "座舱娱乐",
+            "手柄"
+          ],
+          "summary": "【事件概述】小鹏G6车机系统未公开完整第三方应用清单，但应用商店通常提供QQ音乐、高德地图等主流应用。据发布会介绍，AIOS 6.0进一步接入腾讯云游戏，配合手柄可运行《黑神话》等3A大作，将座舱娱乐从本地应用扩展至云端算力支撑的重度游戏场景。这一布局依托5G网络与云端渲染，使车机在硬件算力有限的前提下获得接近主机级的游戏体验，同时应用商店作为分发枢纽，承担影音、出行、工具类应用的按需下载与车载适配。其意义在于把座舱从导航听歌工具转变为驻车与充电等待时段的多元娱乐空间，应用生态的开放度与云游戏接入成为差异化竞争点。\n\n【体验价值】云游戏让用户在充电或驻车等待时获得主机级娱乐，手柄操作与座舱大屏结合形成沉浸式场景，应用商店按需下载降低预装冗余，提升座舱时间利用率与娱乐丰富度。\n\n【潜在槽点】云游戏高度依赖网络质量与云端算力，弱网或地下车库场景体验断崖式下降；手柄属额外配件，非标配导致体验门槛；应用商店清单不透明，用户购车前难以评估生态完整度。",
+          "summary_en": "【Event Overview】XPeng G6 does not publish a complete third-party app list, but its app store typically offers mainstream apps like QQ Music and Amap. Per launch briefings, AIOS 6.0 further integrates Tencent Cloud Gaming, enabling AAA titles such as Black Myth with a controller, extending cockpit entertainment from local apps to cloud-compute-backed hardcore gaming. Leveraging 5G and cloud rendering, the head unit achieves near-console gaming despite limited local compute, while the app store serves as distribution hub for on-demand download and in-vehicle adaptation of media, travel and utility apps. The significance lies in transforming the cockpit from a navigation-and-music tool into a multi-scenario entertainment space during parking and charging, with ecosystem openness and cloud gaming as differentiation points.\n\n【Experience Value】Cloud gaming delivers console-grade entertainment during charging or parking; controller plus large screen creates immersive scenarios, and on-demand app downloads reduce preload bloat, improving cockpit time utilization and entertainment richness.\n\n【Potential Friction】Cloud gaming depends heavily on network quality and cloud compute, with steep degradation in weak-signal or underground garage scenarios; controllers are extra accessories, raising the experience barrier; opaque app lists make pre-purchase ecosystem assessment difficult."
+        }
+      ],
+      "created_at": "2026-11-26 18:43:12"
+    },
+    {
       "date": "2026-11-25",
       "date_display": "11月25日",
       "weekday": "周三",
@@ -4385,43 +4460,6 @@
         }
       ],
       "created_at": "2026-08-10 12:03:59"
-    },
-    {
-      "date": "2026-08-09",
-      "date_display": "08月09日",
-      "weekday": "周日",
-      "news_count": 2,
-      "news": [
-        {
-          "title": "比亚迪腾势Z9S预售：兼容多品牌手车互联 还首搭苹果CarPlay小窗模式",
-          "url": "https://www.itbear.com.cn/html/2026-08/1478756.html",
-          "site_name": "ITBear",
-          "publish_date": "2026-08-03",
-          "tags": [
-            "比亚迪",
-            "腾势",
-            "手车互联",
-            "CarPlay"
-          ],
-          "summary": "【事件概述】比亚迪腾势Z9S在预售发布会上宣布，其智能座舱系统将实现对华为、苹果、小米、OPPO、vivo、荣耀及三星等主流手机品牌的全兼容深度互联。这一跨品牌手车互联方案打破了以往单一生态的壁垒，允许不同手机用户都能获得无缝的车机连接体验。更值得关注的是，腾势Z9S率先搭载了苹果Apple CarPlay的小窗模式，这改变了传统CarPlay全屏映射的交互逻辑，允许用户在车机原生界面和CarPlay应用之间进行灵活的分屏或小窗切换，提升了多任务处理的便捷性。\n\n【体验价值】跨品牌兼容解决了用户“换机不换车”或“换车不换机”的生态锁定痛点，降低了使用门槛。CarPlay小窗模式则显著提升了交互效率，用户无需在原生系统和手机映射间频繁切换，可同时查看导航和车辆信息，减少分心。\n\n【潜在槽点】多品牌兼容可能导致各生态的体验深度不一，部分功能可能仅停留在基础投屏层面。CarPlay小窗模式虽然灵活，但小窗尺寸和位置可能遮挡关键信息，且不同应用在小窗下的适配性未知，可能造成界面元素过小、操作困难等问题。",
-          "summary_en": "【Event Overview】BYD's Denza Z9S will support deep connectivity with major phone brands like Huawei, Apple, Xiaomi, OPPO, vivo, Honor, and Samsung. It also debuts Apple CarPlay's new window mode, which allows for flexible split-screen or floating window interaction between the native car system and CarPlay apps. \n\n【Experience Value】Cross-brand compatibility solves the ecosystem lock-in problem, lowering the entry barrier. The CarPlay window mode improves multitasking efficiency, allowing users to view navigation and vehicle info simultaneously without frequent switching. \n\n【Potential Friction】Multi-brand compatibility may result in inconsistent experience depth. The small window mode might obscure critical information, and app adaptation for the small window is uncertain, potentially leading to small UI elements and difficult operations."
-        },
-        {
-          "title": "五屏联动+AI大模型，2026沉浸式座舱是真香还是噱头？3个维度讲透+FAQ",
-          "url": "https://k.sina.cn/article_7879849730_1d5acf70206801kl46.html",
-          "site_name": "新浪",
-          "publish_date": "2026-08-06",
-          "tags": [
-            "蔚来",
-            "问界",
-            "理想",
-            "多屏交互"
-          ],
-          "summary": "【事件概述】文章探讨了2026年以蔚来NOMI、问界M9、理想L6为代表的“五屏联动”沉浸式座舱体验。核心观点是，屏幕数量不再是竞争核心，AI主动智能才是灵魂。文章从三个维度分析：硬件配置上，多屏+AR-HUD成为标配；交互逻辑上，强调跨屏无缝流转和语音/手势等多模态控制；AI能力上，大模型驱动的主动服务（如日程提醒、场景推荐）成为差异化关键。结论是，真正有价值的座舱是能将AI大模型落地并持续OTA进化的车型，而非单纯堆砌屏幕。\n\n【体验价值】多屏联动的正向价值在于信息分区和场景化呈现。例如，驾驶信息在仪表盘和HUD，娱乐信息在中控和副驾屏，后排屏独立控制，提升了各座位乘客的专属体验。AI大模型的加入则让座舱从被动响应走向主动服务，根据用户习惯和场景提供个性化建议。\n\n【潜在槽点】五屏联动的最大槽点是信息过载和交互冗余。过多的屏幕和动画效果可能分散驾驶员注意力，增加认知负荷。跨屏交互逻辑复杂，用户学习成本高。此外，多屏带来的功耗和发热问题，以及硬件成本最终转嫁给消费者，也是潜在争议点。",
-          "summary_en": "【Event Overview】The article discusses the 'five-screen' immersive cockpits in 2026 models like NIO NOMI, AITO M9, and Li L6. It argues that screen count is no longer the core differentiator; AI-driven proactive intelligence is. It analyzes hardware configurations, cross-screen interaction logic, and AI capabilities, concluding that valuable cockpits are those that effectively implement and continuously evolve LLMs via OTA. \n\n【Experience Value】The value of multi-screen setups lies in information zoning and scenario-based presentation, offering dedicated experiences for driver and passengers. AI integration shifts the cockpit from passive response to proactive service. \n\n【Potential Friction】The main drawback is information overload and interaction redundancy. Excessive screens and animations can distract the driver and increase cognitive load. Complex cross-screen interactions have a steep learning curve, and the associated hardware costs are passed to consumers."
-        }
-      ],
-      "created_at": "2026-08-09 11:49:43"
     }
   ]
 }
