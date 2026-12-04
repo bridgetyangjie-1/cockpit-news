@@ -1,6 +1,64 @@
 {
   "records": [
     {
+      "date": "2026-12-04",
+      "date_display": "12月04日",
+      "weekday": "周五",
+      "news_count": 3,
+      "news": [
+        {
+          "title": "全新一代鸿蒙座舱，让美好一路相伴_哔哩哔哩_bilibili",
+          "url": "https://www.bilibili.com/video/BV1HX1RzsEPt/",
+          "site_name": "Bilibili",
+          "publish_date": "2026-11-30",
+          "tags": [
+            "华为",
+            "HarmonySpace",
+            "AI大模型",
+            "云游戏",
+            "多模态感知",
+            "OTA"
+          ],
+          "summary": "【事件概述】华为发布全新一代鸿蒙座舱 HarmonySpace 6，核心主张是“你的车，第一次会思考”。该版本将车载 AI 大模型深度嵌入座舱交互链路，支持连续多轮自然语言对话与场景化主动服务；同时引入腾讯云游戏生态，奕境 X9 等车型可直接在车机端启动《黑神话》等 3A 云游戏，无需本地下载。配套的 AI 陪伴机器人 HAMOMO 哈蒙蒙作为多模态交互载体同步亮相，融合语音、视觉与情感识别，试图把座舱从“指令执行器”升级为“出行伙伴”。官方强调声学系统升级与多模态感知融合三条技术路径并行，OTA 持续迭代 AI 能力。\n\n【体验价值】从 UX 视角看，大模型驱动的连续对话显著降低了语音交互的“背指令”负担，用户可用模糊表达完成复杂车控；云游戏即点即玩则把座舱娱乐从“应用商店依赖”中解放出来，减少下载等待与存储焦虑，对长途出行场景的沉浸感提升明显。\n\n【潜在槽点】AI 陪伴机器人与情感识别带来持续麦克风、摄像头采集，隐私边界模糊；云游戏强依赖网络质量，弱网下体验断崖式下跌；多模态交互若缺乏清晰的模态优先级设计，反而增加用户“该用哪种方式”的决策成本。",
+          "summary_en": "【Event Overview】Huawei unveiled HarmonySpace 6, positioning the cockpit as a thinking partner. The system deeply integrates an in-vehicle LLM for multi-turn natural dialogue and proactive scenario services, and introduces Tencent cloud gaming so titles like Black Myth launch instantly without local downloads. The HAMOMO companion robot adds multimodal voice, vision and emotion sensing. Acoustic upgrades and multimodal fusion run in parallel, with OTA iterating AI capabilities continuously.\n\n【Experience Value】LLM-driven dialogue lowers the burden of memorizing commands, letting users accomplish complex vehicle control with fuzzy phrasing. Cloud gaming removes app-store dependency and download friction, improving immersion on long trips.\n\n【Potential Friction】Always-on microphone and camera for emotion sensing blur privacy boundaries; cloud gaming collapses on weak networks; without clear modality priority, multimodal input may increase decision cost rather than reduce it."
+        },
+        {
+          "title": "一笔跨越七年的账，蔚来用 NOMI 4.0 结清了",
+          "url": "https://news.qq.com/rain/a/20261203A0DWNI00",
+          "site_name": "腾讯新闻",
+          "publish_date": "2026-12-03",
+          "tags": [
+            "蔚来",
+            "Banyan",
+            "NOMI 4.0",
+            "NOMI Agents",
+            "多智能体",
+            "情感智能",
+            "OTA"
+          ],
+          "summary": "【事件概述】蔚来 NOMI 迎来 4.0 版本，回顾了从 2024 年 NOMI GPT 上线强化会话理解，到 7 月 NOMI Agents 多智能体框架随 Banyan 3 进入座舱的演进路径。NOMI 4.0 的核心是把多智能体架构与情感智能结合，让语音助手从单轮指令执行转向具备任务规划与上下文记忆的持续陪伴。同期蔚来科技日发布世界模型 NWM 3.0 与全场景情感智能，Banyan、Cedar、Coconut+ 四平台将于 12 月起陆续备案并全量推送，形成智驾与座舱 AI 能力的同步 OTA。\n\n【体验价值】多智能体框架让复杂任务可被拆解并行处理，用户一句“帮我安排周末出行”即可触发导航、充电、日程的协同，减少跨应用切换；情感智能与长期记忆增强了助手的“熟悉感”，提升高频用户的粘性与信任。\n\n【潜在槽点】多智能体协同的失败排查对用户是黑箱，任务中途出错时难以定位与纠正；长期记忆涉及行程、偏好等敏感数据，存储与调用边界需透明；四平台分批推送易造成版本体验割裂，老车主等待周期长。",
+          "summary_en": "【Event Overview】NIO's NOMI reaches 4.0, tracing the path from NOMI GPT's conversational upgrade in 2024 to the NOMI Agents multi-agent framework entering the cockpit with Banyan 3. Version 4.0 fuses multi-agent architecture with emotional intelligence, moving from single-turn commands to planning and contextual memory. Alongside, NWM 3.0 and full-scenario emotional intelligence roll out via OTA across four platforms from December.\n\n【Experience Value】Multi-agent decomposition lets one utterance trigger coordinated navigation, charging and scheduling, cutting app switching. Emotional intelligence and long-term memory build familiarity and trust for frequent users.\n\n【Potential Friction】Multi-agent failures are a black box, hard for users to diagnose mid-task. Long-term memory stores sensitive trip and preference data with unclear boundaries. Staged rollout across four platforms fragments experience and lengthens waits for older owners."
+        },
+        {
+          "title": "车载大模型助手首次上车：端云协同、工具调用与车控安全实践",
+          "url": "https://blog.csdn.net/weixin_28224217/article/details/171779416",
+          "site_name": "CSDN Blog",
+          "publish_date": "2026-12-02",
+          "tags": [
+            "大模型",
+            "端云协同",
+            "工具调用",
+            "车控安全",
+            "多轮对话",
+            "量产落地"
+          ],
+          "summary": "【事件概述】文章记录了车载大模型助手从演示 Demo 走向量产车的“上车首秀”。某电动车平台将大模型对话助手直接集成进车机，打通语音唤醒、连续多轮对话、车控工具调用一条完整链路。技术实现上采用端云协同推理：高频轻量意图在端侧完成以保障响应与离线可用，复杂语义与规划交由云端；工具调用层则需在车控安全约束下做权限分级与失败回滚，避免大模型“幻觉”直接触发危险车控指令。文章强调这是 AI 2.0 座舱从概念到工程化闭环的关键样本。\n\n【体验价值】连续多轮对话让用户无需反复唤醒、可像与人交谈一样逐步修正需求；工具调用把“说个大概”转化为实际车控动作，显著降低菜单层级依赖，是语音交互从“能听懂”到“能办成”的质变。\n\n【潜在槽点】端云切换的时延抖动可能造成响应忽快忽慢，破坏对话节奏；大模型幻觉在车控场景风险极高，权限分级若设计粗糙，要么过度拦截削弱实用性，要么放行危险指令；离线端侧能力缩水时用户体验落差明显。",
+          "summary_en": "【Event Overview】The article documents an in-vehicle LLM assistant's first mass-production deployment, linking wake word, multi-turn dialogue and vehicle-control tool invocation. Device-cloud collaborative inference keeps lightweight intents on-device for latency and offline availability while cloud handles complex semantics. The tool-calling layer enforces permission tiers and rollback under vehicle-control safety constraints to prevent hallucination-driven dangerous commands.\n\n【Experience Value】Multi-turn dialogue removes repeated wake-ups and lets users refine requests conversationally. Tool invocation turns fuzzy speech into real vehicle actions, cutting menu dependence—a qualitative shift from understanding to accomplishing.\n\n【Potential Friction】Device-cloud switching causes latency jitter that breaks conversational rhythm. Hallucination is high-risk in vehicle control; coarse permission tiers either over-block and hurt usability or let dangerous commands through. Degraded offline capability creates a noticeable experience cliff."
+        }
+      ],
+      "created_at": "2026-12-04 11:02:21"
+    },
+    {
       "date": "2026-12-02",
       "date_display": "12月02日",
       "weekday": "周三",
@@ -4480,43 +4538,6 @@
         }
       ],
       "created_at": "2026-08-13 12:18:58"
-    },
-    {
-      "date": "2026-08-12",
-      "date_display": "08月12日",
-      "weekday": "周三",
-      "news_count": 2,
-      "news": [
-        {
-          "title": "Automakers Are Quietly Halting Weekly OTA Updates",
-          "url": "https://www.motor1.com/news/804122/automakers-changing-ota-updates-now/",
-          "site_name": "Motor1",
-          "publish_date": "2026-08-08",
-          "tags": [
-            "OTA策略",
-            "软件迭代",
-            "用户体验",
-            "可靠性"
-          ],
-          "summary": "【事件概述】Motor1报道了汽车行业OTA策略的重大转变：车企正悄然放弃高频次的周更，转向更少但影响更深远的更新。报道指出，这种转变的核心是聚焦于更深层次的行为和可靠性改进，而非持续的信息娱乐微调。这意味着车企开始意识到，频繁的更新不仅消耗大量研发资源，还可能因引入新Bug或改变用户习惯而带来负面体验。新的策略更注重每次更新的质量和稳定性，将资源集中在解决核心问题、优化关键功能或引入重大体验变革上。\n\n【体验价值】从UX角度看，这种“少而精”的OTA策略有助于提升系统的稳定性和用户信任度。用户不再需要频繁适应界面微调或应对更新后出现的新问题，减少了学习成本和被打扰感。更稳定的系统意味着更可靠的核心功能表现，如导航、语音助手等，从而提升整体驾驶体验的满意度。\n\n【潜在槽点】这种策略的潜在风险在于，用户可能会感觉系统更新缓慢，缺乏新鲜感，尤其是在竞争对手通过高频更新快速迭代功能时。此外，如果车企对“高影响”更新的判断失误，将重大功能更新推迟过久，可能会错失市场窗口期，导致用户体验落后于时代。",
-          "summary_en": "【Event Overview】Motor1 reported a major shift in automotive OTA strategy: automakers are quietly moving away from high-frequency weekly updates towards fewer, but more impactful ones. The report indicates a focus on deeper behavioral and reliability changes rather than constant infotainment tweaks. This shift acknowledges that frequent updates consume significant resources and can harm user experience by introducing bugs or disrupting habits. The new strategy prioritizes the quality and stability of each update, concentrating resources on solving core issues or introducing major experience overhauls. \n\n【Experience Value】From a UX perspective, this 'less is more' OTA strategy helps enhance system stability and user trust. Users no longer need to frequently adapt to UI tweaks or deal with new issues post-update, reducing cognitive load and annoyance. A more stable system means more reliable performance of core functions like navigation and voice assistants, thereby improving overall satisfaction. \n\n【Potential Friction】The potential risk is that users may perceive the system as slow to evolve, lacking freshness, especially when competitors rapidly iterate features. Furthermore, if an automaker misjudges what constitutes a 'high-impact' update and delays major feature releases for too long, they may miss market windows, leaving their user experience lagging behind the times."
-        },
-        {
-          "title": "智能座舱多屏联动体验设计：让每一块屏幕各司其职的交互哲学",
-          "url": "https://www.momohmi.com/ux/momoux4971.html",
-          "site_name": "MOMOUX",
-          "publish_date": "2026-08-12",
-          "tags": [
-            "多屏交互",
-            "HMI设计",
-            "注意力分散",
-            "信息架构"
-          ],
-          "summary": "【事件概述】MOMOUX发表文章，深入探讨了智能座舱多屏联动的体验设计哲学。文章指出，随着屏幕数量增加，体验碎片化问题日益严重。其调研数据显示，驾驶员在一次操作中，视线需在2-3块屏幕间来回跳转，平均每次转移耗时0.8-1.2秒，这在高速驾驶中构成安全隐患。文章提出“让每一块屏幕各司其职”的交互哲学，主张通过明确的信息层级和功能分区，减少视觉跳跃，优化信息获取效率，而非单纯追求屏幕数量或炫技效果。\n\n【体验价值】该设计理念的核心价值在于“减负”。通过合理的功能分区（如仪表盘专注驾驶信息、中控屏负责主要交互、副驾屏提供娱乐），可以显著降低驾驶员的认知负荷和视线转移频率，提升操作效率和安全性。这种以用户注意力为核心的设计，能让多屏系统真正服务于驾驶场景，而非成为新的干扰源。\n\n【潜在槽点】“各司其职”的静态分区可能无法适应所有场景。例如，在导航时，驾驶员可能希望地图信息在仪表盘和中控屏间无缝流转，而严格的分区会阻碍这种灵活性。此外，如何定义“司其职”的边界，需要深入的用户研究和场景分析，若定义不当，反而会限制功能的自然发现和探索，增加用户的学习成本。",
-          "summary_en": "【Event Overview】MOMOUX published an article exploring the UX design philosophy of multi-screen interaction in smart cabins. It highlights the growing issue of experience fragmentation as screen count increases. Their research shows that a driver's gaze needs to jump between 2-3 screens during a single operation, with each transfer taking an average of 0.8-1.2 seconds, posing a safety risk at high speeds. The article proposes a philosophy of 'letting each screen do its own job', advocating for clear information hierarchy and functional zoning to reduce visual jumps and improve information retrieval efficiency, rather than merely pursuing screen quantity or flashy effects. \n\n【Experience Value】The core value of this design philosophy is 'reducing cognitive load'. By logically partitioning functions (e.g., instrument cluster for driving info, center console for primary interaction, passenger screen for entertainment), it can significantly reduce the driver's cognitive load and frequency of gaze shifts, enhancing operational efficiency and safety. This user-attention-centric design ensures the multi-screen system serves the driving scenario rather than becoming a new source of distraction. \n\n【Potential Friction】A static 'each does its own job' partition may not adapt to all scenarios. For instance, during navigation, a driver might want map information to seamlessly flow between the instrument cluster and the center console, but strict zoning could hinder this flexibility. Furthermore, defining the boundaries of 'its own job' requires deep user research and scenario analysis; if defined poorly, it could limit natural feature discovery and exploration, increasing the user's learning cost."
-        }
-      ],
-      "created_at": "2026-08-12 12:14:41"
     }
   ]
 }
