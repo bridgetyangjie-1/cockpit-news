@@ -1,6 +1,91 @@
 {
   "records": [
     {
+      "date": "2026-12-07",
+      "date_display": "12月07日",
+      "weekday": "周一",
+      "news_count": 5,
+      "news": [
+        {
+          "title": "岚图泰山鸿蒙座舱配大模型，语音交互真的好用？_新浪财经",
+          "url": "https://cj.sina.com.cn/articles/view/4018301426/ef8269f207201jzjf",
+          "site_name": "新浪财经",
+          "publish_date": "2026-12-06",
+          "tags": [
+            "岚图",
+            "HarmonySpace 6",
+            "多模态大模型",
+            "语音交互",
+            "座舱AI"
+          ],
+          "summary": "【事件概述】2027款岚图泰山搭载鸿蒙座舱HarmonySpace 6，首次将千亿级参数多模态大模型部署上车，语音交互从传统指令式升级为具备上下文理解与多轮对话能力的自然交互。系统可结合车内摄像头与传感器感知乘员状态，实现主动服务推荐与模糊语义解析，例如根据乘客语气调整空调温度或推荐音乐。该功能标志着座舱语音助手从\"功能执行器\"向\"场景理解者\"的范式转变，也是华为鸿蒙生态在车载场景的深度落地。\n\n【体验价值】多模态大模型显著降低语音交互的认知门槛，用户无需记忆固定指令，模糊表达即可获得精准响应，交互自然度与任务完成率大幅提升，座舱AI从\"可用\"迈向\"好用\"。\n\n【潜在槽点】千亿参数模型上车对端侧算力与功耗提出极高要求，实际响应延迟与离线可用性存疑；持续采集语音与视觉数据引发隐私合规担忧；复杂语义理解在嘈杂车内环境下的鲁棒性仍需验证。",
+          "summary_en": "【Event Overview】The 2027 Voyah Taishan debuts HarmonySpace 6 with a hundred-billion-parameter multimodal LLM onboard, upgrading voice interaction from command-based to context-aware multi-turn dialogue. The system leverages in-cabin cameras and sensors to perceive occupant states and offer proactive recommendations, marking a paradigm shift from function executor to scenario understander.\n\n【Experience Value】The multimodal LLM lowers the cognitive barrier for voice interaction—users need not memorize fixed commands, and fuzzy expressions yield accurate responses, greatly improving naturalness and task completion.\n\n【Potential Friction】On-device inference of a hundred-billion-parameter model raises serious concerns about latency, power consumption, and offline availability; continuous voice and visual data collection triggers privacy compliance risks; robustness in noisy cabin environments remains unproven."
+        },
+        {
+          "title": "马斯克确认特斯拉将引入车载投屏功能，暂不推出车载 App 应用商店_极客范",
+          "url": "https://www.geekfan.net/news/1205371553/",
+          "site_name": "极客范",
+          "publish_date": "2026-12-05",
+          "tags": [
+            "特斯拉",
+            "车载投屏",
+            "应用商店",
+            "手机互联",
+            "生态策略"
+          ],
+          "summary": "【事件概述】在特斯拉2026年度股东大会上，马斯克确认将引入车载投屏功能，支持用户将手机或笔记本电脑画面投射至中控屏，同时明确现阶段不推出车载App应用商店。特斯拉选择投屏而非自建商店的核心逻辑在于其设备装机量远不及iOS与安卓生态，难以吸引开发者为其定制应用。投屏方案以最低成本复用移动端成熟应用生态，用户可将视频、游戏、办公等场景无缝迁移至车内大屏，实质是以\"借力\"策略弥补自有软件生态的短板。\n\n【体验价值】投屏方案让用户零学习成本复用已有移动应用，规避了车载商店应用匮乏的尴尬，在停车充电等场景下大幅扩展了中控屏的娱乐与生产力用途。\n\n【潜在槽点】投屏依赖手机与网络，行车中可用性受限；不同设备协议兼容性参差，连接稳定性与画质延迟影响体验；长期看缺乏原生车载应用优化，交互仍停留在\"手机放大版\"层面。",
+          "summary_en": "【Event Overview】At Tesla's 2026 annual shareholder meeting, Musk confirmed a forthcoming in-car screen mirroring feature for phones and laptops, while explicitly ruling out a third-party app store. Tesla's rationale: its installed base is far smaller than iOS/Android ecosystems, making developer attraction difficult. Mirroring reuses mature mobile app ecosystems at minimal cost, letting users migrate video, gaming, and productivity scenarios to the central screen.\n\n【Experience Value】Mirroring lets users reuse existing mobile apps with zero learning cost, sidestepping the barren in-car app store problem and greatly expanding entertainment and productivity use cases during charging stops.\n\n【Potential Friction】Mirroring depends on phone and network availability, limiting in-motion usability; cross-device protocol compatibility varies, affecting connection stability and latency; lacking native in-car optimization, interaction remains a \"blown-up phone\" experience."
+        },
+        {
+          "title": "理想多屏联动怎么用？三屏各管一摊+手机上车接着用，3个维度说清+FAQ",
+          "url": "https://cj.sina.com.cn/articles/view/7879923182/1d5ae15ee06801jo4k",
+          "site_name": "新浪财经",
+          "publish_date": "2026-12-05",
+          "tags": [
+            "理想",
+            "多屏联动",
+            "CarPlay",
+            "HiCar",
+            "手车互联",
+            "OTA"
+          ],
+          "summary": "【事件概述】理想汽车多屏联动方案将中控屏、副驾娱乐屏与后舱娱乐屏进行角色分工，副驾与后排可独立影音互不干扰。据OTA信息，全新理想L系列、理想i9、2026款理想i6及新一代MEGA已支持Apple CarPlay、HUAWEI HiCar、ICCOA三大手机互联平台，实现手机内容上车续播。该方案的核心创新不在于屏幕数量堆叠，而在于\"谁看什么、谁听什么\"的权限与内容解耦，配合统一账号体系实现跨屏接力与场景化模式切换。\n\n【体验价值】多屏角色分工让家庭出行中驾驶、娱乐、办公互不干扰，三大手机互联平台全覆盖降低了生态绑定门槛，跨屏接力减少了内容切换的割裂感。\n\n【潜在槽点】三套互联协议并存增加系统复杂度与连接故障概率；多屏独立音频需耳机配合否则相互干扰；跨屏接力在第三方应用上的适配深度参差，实际体验一致性存疑。",
+          "summary_en": "【Event Overview】Li Auto's multi-screen linkage assigns distinct roles to the central, passenger, and rear screens, enabling independent audio/video for passengers. Per OTA info, the new L series, i9, 2026 i6, and new MEGA support Apple CarPlay, HUAWEI HiCar, and ICCOA, enabling phone-to-car content handoff. The innovation lies not in screen count but in decoupling \"who watches/listens to what,\" with unified accounts enabling cross-screen relay.\n\n【Experience Value】Role-based screen division keeps driving, entertainment, and work non-interfering during family trips; triple phone-linkage coverage lowers ecosystem lock-in; cross-screen relay reduces content-switching friction.\n\n【Potential Friction】Three coexisting connectivity protocols increase system complexity and failure probability; independent multi-screen audio requires headphones to avoid interference; third-party app adaptation depth for cross-screen relay varies, raising consistency concerns."
+        },
+        {
+          "title": "蔚来发布NWM 3.0世界模型，李斌称将探索用更少算力实现更好模型效果",
+          "url": "https://auto.news18a.com/news/storys_320807.html",
+          "site_name": "Auto News18a",
+          "publish_date": "2026-12-03",
+          "tags": [
+            "蔚来",
+            "Banyan",
+            "世界模型",
+            "OTA",
+            "端侧AI"
+          ],
+          "summary": "【事件概述】蔚来发布NWM 3.0世界模型，计划12月起在完成备案后陆续向Banyan榕、Cedar雪松、Cedar S雪松及Coconut+椰子四大智能系统全量推送。李斌强调将探索用更少算力实现更好模型效果，并采用租卡而非买卡的算力策略以优化投入产出比。NWM 3.0的核心在于以世界模型重构座舱与智驾的感知决策链路，通过端侧模型压缩与云端协同，在有限算力下提升场景理解与预测能力，使二代车机系统持续获得能力进化。\n\n【体验价值】世界模型推动座舱从规则驱动转向预测驱动，场景预判与主动服务能力提升；四大系统全量推送保障老用户\"常用常新\"，延缓硬件贬值焦虑。\n\n【潜在槽点】\"更少算力\"目标与模型效果存在天然张力，老车型端侧推理能力受限可能导致体验分层；备案与分批推送节奏不确定，用户等待预期管理困难。",
+          "summary_en": "【Event Overview】NIO unveiled the NWM 3.0 world model, rolling out from December to four smart systems—Banyan, Cedar, Cedar S, and Coconut+—after regulatory filing. Li Bin emphasized achieving better model results with less compute, adopting a GPU-rental rather than purchase strategy. NWM 3.0 reconstructs perception-decision pipelines via world modeling, using on-device compression and cloud collaboration to enhance scenario understanding under constrained compute.\n\n【Experience Value】World models shift the cockpit from rule-driven to prediction-driven, improving scenario anticipation and proactive service; full rollout across four systems ensures legacy users stay current, easing hardware depreciation anxiety.\n\n【Potential Friction】The \"less compute, better results\" goal has inherent tension; older vehicles' limited on-device inference may cause experience stratification; filing and phased rollout timing create expectation-management challenges."
+        },
+        {
+          "title": "CAMI车载机器人实测：它和普通智能语音助手到底有什么区别？",
+          "url": "https://www.sohu.com/a/1110990298_122645060",
+          "site_name": "搜狐",
+          "publish_date": "2026-12-06",
+          "tags": [
+            "CAMI",
+            "车载机器人",
+            "多任务协同",
+            "语音交互",
+            "座舱AI"
+          ],
+          "summary": "【事件概述】CAMI车载机器人经过两周实车路测，定位为\"懂车况、能多任务协同的副驾大脑\"，区别于仅执行基础指令的传统语音助手。其核心能力包括多任务并行处理、车况语义理解与主动协同，例如同时处理导航调整、空调调节与日程提醒，并根据车辆状态主动发起服务建议。实测显示响应\"丝滑且无感\"，交互从\"一问一答\"升级为\"持续伴随\"，代表了座舱AI从工具属性向伙伴属性的演进方向。\n\n【体验价值】多任务协同减少用户反复唤醒与指令排队，主动服务降低操作分心；\"无感\"响应节奏贴合驾驶场景，提升交互效率与安全感。\n\n【潜在槽点】主动服务边界模糊易造成打扰，用户对\"副驾大脑\"的信任建立需时间；多任务并行在复杂指令下可能误判优先级；机器人形态的拟人化预期管理不当易引发落差。",
+          "summary_en": "【Event Overview】CAMI in-car robot, after two weeks of real-road testing, positions itself as a \"co-pilot brain\" that understands vehicle status and handles multi-task coordination, distinct from basic command-executing voice assistants. Core capabilities include parallel task processing, vehicle-status semantic understanding, and proactive collaboration—e.g., simultaneously adjusting navigation, climate, and reminders. Testing showed \"silky and imperceptible\" responses, evolving interaction from Q&A to continuous companionship.\n\n【Experience Value】Multi-task coordination reduces repeated wake-ups and command queuing; proactive service lowers distraction; the \"imperceptible\" response rhythm suits driving scenarios, boosting efficiency and safety.\n\n【Potential Friction】Proactive service boundaries are fuzzy and may cause annoyance; trust-building for a \"co-pilot brain\" takes time; parallel tasks may misjudge priority under complex commands; anthropomorphic expectations risk disappointment."
+        }
+      ],
+      "created_at": "2026-12-07 19:19:07"
+    },
+    {
       "date": "2026-12-04",
       "date_display": "12月04日",
       "weekday": "周五",
@@ -4484,60 +4569,6 @@
         }
       ],
       "created_at": "2026-08-14 12:14:54"
-    },
-    {
-      "date": "2026-08-13",
-      "date_display": "08月13日",
-      "weekday": "周四",
-      "news_count": 3,
-      "news": [
-        {
-          "title": "奇瑞×火山引擎：东南亚首个AI大模型座舱，来了！",
-          "url": "https://news.10jqka.com.cn/20260812/c678901065.shtml",
-          "site_name": "同花顺",
-          "publish_date": "2026-08-12",
-          "tags": [
-            "奇瑞",
-            "豆包大模型",
-            "AI Agent",
-            "出海",
-            "多意图识别"
-          ],
-          "summary": "【事件概述】奇瑞旗下品牌OMODA&JAECOO与火山引擎在印尼发布东南亚地区首个具备完整AI原生能力并规模化量产的智能座舱方案。该方案搭载豆包大模型与Agentic AI架构，首款车型OMODA 4实现了十大车载智能体协同运作，覆盖车控、导航、闲聊、娱乐、新闻、体育、用车答疑、AI生图等多元场景。其核心创新在于深度本土化定制，能够支持出色的多意图识别、多轮对话及复杂任务执行，标志着中国AI大模型技术出海在汽车领域的重要突破。\n\n【体验价值】该座舱的体验价值在于其“主动智能”与“场景化”服务。用户可以用更自然、更口语化的方式与车辆交互，例如一次指令包含多个意图也能被准确拆解和执行。十大智能体的协同意味着车辆能主动理解用户需求并提供一站式解决方案，如根据日程规划导航并推荐沿途餐厅，将AI从被动响应工具升级为主动的出行助理。\n\n【潜在槽点】大模型在车内的落地面临网络依赖性强和响应延迟的挑战，尤其在东南亚部分地区网络环境不稳定的情况下，体验可能大打折扣。此外，多意图识别和复杂任务执行对本地化语料和场景理解要求极高，初期版本可能因训练数据不足而出现理解偏差，导致用户信任度下降。",
-          "summary_en": "【Event Overview】Chery's brands OMODA & JAECOO, in partnership with Volcano Engine, launched Southeast Asia's first mass-produced AI-native intelligent cockpit solution in Indonesia. Powered by the Doubao large model and an Agentic AI architecture, the OMODA 4 features ten collaborative AI agents covering vehicle control, navigation, chat, entertainment, news, sports, and AI image generation. The key innovation is its deep localization, enabling advanced multi-intent recognition, multi-turn dialogue, and complex task execution. \n\n【Experience Value】The value lies in its proactive and scenario-based intelligence. Users can interact more naturally, with complex commands being accurately parsed and executed. The collaboration of ten agents allows the vehicle to anticipate needs and offer one-stop solutions, transforming AI from a passive tool into an active travel assistant. \n\n【Potential Friction】The system's heavy reliance on network connectivity poses a risk of latency and poor performance in areas with unstable networks. Furthermore, the accuracy of multi-intent recognition and complex task execution depends heavily on high-quality local training data, which may be insufficient initially, leading to misunderstandings and reduced user trust."
-        },
-        {
-          "title": "大模型上车：从技术路径到体验鸿沟，智能座舱的挑战与未来",
-          "url": "https://blog.csdn.net/weixin_29056781/article/details/163599204",
-          "site_name": "CSDN博客",
-          "publish_date": "2026-08-08",
-          "tags": [
-            "大模型",
-            "智能座舱",
-            "体验鸿沟",
-            "技术路径",
-            "行业分析"
-          ],
-          "summary": "【事件概述】本文深入剖析了当前汽车行业“大模型上车”的热潮与现实困境。文章指出，尽管各大车企和科技公司纷纷发布搭载大模型的座舱产品，但从技术路径到用户体验之间仍存在巨大鸿沟。文章分析了当前大模型在车内的主要应用场景，如语音助手、多模态交互和个性化推荐，并指出其面临的挑战，包括算力限制、数据隐私、交互延迟以及大模型“幻觉”问题对驾驶安全的影响。文章强调，如何将大模型的能力有效转化为稳定、可靠且真正解决用户痛点的体验，是行业面临的核心课题。\n\n【体验价值】该分析的价值在于为行业提供了冷静的思考视角。它提醒从业者，大模型不应是营销噱头，而应聚焦于解决实际驾驶场景中的痛点，如更精准的导航指令理解、更主动的安全提醒等。通过批判性审视，有助于推动行业从“炫技”转向“实用”，最终让技术真正服务于用户体验的提升。\n\n【潜在槽点】文章指出的“体验鸿沟”本身就是最大的槽点。当前许多大模型功能在演示时惊艳，但在实际复杂环境中表现不稳定，如误识别、响应慢或生成无关内容，这会严重破坏用户信任。此外，大模型运行带来的高功耗和发热问题，也可能影响车机性能和寿命。",
-          "summary_en": "【Event Overview】This article provides an in-depth analysis of the current 'LLM on board' trend in the automotive industry, highlighting the significant gap between technological pathways and user experience. It examines key application scenarios like voice assistants and multimodal interaction, and identifies challenges including computational constraints, data privacy, interaction latency, and the risk of AI 'hallucinations' impacting driving safety. The article emphasizes that converting LLM capabilities into stable, reliable, and genuinely useful experiences is the core challenge. \n\n【Experience Value】The analysis offers a valuable, sobering perspective for the industry. It reminds practitioners that LLMs should not be marketing gimmicks but should focus on solving real driving pain points, such as more accurate navigation command understanding and proactive safety alerts. This critical view helps steer the industry from 'showcasing tech' to 'practical utility'. \n\n【Potential Friction】The 'experience gap' itself is the biggest friction point. Many LLM features are impressive in demos but unstable in real-world conditions, with issues like misrecognition, slow responses, or irrelevant outputs, which erode user trust. Additionally, the high power consumption and heat generation of LLMs may impact the performance and lifespan of the infotainment hardware."
-        },
-        {
-          "title": "OpenAI Codex手搓特斯拉车机点餐，1天破3万播放绕开应用商店，AI真会...",
-          "url": "https://k.sina.cn/article_7879776328_1d5abd848068022ubm.html",
-          "site_name": "新浪",
-          "publish_date": "2026-08-08",
-          "tags": [
-            "OpenAI",
-            "Codex",
-            "特斯拉",
-            "MCP",
-            "应用生态"
-          ],
-          "summary": "【事件概述】2026年8月7日，一位博主利用OpenAI的编程代理Codex，在特斯拉车机上“手搓”出一套车内点餐页面。该方案直接调用麦当劳的MCP（模型上下文协议）服务，完成了从选餐、下单到支付的完整闭环，整个过程完全绕开了车机自带的应用商店。这一事件展示了AI编程工具在拓展车载应用生态方面的巨大潜力，即用户或开发者可以通过AI快速生成和部署轻量级应用，而不必依赖传统、封闭的车机应用分发渠道。\n\n【体验价值】从UX角度看，这代表了“用户定义应用”的未来趋势。它打破了车机应用商店的垄断和更新缓慢的弊端，让用户能够根据即时需求，通过自然语言或简单指令快速生成专属的车载服务界面。这种模式有望极大丰富车载应用的长尾场景，让车机功能不再局限于厂商预设，实现真正的个性化与即时性。\n\n【潜在槽点】这种“野路子”开发方式存在严重的安全和合规风险。绕过官方应用商店意味着绕过了安全审核，恶意代码或不合规的支付流程可能威胁车辆系统安全和用户资金安全。此外，AI生成的代码质量未经严格测试，在行驶过程中可能因界面交互设计不当或系统不稳定而分散驾驶员注意力，带来安全隐患。",
-          "summary_en": "【Event Overview】On August 7, 2026, a blogger used OpenAI's coding agent, Codex, to 'hand-code' an in-car food ordering interface on a Tesla. The solution directly invoked McDonald's MCP (Model Context Protocol) service to complete the entire ordering and payment loop, bypassing the car's official app store. This event showcases the potential of AI coding tools to expand the in-car app ecosystem, allowing users or developers to rapidly generate and deploy lightweight applications without relying on traditional, closed distribution channels. \n\n【Experience Value】From a UX perspective, this represents a future trend of 'user-defined applications'. It breaks the monopoly and slow update cycle of the car app store, enabling users to quickly generate bespoke in-car service interfaces based on immediate needs. This model could greatly enrich long-tail scenarios, moving beyond manufacturer-preset functions to achieve true personalization and immediacy. \n\n【Potential Friction】This 'unofficial' development approach carries significant security and compliance risks. Bypassing the official app store means bypassing security reviews, potentially exposing the vehicle system and user funds to malicious code or non-compliant payment processes. Furthermore, AI-generated code is not rigorously tested; poor interface design or system instability could distract the driver and pose safety hazards."
-        }
-      ],
-      "created_at": "2026-08-13 12:18:58"
     }
   ]
 }
