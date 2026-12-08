@@ -1,6 +1,103 @@
 {
   "records": [
     {
+      "date": "2026-12-08",
+      "date_display": "12月08日",
+      "weekday": "周二",
+      "news_count": 4,
+      "news": [
+        {
+          "title": "Tesla暂不考虑推出车内第三方应用商店，评估手机投屏方案",
+          "url": "https://www.digitaltoday.co.kr/cn/view/136057/elon-musk-tesla-considers-carplay-like-phone-screen-mirroring-for-vehicles",
+          "site_name": "Digitaltoday",
+          "publish_date": "2026-12-07",
+          "tags": [
+            "特斯拉",
+            "车机OS",
+            "手机投屏",
+            "应用生态",
+            "OTA策略"
+          ],
+          "summary": "【事件概述】特斯拉在年度股东大会上明确表态，短期内不会推出车内第三方应用商店，转而评估将手机或笔记本画面投射到车机屏幕的替代方案。这一决策意味着特斯拉放弃了类似苹果App Store的车内应用分发模式，选择以\"投屏\"作为外部应用需求的折中解法。其核心逻辑是：在不破坏现有封闭软件体系的前提下，借助手机算力与生态满足用户对视频、游戏、办公等外部应用的使用需求。但具体投屏协议（有线/无线）、分辨率适配、音频同步、驾驶态限制策略及推出时间表均未公布，落地形态存在较大不确定性。\n\n【体验价值】投屏方案可让用户复用手机成熟应用生态，避免车机应用商店冷启动的内容匮乏问题，降低用户迁移成本，同时保持车机UI的一致性与安全性管控。\n\n【潜在槽点】投屏交互与车机原生UI割裂，驾驶态下操作手机镜像存在分心风险；分辨率与触控映射适配难度高，易出现黑边、延迟；长期看用户会质疑\"为何不直接做好原生应用\"，体验妥协感明显。",
+          "summary_en": "【Event Overview】Tesla stated at its annual shareholder meeting that it will not launch an in-car third-party app store in the near term, instead evaluating screen mirroring from phones or laptops to the vehicle display. This means Tesla is abandoning an App Store-like distribution model and choosing mirroring as a compromise for external app demand. The core logic: satisfy users' needs for video, gaming, and productivity apps via phone compute and ecosystem without breaking the existing closed software stack. However, mirroring protocol (wired/wireless), resolution adaptation, audio sync, driving-state restrictions, and timeline remain undisclosed, leaving significant uncertainty.\n\n【Experience Value】Mirroring lets users reuse mature phone app ecosystems, avoiding the cold-start content scarcity of an in-car app store, lowering migration costs while preserving UI consistency and safety control.\n\n【Potential Friction】Mirrored interaction is fragmented from native UI; operating a phone mirror while driving risks distraction; resolution and touch mapping are hard to adapt, causing black bars and latency; users may question why native apps aren't simply built well, creating a sense of compromise.",
+          "tags_en": [
+            "Tesla",
+            "Car OS",
+            "Screen Mirroring",
+            "App Ecosystem",
+            "OTA Strategy"
+          ]
+        },
+        {
+          "title": "语音助手多模态交互哪家强？2026年座舱AI三大路线说清+FAQ",
+          "url": "https://k.sina.cn/article_7879923183_1d5ae15ef06801i2s0.html",
+          "site_name": "新浪",
+          "publish_date": "2026-12-07",
+          "tags": [
+            "东风日产",
+            "鸿蒙小艺",
+            "蔚来NOMI",
+            "多模态交互",
+            "座舱智能体"
+          ],
+          "summary": "【事件概述】文章系统拆解2026年座舱语音助手的三条技术路线：东风日产NX7、鸿蒙小艺、蔚来NOMI，用识别率、人物关系理解、记忆调用等真实数据说明差异。核心判断是语音助手正从固定指令的\"遥控器\"进化为看懂场景、记住偏好的多模态智能体。三条路线分别代表合资品牌的稳健跟随、鸿蒙的生态协同与蔚来的情感化人格设计。文章按家庭用户、科技尝鲜者、合资品牌偏好者三类人群给出选购建议，并附FAQ解答多模态交互的常见疑问，为行业提供了横向对比的坐标系。\n\n【体验价值】多模态融合（语音+视觉+位置）让指令理解更贴近人类表达习惯，记忆调用使跨会话个性化成为可能，人物关系理解让后排乘客指令得到差异化响应，提升全家出行体验。\n\n【潜在槽点】记忆与人物关系建模涉及敏感隐私数据，用户对\"被记住\"的接受度分化；多模态融合在嘈杂车内环境的鲁棒性未充分验证；三条路线能力参差，消费者难以从宣传话术辨别真实水平。",
+          "summary_en": "【Event Overview】The article dissects three 2026 cockpit voice assistant routes—Dongfeng Nissan NX7, HarmonyOS Xiaoyi, and NIO NOMI—using real data on recognition rates, relationship understanding, and memory recall. The core thesis: assistants are evolving from fixed-command remotes into multimodal agents that read scenes and remember preferences. The three routes represent a joint-venture steady follower, HarmonyOS ecosystem synergy, and NIO's emotional persona design. Purchase advice is given for family users, tech adopters, and JV-brand loyalists, with an FAQ section providing a comparative framework.\n\n【Experience Value】Multimodal fusion (voice+vision+location) aligns command understanding with human expression; memory recall enables cross-session personalization; relationship understanding differentiates rear-passenger commands, improving family travel.\n\n【Potential Friction】Memory and relationship modeling involve sensitive privacy data with divided user acceptance of being remembered; multimodal robustness in noisy cabins is unproven; the three routes vary widely, making it hard for consumers to discern real capability from marketing.",
+          "tags_en": [
+            "Dongfeng Nissan",
+            "HarmonyOS Xiaoyi",
+            "NIO NOMI",
+            "Multimodal Interaction",
+            "Cockpit Agent"
+          ]
+        },
+        {
+          "title": "小米汽车五屏联动到底实不实用？3个维度说透+FAQ",
+          "url": "https://auto.sina.cn/2026-12-08/detail-inkcmecs2896114.d.html?vt=4",
+          "site_name": "新浪汽车",
+          "publish_date": "2026-12-08",
+          "tags": [
+            "小米",
+            "澎湃OS",
+            "五屏联动",
+            "手车互联",
+            "CarPlay兼容"
+          ],
+          "summary": "【事件概述】小米SU7智能座舱以16.1英寸中控屏、56英寸HUD、翻转仪表屏和两块后排拓展屏组成五屏联动，搭载骁龙8295芯片与澎湃OS，实现手机车机无缝流转，并兼容苹果CarPlay与iPad后排扩展。文章从屏幕分工、生态打通、后排场景三个维度拆解五屏联动的真实体验：中控主导控车与导航，HUD承担驾驶信息，后排拓展屏服务娱乐与办公，澎湃OS的跨端流转让手机应用与车机任务无缝接续。同时兼容CarPlay与iPad扩展，体现对不同手机生态用户的开放姿态。\n\n【体验价值】屏幕分工明确降低认知负荷，跨端流转让手机上未完成的任务在车机延续，后排拓展屏将座舱延伸为移动办公与娱乐空间，CarPlay兼容降低苹果用户迁移门槛。\n\n【潜在槽点】五屏信息架构复杂，多屏同时活跃时注意力分散风险上升；后排拓展屏依赖外接设备，实际使用率可能偏低；跨端流转的账号与数据同步存在隐私边界模糊问题，多设备协同的稳定性待长期验证。",
+          "summary_en": "【Event Overview】Xiaomi SU7's cockpit combines a 16.1-inch center screen, 56-inch HUD, flip instrument panel, and two rear extension screens into five-screen linkage, powered by Snapdragon 8295 and HyperOS, enabling seamless phone-to-car flow while supporting Apple CarPlay and iPad rear expansion. The article analyzes real experience across screen division, ecosystem integration, and rear scenarios: center screen leads vehicle control and navigation, HUD carries driving info, rear screens serve entertainment and productivity, and HyperOS cross-device flow continues unfinished phone tasks in-car. CarPlay and iPad support signal openness to other phone ecosystems.\n\n【Experience Value】Clear screen division lowers cognitive load; cross-device flow continues unfinished phone tasks; rear screens extend the cockpit into mobile office and entertainment; CarPlay compatibility lowers migration barriers for Apple users.\n\n【Potential Friction】Five-screen information architecture is complex, raising distraction risk when multiple screens are active; rear screens depend on external devices and may see low real usage; cross-device account and data sync blurs privacy boundaries, and multi-device stability needs long-term validation.",
+          "tags_en": [
+            "Xiaomi",
+            "HyperOS",
+            "Five-Screen Linkage",
+            "Phone-Car Connectivity",
+            "CarPlay Compatibility"
+          ]
+        },
+        {
+          "title": "对比新势力的OTA更新，比亚迪方程S首次OTA够良心吗？",
+          "url": "https://cj.sina.com.cn/articles/view/8268554532/1ecd8212407201ytlu",
+          "site_name": "新浪财经",
+          "publish_date": "2026-12-05",
+          "tags": [
+            "比亚迪",
+            "方程S",
+            "OTA",
+            "版本迭代",
+            "功能推送"
+          ],
+          "summary": "【事件概述】比亚迪方程S与SGT开启首次OTA推送，文章将其与新势力密集的版本更新节奏和内容进行横向对比，评估首次推送的\"含金量\"。核心关注点在于：传统车企的OTA是否在功能丰富度、交互优化深度与推送节奏上追平新势力。文章拆解本次更新的核心内容，涉及座舱交互、功能新增与体验优化等维度，并置于2026年新势力高频OTA的背景下审视。这一对比折射出OTA已从\"有没有\"进入\"好不好、勤不勤\"的竞争阶段，传统车企的软件迭代能力正接受用户以新势力为标尺的严苛检验。\n\n【体验价值】首次OTA即带来可见的功能与交互改进，能快速建立用户对\"常用常新\"的信任；横向对比促使车企在推送内容上更注重实用性与交互细节，而非堆砌噱头功能。\n\n【潜在槽点】首次OTA的\"良心\"评价缺乏长期节奏支撑，单次内容丰富不代表持续迭代能力；OTA说明与更新日志若不够透明，用户难以判断实际价值；推送分批与回滚机制若不完善，可能引发版本体验不一致的抱怨。",
+          "summary_en": "【Event Overview】BYD's Fangcheng S and SGT roll out their first OTA, which the article benchmarks against the dense update cadence and content of new forces, assessing the first push's substance. The focus: whether legacy automakers' OTA matches new forces in feature richness, interaction depth, and cadence. The update's core content spans cockpit interaction, new features, and experience optimization, examined against 2026's high-frequency OTA backdrop. The comparison reflects OTA's shift from \"whether it exists\" to \"whether it's good and frequent,\" with legacy automakers' software iteration judged by users against new-force standards.\n\n【Experience Value】A first OTA with visible feature and interaction improvements quickly builds trust in \"ever-evolving\" software; benchmarking pushes automakers toward practical, interaction-focused content rather than gimmicks.\n\n【Potential Friction】A single \"generous\" first OTA lacks long-term cadence proof; opaque changelogs make real value hard to judge; imperfect staged rollout and rollback may cause version experience inconsistency complaints.",
+          "tags_en": [
+            "BYD",
+            "Fangcheng S",
+            "OTA",
+            "Version Iteration",
+            "Feature Push"
+          ]
+        }
+      ],
+      "created_at": "2026-12-08 21:02:58"
+    },
+    {
       "date": "2026-12-07",
       "date_display": "12月07日",
       "weekday": "周一",
@@ -4518,57 +4615,6 @@
         }
       ],
       "created_at": "2026-08-15 11:00:25"
-    },
-    {
-      "date": "2026-08-14",
-      "date_display": "08月14日",
-      "weekday": "周五",
-      "news_count": 3,
-      "news": [
-        {
-          "title": "奇瑞携手火山引擎在印尼发布东南亚首个量产AI大模型座舱",
-          "url": "https://stock.10jqka.com.cn/20260812/c678902522.shtml",
-          "site_name": "同花顺",
-          "publish_date": "2026-08-12",
-          "tags": [
-            "奇瑞",
-            "豆包大模型",
-            "Agentic AI",
-            "出海"
-          ],
-          "summary": "【事件概述】奇瑞旗下品牌OMODA & JAECOO与火山引擎在印尼联合发布新一代超级AI智能座舱，这是东南亚地区首个具备完整AI原生能力并实现规模化量产落地的方案。首款搭载车型OMODA 4深度融入本土化定制，基于豆包大模型与Agentic AI架构，实现了十大车载智能体协同运作。这些智能体覆盖车控、导航、闲聊、娱乐、新闻、体育、用车答疑、AI生图等多元场景，支持出色的多意图识别、多轮对话、联网搜索及复杂任务执行能力。该方案标志着中国AI大模型技术出海进入新阶段，从单一语音助手升级为主动式、场景化的智能服务生态。",
-          "summary_en": "【Event Overview】Chery's OMODA & JAECOO, in partnership with Volcano Engine, launched a new-generation AI cockpit in Indonesia, marking Southeast Asia's first mass-produced solution with native AI capabilities. The OMODA 4, the first model to feature it, is deeply localized and built on the Doubao large model with an Agentic AI architecture. It enables ten in-car intelligent agents to collaborate across scenarios like vehicle control, navigation, chit-chat, entertainment, news, sports, and AI image generation. The system supports multi-intent recognition, multi-turn dialogue, and complex task execution, showcasing the global expansion of Chinese AI models. \n\n【Experience Value】The agent-based architecture moves beyond simple voice commands to proactive, task-oriented assistance. For example, a user can say 'I'm hungry and want to go somewhere quiet,' and the system will chain together navigation, restaurant search, and music selection. This reduces cognitive load and interaction steps, making the cockpit feel more like a proactive assistant than a tool. \n\n【Potential Friction】The reliance on cloud-based large models could lead to high data usage and potential privacy concerns, especially in regions with less robust data protection laws. The 'ten agents' concept might also overwhelm users with too many proactive suggestions, creating interaction redundancy and a sense of being monitored. Localization quality and network dependency in Southeast Asia are also potential hurdles."
-        },
-        {
-          "title": "小米澎湃OS 4 Beta版推送计划公告",
-          "url": "https://web.vip.miui.com/page/info/mio/mio/detail?postId=53263627",
-          "site_name": "小米社区",
-          "publish_date": "2026-08-13",
-          "tags": [
-            "小米",
-            "HyperOS 4",
-            "自研内核",
-            "Rust"
-          ],
-          "summary": "【事件概述】小米官方发布澎湃OS 4 Beta版推送计划，标志着这一重大系统版本进入公测阶段。根据已曝光的宣传页面，澎湃OS 4的核心改进在于自研内核，新增了“负载精算”和“RAM预载”两项关键技术。其中，“负载精算”通过更精细的任务调度算法，动态分配CPU/GPU资源，以降低功耗和发热；“RAM预载”则利用AI学习用户习惯，在后台预加载常用应用，实现应用秒开。此外，系统底层采用Rust语言重写关键模块，旨在从根本上提升内存安全和系统稳定性。这一系列底层重构，不仅关乎手机体验，也为车机等跨端设备的流畅度和安全性奠定了更坚实的基础。",
-          "summary_en": "【Event Overview】Xiaomi announced the Beta rollout plan for HyperOS 4, marking a major milestone. Leaked promotional materials reveal that the core upgrade lies in the self-developed kernel, introducing 'load precision calculation' and 'RAM preloading' technologies. The former uses refined task scheduling to dynamically allocate resources, reducing power consumption and heat. The latter leverages AI to learn user habits and preload frequently used apps for instant launch. Furthermore, critical modules are being rewritten in Rust to enhance memory safety and system stability. These foundational changes are expected to benefit not just phones but also cross-device experiences like in-car systems. \n\n【Experience Value】The 'RAM preloading' feature directly addresses the pain point of app launch latency, making the system feel incredibly responsive. The Rust rewrite promises fewer crashes and memory leaks, leading to a more stable and reliable experience. For automotive scenarios, this translates to faster boot times for navigation and media apps, and a more secure foundation for critical functions. \n\n【Potential Friction】The AI-driven RAM preloading might consume more background data and battery, raising privacy concerns about user behavior tracking. The Beta phase could introduce compatibility issues with existing apps, and the transition to a new kernel might require users to relearn certain system behaviors or settings, adding a temporary learning curve."
-        },
-        {
-          "title": "方程S系列首搭比亚迪智慧生态2.0 实现座舱可定制",
-          "url": "https://news.yiche.com/xinchexiaoxi/20260810/21112178714.html",
-          "site_name": "易车",
-          "publish_date": "2026-08-10",
-          "tags": [
-            "比亚迪",
-            "智慧生态2.0",
-            "硬件接口",
-            "可定制"
-          ],
-          "summary": "【事件概述】比亚迪方程豹汽车宣布，其S系列车型将首发搭载“智慧生态2.0”系统。该系统的一大核心创新在于物理层面的开放与可定制：全车配备PIN口、磁吸及螺纹接口，允许用户和第三方开发者通过标准化的硬件接口，自由添加或更换座舱模块，如附加屏幕、控制旋钮、个性化氛围灯或健康监测设备。软件层面，系统将提供对应的SDK和API，让开发者能够为这些硬件模块编写专属应用，实现“座舱可定制、可进化、可成长”的理念。这标志着智能座舱从封闭的预装模式，向开放的硬件生态平台演进。",
-          "summary_en": "【Event Overview】BYD's Fangchengbao brand announced that its S-series models will debut the 'Smart Ecosystem 2.0'. A key innovation is physical openness: the vehicle is equipped with standardized PIN, magnetic, and threaded interfaces, allowing users and third-party developers to freely add or swap cockpit modules like extra screens, control knobs, or health sensors. On the software side, the system will provide SDKs and APIs, enabling developers to create custom apps for these hardware modules. This represents a shift from a closed, pre-installed cockpit model to an open hardware ecosystem platform. \n\n【Experience Value】This approach empowers users to personalize their cockpit in a tangible way, moving beyond software themes to physical interaction. It fosters a sense of ownership and community, as users can share and install custom modules. For developers, it creates a new platform for innovation, potentially leading to niche solutions for specific user needs like accessibility or professional workflows. \n\n【Potential Friction】The open hardware interface introduces significant safety and reliability risks. Poorly designed third-party modules could interfere with vehicle electronics or compromise safety. The complexity of managing drivers, power, and data for various modules could lead to software instability. Moreover, the cost and effort of developing and certifying hardware modules might limit the ecosystem's growth, leaving the feature underutilized."
-        }
-      ],
-      "created_at": "2026-08-14 12:14:54"
     }
   ]
 }
