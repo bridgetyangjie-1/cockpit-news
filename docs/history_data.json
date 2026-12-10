@@ -1,6 +1,95 @@
 {
   "records": [
     {
+      "date": "2026-12-11",
+      "date_display": "12月11日",
+      "weekday": "周五",
+      "news_count": 5,
+      "news": [
+        {
+          "title": "Unity携手吉利汽车：共启AI座舱交互新范式_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261209A0CHGT00",
+          "site_name": "腾讯新闻",
+          "publish_date": "2026-12-09",
+          "tags": [
+            "吉利",
+            "AIOS",
+            "生成式UI",
+            "零层级交互",
+            "空间智能体",
+            "Unity"
+          ],
+          "summary": "【事件概述】吉利汽车与Unity中国宣布达成深度合作，共同研发面向AI原生座舱（AIOS）的空间交互技术。核心创新在于推动交互范式从“人找服务”向“服务找人”的零层级交互变革。双方将共建空间智能体架构与智能体记忆系统，通过AI学习驾驶者习惯，自动生成专属的3D动态界面（Generative UI）与超级桌面（Launcher）。这意味着车机界面不再是固定的静态菜单，而是根据用户身份、场景和偏好实时生成的动态空间。例如，系统可记忆不同驾驶者的常用功能与布局偏好，上车后自动呈现个性化桌面，无需手动设置。该合作还涉及3D引擎在座舱内的深度集成，旨在利用Unity的实时渲染能力提升界面流畅度与视觉质感，为后续量产车型的AI座舱交互奠定技术基础。\n\n【体验价值】从UX视角看，零层级交互与生成式UI能显著降低驾驶中的操作分心，用户无需在多层菜单中翻找，常用功能主动浮现，符合驾驶安全原则。个性化桌面减少了重复设置成本，提升了“上车即用”的流畅感，让座舱更具专属感与情感温度。\n\n【潜在槽点】生成式UI的稳定性与可预测性存疑，动态布局可能让用户难以形成固定肌肉记忆，反而增加认知负荷。智能体记忆涉及大量用户行为数据，隐私边界与数据安全需严格界定。此外，3D渲染对算力要求高，中低端车型落地时可能面临性能瓶颈与流畅度妥协。",
+          "summary_en": "【Event Overview】Geely and Unity China announced a deep partnership to develop spatial interaction technology for AI-native cockpits (AIOS). The core innovation is shifting from 'users finding services' to 'services finding users' via zero-layer interaction. They will build a spatial agent architecture and memory system that uses AI to learn driver habits and automatically generate personalized 3D dynamic interfaces (Generative UI) and a super launcher. The cockpit UI will no longer be static menus but dynamically generated based on user identity, context, and preferences. For example, the system remembers different drivers' frequently used functions and layouts, presenting a personalized desktop upon entry without manual setup. The collaboration also integrates Unity's real-time rendering to enhance UI fluidity and visual quality, laying the technical foundation for future mass-produced AI cockpit interactions.\n\n【Experience Value】From a UX perspective, zero-layer interaction and generative UI can significantly reduce driving distraction—users no longer dig through menus, and frequently used functions surface proactively, aligning with safety principles. Personalized desktops reduce repetitive setup costs, enhancing the 'ready-to-use' fluidity and emotional attachment.\n\n【Potential Friction】The stability and predictability of generative UI are questionable; dynamic layouts may prevent users from forming muscle memory, increasing cognitive load. Agent memory involves massive behavioral data, requiring strict privacy boundaries. Additionally, 3D rendering demands high compute, potentially causing performance bottlenecks in lower-end models."
+        },
+        {
+          "title": "智能座舱多模态融合规范 T/CI 1600—2026：声学评测怎么做｜列星科技",
+          "url": "https://lessent.com/blog/smart-cockpit-multimodal-fusion-standard-tci-1600-2026",
+          "site_name": "Lessent",
+          "publish_date": "2026-12-10",
+          "tags": [
+            "多模态融合",
+            "T/CI 1600—2026",
+            "交互标准",
+            "声学评测",
+            "感知层",
+            "融合决策"
+          ],
+          "summary": "【事件概述】团体标准 T/CI 1600—2026《智能座舱人机交互系统多模态融合技术规范》已于近期正式发布并实施。该标准首次将语音、视觉、手势、触控、眼动、生物特征识别六大模态统一纳入“感知层—交互层—融合决策层—应用层”四级架构，并给出可度量的声学评测方法。这意味着智能座舱的多模态交互从各家“堆叠功能”走向“协同融合”的规范化阶段。标准的核心创新在于定义了多模态融合的决策逻辑与性能指标，例如在颠簸路面或戴手套场景下，系统应如何加权不同模态的输入以降低误触发率。声学评测部分则规范了车内噪声环境下的语音识别测试条件，确保不同车型的语音交互体验具有可比性。该标准为车企和供应商提供了统一的设计与验收依据，有望推动多模态交互从高端车型向主流市场普及。\n\n【体验价值】标准化融合逻辑能减少多模态冲突带来的交互挫败感，例如语音与手势同时触发时的优先级明确，提升一次成功率。声学评测规范促使厂商优化嘈杂环境下的语音识别，让用户在高速开窗等场景下仍能顺畅使用语音，增强驾驶安全与便利性。\n\n【潜在槽点】标准为团体标准，非强制国标，车企执行力度存疑，可能导致“纸面合规”而实际体验参差。多模态融合的权重调校若过于保守，可能造成交互响应迟滞；过于激进则误触发增多。此外，生物特征识别涉及敏感个人信息，标准对数据采集与存储的隐私保护细则尚不明确。",
+          "summary_en": "【Event Overview】The group standard T/CI 1600—2026 'Technical Specification for Multimodal Fusion of Intelligent Cockpit Human-Machine Interaction Systems' has been officially released and implemented. It is the first to unify six modalities—voice, vision, gesture, touch, eye tracking, and biometrics—into a four-layer architecture: perception, interaction, fusion decision, and application, with measurable acoustic evaluation methods. This marks a shift from 'stacking features' to 'collaborative fusion' in multimodal interaction. The core innovation lies in defining fusion decision logic and performance metrics, e.g., how to weight different modalities to reduce false triggers on bumpy roads or when wearing gloves. The acoustic evaluation section standardizes voice recognition test conditions under in-car noise, ensuring comparability across models. The standard provides a unified design and acceptance basis for OEMs and suppliers, potentially accelerating multimodal interaction adoption from premium to mainstream vehicles.\n\n【Experience Value】Standardized fusion logic reduces frustration from modality conflicts—e.g., clear priority when voice and gesture trigger simultaneously—improving first-attempt success. Acoustic evaluation norms push vendors to optimize voice recognition in noisy environments, enabling smooth voice use even with windows down at speed, enhancing safety and convenience.\n\n【Potential Friction】As a group standard, not mandatory, enforcement is uncertain, risking 'paper compliance' with uneven real-world experience. Overly conservative fusion weights may cause lag; aggressive ones increase false triggers. Biometrics involve sensitive data, and privacy protection details for collection and storage remain unclear."
+        },
+        {
+          "title": "智能座舱大模型落地：端云混合、Agent工具调用与端侧量化实践-CSDN博客",
+          "url": "https://blog.csdn.net/weixin_29051811/article/details/172072462",
+          "site_name": "CSDN博客",
+          "publish_date": "2026-12-09",
+          "tags": [
+            "大模型",
+            "端云混合",
+            "Agent工具调用",
+            "端侧量化",
+            "流式语音",
+            "车控安全"
+          ],
+          "summary": "【事件概述】本文聚焦智能座舱大模型的工程化落地，提出端云混合架构：端侧部署3B INT4量化模型保障低延迟（首响1.2秒）与离线可用，云侧增强复杂任务理解。核心创新包括Agent化工具调用设计、车控三级安全边界、流式语音链路改造及端侧部署五步法。Agent工具调用允许大模型将用户自然语言指令拆解为可执行的车控API调用序列，例如“我有点冷，顺便把副驾窗户关小一点”可同时触发空调温度调节与车窗控制。车控三级安全边界则根据操作风险等级（如娱乐、舒适、驾驶相关）设定不同的确认与权限机制，确保关键车控不被误执行。流式语音链路改造将传统“整句识别后响应”改为边听边处理，显著缩短交互闭环时间。实测表明该方案在意图准确率、任务完成率与稳定性上达到量产要求。\n\n【体验价值】端侧量化模型保障了无网络或弱网环境下的基础语音可用性，首响1.2秒接近自然对话节奏，减少等待焦虑。Agent工具调用让复杂多意图指令一次完成，避免用户反复唤醒与分步操作，提升驾驶场景下的效率与安全。三级安全边界在便利与风险间取得平衡，让用户对车控语音建立信任。\n\n【潜在槽点】端侧3B模型的能力上限有限，复杂语义理解仍需云端，网络切换时的体验一致性面临挑战。Agent工具调用的意图拆解若出错，可能导致连锁误操作，用户需学习如何“纠正”AI。三级安全边界的确认弹窗若过于频繁，会打断交互流畅感，增加操作步骤。",
+          "summary_en": "【Event Overview】This article focuses on engineering deployment of large models in smart cockpits, proposing a device-cloud hybrid architecture: a 3B INT4 quantized model on-device ensures low latency (1.2s first response) and offline availability, while the cloud enhances complex task understanding. Core innovations include agent-based tool calling, three-tier safety boundaries for vehicle control, streaming voice pipeline redesign, and a five-step on-device deployment method. Agent tool calling allows the model to decompose natural language commands into executable vehicle control API sequences—e.g., 'I'm a bit cold, and roll down the passenger window a little' triggers both AC adjustment and window control. The three-tier safety boundary sets different confirmation and permission mechanisms based on risk levels (entertainment, comfort, driving-related) to prevent accidental critical control. Streaming voice changes from 'recognize whole sentence then respond' to processing while listening, significantly shortening the interaction loop. Tests show the solution meets mass-production requirements in intent accuracy, task completion, and stability.\n\n【Experience Value】On-device quantized models ensure basic voice usability without or with weak network; 1.2s first response approaches natural conversation rhythm, reducing waiting anxiety. Agent tool calling completes complex multi-intent commands in one go, avoiding repeated wake-ups and step-by-step operations, improving efficiency and safety while driving. Three-tier safety boundaries balance convenience and risk, building user trust in voice vehicle control.\n\n【Potential Friction】The 3B on-device model has limited capability; complex semantics still need the cloud, challenging experience consistency during network switching. If agent intent decomposition errs, it may cause cascading misoperations, requiring users to learn how to 'correct' the AI. Frequent confirmation pop-ups from safety boundaries may interrupt flow and add steps."
+        },
+        {
+          "title": "特斯拉联合腾讯到底合作了什么 车里能直接用微信和腾讯云游戏吗 对智...",
+          "url": "https://www.mifoxo.com/news/te-si-la-lian-he-teng-xun-dao-di-he-zuo-le-shen-me-che-li-neng-zhi-jie-yong-wei-xin-he-teng-xun-yun.html",
+          "site_name": "Mifoxo",
+          "publish_date": "2026-12-07",
+          "tags": [
+            "特斯拉",
+            "腾讯",
+            "生态入口",
+            "微信",
+            "云游戏",
+            "蓝牙联动"
+          ],
+          "summary": "【事件概述】文章澄清了特斯拉与腾讯合作的实际内容：核心是“生态入口＋资本纽带”，而非将微信、腾讯云游戏直接搬进车机。截至目前，特斯拉车机并不能原生运行微信App，也没有官方腾讯云游戏应用；微信只能通过蓝牙联动实现消息查看和语音回复，云游戏只能靠车机浏览器“凑合用”。这一合作模式揭示了车企与互联网巨头在车载生态上的博弈：特斯拉保持对车机系统的强控制，不愿开放原生应用生态，而腾讯则通过资本与入口合作渗透车载场景。对用户而言，实际体验是微信消息以蓝牙通知形式投射到车机屏幕，可语音回复但无法查看图片或使用小程序；云游戏需通过浏览器访问，操作延迟与兼容性均不理想。这种“半开放”策略在保障车企数据主权的同时，也限制了第三方生态的深度整合。\n\n【体验价值】蓝牙微信联动至少让用户在驾驶中不错过重要消息，语音回复减少了手持手机的安全隐患，属于低门槛的安全增益。浏览器云游戏为充电等待等场景提供了临时娱乐选项，虽不完美但拓展了车机屏幕的使用边界。\n\n【潜在槽点】蓝牙微信功能残缺，无法查看图片、语音消息转文字准确率存疑，用户仍需频繁拿起手机处理完整信息，安全增益有限。浏览器云游戏操作延迟高、手柄适配差，实际体验远低于原生应用，容易让用户对“车载云游戏”产生负面预期。生态入口的封闭策略长期看可能削弱特斯拉车机的内容竞争力。",
+          "summary_en": "【Event Overview】The article clarifies the actual content of Tesla-Tencent collaboration: it is an 'ecosystem entry + capital tie', not directly bringing WeChat or Tencent cloud gaming into the car. Currently, Tesla's infotainment cannot natively run WeChat, nor is there an official Tencent cloud gaming app; WeChat only works via Bluetooth for message viewing and voice reply, and cloud gaming relies on the browser as a workaround. This model reveals the博弈 between OEMs and internet giants: Tesla maintains strong control over its system, unwilling to open native app ecosystem, while Tencent penetrates the car scene via capital and entry cooperation. For users, WeChat messages appear as Bluetooth notifications on the screen, with voice reply but no images or mini-programs; cloud gaming via browser suffers latency and compatibility issues. This 'semi-open' strategy protects OEM data sovereignty but limits deep third-party integration.\n\n【Experience Value】Bluetooth WeChat linkage at least lets users not miss important messages while driving; voice reply reduces handheld phone safety hazards—a low-barrier safety gain. Browser cloud gaming offers temporary entertainment during charging, imperfect but expanding screen use boundaries.\n\n【Potential Friction】Bluetooth WeChat is functionally incomplete—no images, questionable voice-to-text accuracy—users still need to pick up the phone for full information, limiting safety gain. Browser cloud gaming has high latency and poor controller support, far below native apps, easily creating negative expectations. The closed ecosystem strategy may weaken Tesla's content competitiveness long-term."
+        },
+        {
+          "title": "零跑D99首次OTA升级实测：11月推送的这波功能值不值得等？+FAQ",
+          "url": "https://auto.sina.cn/2026-12-08/detail-inkckpfw6215124.d.html?vt=4",
+          "site_name": "新浪汽车",
+          "publish_date": "2026-12-08",
+          "tags": [
+            "零跑",
+            "OTA升级",
+            "交互焕新",
+            "泊车",
+            "娱乐",
+            "高频场景"
+          ],
+          "summary": "【事件概述】零跑D99于2026年11月18日开启首次OTA推送，D19与D99同步推进。从首批车主9月至10月提车节奏看，交付到首升间隔约一至两个月。此次升级并非小修小补，而是覆盖交互、出行、泊车、娱乐等多个高频场景的系统性焕新。交互层面，车机界面进行了重新设计，优化了菜单层级与常用功能入口，提升了操作流畅度；出行场景新增了路线偏好记忆与充电桩智能推荐；泊车功能增强了窄车位识别与泊入路径规划；娱乐生态则引入了新的音频与游戏应用。OTA推送策略上，零跑采用分批灰度发布，首批车主反馈的问题会在后续批次中修复。文章通过实测对比升级前后的体验差异，评估这波OTA的实际价值，并附FAQ解答车主关心的推送时间、功能取舍与回滚机制等问题。\n\n【体验价值】首次OTA即覆盖多高频场景，让新车主在交付初期就感受到“常用常新”的诚意，增强品牌信任。交互层级优化直接降低了驾驶中的操作深度，泊车增强减少了窄位停车的焦虑感，娱乐应用扩充提升了充电等待的趣味性。分批灰度发布降低了大规模故障风险，体现对用户体验的负责态度。\n\n【潜在槽点】交付一至两个月才迎首升，节奏偏慢，早期车主可能已形成对旧版交互的肌肉记忆，升级后需重新适应。灰度发布意味着部分用户长期处于“功能滞后”状态，可能引发不公平感。OTA功能增多也带来车机存储与算力压力，长期使用后流畅度能否维持存疑。",
+          "summary_en": "【Event Overview】Leapmotor D99 began its first OTA rollout on November 18, 2026, with D19 and D99 advancing together. From early owners' September-October delivery pace, the interval from delivery to first update is about one to two months. This upgrade is not a minor patch but a systematic refresh covering interaction, travel, parking, and entertainment high-frequency scenarios. On interaction, the UI was redesigned with optimized menu hierarchy and common function entries, improving fluidity; travel added route preference memory and smart charging pile recommendations; parking enhanced narrow-space recognition and path planning; entertainment introduced new audio and game apps. The rollout uses staged gray release, with issues from early owners fixed in later batches. The article compares before-and-after experience via real tests, evaluates the actual value, and includes an FAQ on timing, feature trade-offs, and rollback mechanisms.\n\n【Experience Value】The first OTA covering multiple high-frequency scenarios lets new owners feel 'ever-new' goodwill early, boosting brand trust. UI hierarchy optimization directly reduces operation depth while driving; parking enhancement reduces narrow-space anxiety; entertainment expansion adds fun during charging. Staged gray release lowers large-scale failure risk, showing responsibility for user experience.\n\n【Potential Friction】Waiting one to two months for the first update is slow; early owners may have formed muscle memory for the old UI and need to readjust. Gray release means some users remain 'feature-lagged' for long, potentially causing unfairness perception. More OTA features also压力 on storage and compute; long-term fluidity is questionable."
+        }
+      ],
+      "created_at": "2026-12-11 00:43:05"
+    },
+    {
       "date": "2026-12-08",
       "date_display": "12月08日",
       "weekday": "周二",
@@ -4564,57 +4653,6 @@
         }
       ],
       "created_at": "2026-08-16 11:08:01"
-    },
-    {
-      "date": "2026-08-15",
-      "date_display": "08月15日",
-      "weekday": "周六",
-      "news_count": 3,
-      "news": [
-        {
-          "title": "奕境X9首搭鸿蒙座舱HarmonySpace 6！",
-          "url": "https://www.bitauto.com/article/1003112178815/",
-          "site_name": "Bitauto",
-          "publish_date": "2026-08-10",
-          "tags": [
-            "华为",
-            "鸿蒙座舱",
-            "云游戏",
-            "游戏生态"
-          ],
-          "summary": "【事件概述】奕境X9宣布首发搭载鸿蒙座舱HarmonySpace 6，核心创新在于深度整合游戏生态。系统内置丰富的车端游戏，并一键打通腾讯云游戏平台，实现无需下载、即点即玩的3A大作体验，如《黑神话：悟空》等。此举将座舱娱乐从“本地应用”推向“云端流式服务”，并利用HUAWEI SOUND音响、氛围灯与激光投影巨幕，构建沉浸式“移动电竞房”场景，探索汽车作为第三空间的独特价值。\n\n【体验价值】“即点即玩”的云游戏模式彻底消除了下载等待和存储焦虑，降低了3A游戏的上手门槛。结合声、光、影的联动设计，为用户提供了前所未有的沉浸式娱乐体验，将座舱从单纯的交通工具转变为可移动的娱乐空间，极大丰富了停车等候或充电时的碎片化时间价值。\n\n【潜在槽点】云游戏体验高度依赖网络质量，在信号不佳的地库或高速移动场景下，延迟和画质波动可能严重破坏体验。此外，游戏操控与座舱交互的融合逻辑尚不明确，外接手柄或触屏映射的学习成本较高，且“电竞房”概念对非游戏用户吸引力有限，存在场景冗余风险。",
-          "summary_en": "【Event Overview】The Yijing X9 debuts HarmonySpace 6, focusing on deep gaming ecosystem integration. It offers rich in-car games and one-click access to Tencent Cloud Gaming, enabling instant play of AAA titles without downloads. The system leverages HUAWEI SOUND, ambient lighting, and a laser projection screen to create an immersive 'mobile e-sports room', exploring the car's potential as a third space.\n\n【Experience Value】The 'click-to-play' cloud gaming model eliminates download and storage anxiety, lowering the barrier to AAA gaming. The synchronized audio-visual design provides an unprecedented immersive entertainment experience, transforming the cabin into a mobile entertainment hub and enriching idle time.\n\n【Potential Friction】Cloud gaming is highly dependent on network quality; latency and quality fluctuations could ruin the experience in poor signal areas. The interaction logic between game controls and cabin UI is unclear, posing a learning curve. The 'e-sports room' concept may not appeal to non-gamers, risking feature redundancy."
-        },
-        {
-          "title": "蔚来Banyan 榕 3.0.0正式推送",
-          "url": "https://www.autohome.com.cn/article?id=7j310f6a8xQ=",
-          "site_name": "Autohome",
-          "publish_date": "2026-08-13",
-          "tags": [
-            "蔚来",
-            "Banyan",
-            "AI底盘",
-            "NIO Link"
-          ],
-          "summary": "【事件概述】蔚来正式推送Banyan 3.0.0智能系统，带来超130项功能新增及优化，覆盖AI智能底盘、NOMI、全景数字空间、NIO Link全景互联及用车体验五大板块。核心亮点是“4D全域舒适领航”功能，它利用全栈自研的智能底盘域控制器与传感器融合，结合AI算法预判路面起伏，实时调整悬架阻尼，实现“魔毯”般的平顺体验。同时，NOMI助手获得大模型能力加持，交互更加自然智能。\n\n【体验价值】“4D全域舒适领航”将被动响应式底盘升级为主动预判式，显著提升了乘坐舒适性，尤其在颠簸路面或连续弯道中，减少了用户的眩晕与疲劳感。NOMI的进化让语音交互从“命令式”转向“对话式”，降低了操作门槛，使驾驶者能更专注于路况，提升了整体驾驶的安全感与愉悦感。\n\n【潜在槽点】超130项的新增功能可能导致用户“功能迷失”，难以全面掌握和利用所有特性，造成学习成本过高。AI底盘功能依赖高精地图和传感器数据，在数据覆盖不全或恶劣天气下可能失效或退出，引发用户对系统可靠性的担忧。此外，大版本更新对老款车型的硬件兼容性也是潜在挑战。",
-          "summary_en": "【Event Overview】NIO has officially pushed the Banyan 3.0.0 system, introducing over 130 new features and optimizations across AI chassis, NOMI, digital space, NIO Link, and vehicle experience. The highlight is '4D全域舒适领航', which uses self-developed chassis domain control and sensor fusion with AI algorithms to predict road undulations and adjust suspension damping in real-time. NOMI also gains large model capabilities for more natural interaction.\n\n【Experience Value】The 4D comfort feature upgrades the chassis from reactive to predictive, significantly improving ride comfort and reducing fatigue on rough roads. NOMI's evolution towards conversational interaction lowers the operational threshold, allowing drivers to focus more on the road, enhancing safety and enjoyment.\n\n【Potential Friction】Over 130 new features may lead to 'feature fatigue', with users struggling to learn and utilize all capabilities. The AI chassis relies on HD maps and sensor data, which may fail in poor coverage or weather, raising reliability concerns. Hardware compatibility for older models is also a potential challenge."
-        },
-        {
-          "title": "深蓝S05推送DEEPAL OS 3.2 OTA 超20项功能升级",
-          "url": "https://chemizhijia.com/posts/deepal-s05-os32-ota",
-          "site_name": "车迷之家",
-          "publish_date": "2026-08-11",
-          "tags": [
-            "深蓝",
-            "DEEPAL OS",
-            "OTA",
-            "个性化"
-          ],
-          "summary": "【事件概述】深蓝S05正式推送DEEPAL OS 3.2版本OTA升级，包含超20项功能新增与优化。本次升级重点包括：支持行车记录仪外接U盘扩容，方便用户在电脑端读取视频文件，缓解内置存储压力；优化疲劳提醒与隐私保护功能；新增“AI智绘APP”，允许用户自由编辑和设置主题、壁纸，提升座舱界面的个性化程度。此次更新体现了深蓝在细节体验和用户个性化需求上的持续投入。\n\n【体验价值】U盘扩容功能直击行车记录仪存储不足的痛点，为用户提供了更灵活、低成本的数据管理方案，提升了实用性和透明度。AI智绘APP赋予用户深度定制界面的能力，满足了年轻用户对个性化和审美表达的需求，增强了用户对座舱的情感归属感。隐私保护的优化则回应了用户对数据安全的关切，提升了信任度。\n\n【潜在槽点】AI智绘APP的编辑功能可能操作复杂，对于非技术用户存在一定的学习门槛，且自定义主题可能影响部分系统信息的可读性，带来安全隐患。U盘扩容虽好，但不同品牌U盘的兼容性和读写速度差异可能导致体验不稳定。隐私保护功能的优化细节未明确，用户可能对其实际效果存疑。",
-          "summary_en": "【Event Overview】Deepal S05 received DEEPAL OS 3.2 OTA with over 20 feature additions and optimizations. Key updates include support for external U-disk expansion for the dashcam, allowing easy video file access on computers; optimized fatigue reminder and privacy protection; and a new 'AI Drawing APP' for users to customize themes and wallpapers, enhancing interface personalization.\n\n【Experience Value】The U-disk expansion directly addresses dashcam storage limitations, offering a flexible and cost-effective data management solution. The AI Drawing APP empowers users to deeply customize the interface, catering to personal expression and enhancing emotional attachment. Privacy optimizations address data security concerns, building user trust.\n\n【Potential Friction】The AI Drawing APP's editing features may be complex for non-tech users, and custom themes could affect readability of system info, posing safety risks. U-disk compatibility and speed variations may lead to unstable experiences. The specifics of privacy protection optimizations are unclear, potentially causing user skepticism."
-        }
-      ],
-      "created_at": "2026-08-15 11:00:25"
     }
   ]
 }
