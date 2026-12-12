@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "date": "2026-12-13",
+      "date_display": "12月13日",
+      "weekday": "周日",
+      "news_count": 5,
+      "news": [
+        {
+          "title": "车机不做 App 商店不是画饼，是安全件，后排放动画片更实在|特斯拉|车机|App 商店_新浪新闻",
+          "url": "/go/v1/AWSQ8HiaiJeaax16SAEZsl5uNdQofVY52ka0DVDAgPuhgFzvWQk24MTNdu8C5PFZ_az7XAzpl0lIZ37ueXzKApAlqe94a1DRWC8PGYH97EhNdU21XPp4n0uQ6KqsFOfOIuemQxsaYkkRkt8KZiNR_dz9P7_eKwt-tF58SOt-_czQdJ7ZW0C9lX2OFkuA9YgvcnxuCPs_C9WKVHUPwQ6NbCcRHGYTVZ9ZBg",
+          "site_name": "新浪新闻",
+          "publish_date": "2026-12-08",
+          "tags": [
+            "特斯拉",
+            "App商店",
+            "安全策略",
+            "第三方生态",
+            "开发者生态"
+          ],
+          "summary": "【事件概述】汽车博主针对特斯拉车机长期未开放第三方 App 商店的现象进行深度分析，指出其背后并非产品规划上的“画饼”，而是基于安全与责任边界的主动取舍。核心论点在于：手机与汽车的用户基数差异巨大，导致开发者缺乏足够动力为车机单独适配应用；更关键的是，车机深度耦合刹车、转向等车辆控制功能，一旦开放第三方应用安装，将引入不可控的安全风险与事故责任归属难题。博主认为，与其追求开放应用商店，不如将资源投入到后排娱乐场景，例如为后排屏幕提供动画片等稳定、可控的内容服务，更符合家庭用户的实际需求。该观点实质上是对“车机是否应该复制手机生态”这一行业命题的冷静反思，强调车机软件生态应围绕安全边界与场景价值构建，而非盲目追求应用数量。",
+          "summary_en": "【Event Overview】An automotive blogger analyzes why Tesla has long refrained from opening a third-party app store on its infotainment system, arguing it is a deliberate safety and liability trade-off rather than a hollow promise. The core argument: the huge gap in user base between phones and cars leaves developers unmotivated to adapt apps for vehicles; more critically, the head unit is deeply coupled with braking and steering controls, so allowing third-party installs would introduce uncontrollable safety risks and accident liability issues. The blogger suggests resources are better spent on rear-seat entertainment such as cartoons for children, which is stable, controllable, and matches family user needs. This view is essentially a sober reflection on whether car infotainment should replicate the phone ecosystem, emphasizing that software ecology should be built around safety boundaries and scenario value rather than app quantity.",
+          "summary_en_placeholder": ""
+        },
+        {
+          "title": "哪些车有生态互联？哈弗H6手车互联实测，3个维度说透+FAQ",
+          "url": "/go/v1/Aajinigj-_Slax16SAFc6UniXEo3w7rLimWS54XZgEWg1y9Nv5O9aC06g1-aYzU7azNtb9QY-jvu6HY-n0av6hR1iWohiDFCOA5A67pl0_Fua24T2qa2_vFCUC9mBmtvVV7VkDlcQC6VDAczPyu1fs49G9AU2nslM5cr5bI5fj90ardYxKcILuheOWd4s8u2FWGAq-q7q1BkZXeAoQ1gUuIB",
+          "site_name": "汽车媒体",
+          "publish_date": "2026-12-11",
+          "tags": [
+            "哈弗",
+            "HiCar",
+            "Carlink",
+            "手车互联",
+            "咖啡智能"
+          ],
+          "summary": "【事件概述】该内容对哈弗H6的手车互联能力进行了实测，重点覆盖HUAWEI HiCar与ICCOA Carlink两大主流互联方案。实测显示，车机与手机无需线材即可实现无线直连，连接后手机应用生态可映射至车机大屏，配合咖啡智能语音助手与DMS人脸识别，形成从身份识别到服务接续的完整链路。文章从连接稳定性、生态丰富度、交互流畅性三个维度展开评测，并附FAQ解答常见疑问。其创新点在于将“手机生态上车”作为核心卖点，通过标准化互联协议降低用户迁移成本，让用户在车机端延续手机的使用习惯，而非被迫学习一套全新的车机应用体系。这代表了传统车企在自研车机生态能力不足时，借助手机厂商生态快速补齐体验短板的务实路径。",
+          "summary_en": "【Event Overview】This content tests the phone-car connectivity of the Haval H6, focusing on HUAWEI HiCar and ICCOA Carlink. The test shows wireless direct connection without cables, with the phone app ecosystem mapped onto the head unit screen, combined with Coffee Smart voice assistant and DMS facial recognition to form a complete chain from identity recognition to service continuity. The review covers connection stability, ecosystem richness, and interaction fluency, with an FAQ section. The innovation lies in positioning 'phone ecosystem on board' as a core selling point, using standardized connectivity protocols to lower user migration costs and let users continue phone habits on the car screen rather than learning a new in-car app system. This represents a pragmatic path for traditional automakers to quickly fill experience gaps by leveraging phone makers' ecosystems when self-developed capabilities are insufficient.",
+          "summary_en_placeholder": ""
+        },
+        {
+          "title": "理想多屏联动值得等吗？3个维度拆透手车互联与快拆屏+FAQ",
+          "url": "/go/v1/Aajinigj-_Slax16SAFc6UniXEo3w7rLimWS54XZkcuBl1H_43M0ryOLUKKP6Gwth6zKl50lQKrmMxj77wTCkjqlFaMMsAOvelyqiBZPbwevfVb3qzm5lS96Xu_kuh6bL5_pyllYOG3VQd3u1k_furrSNPckvu-H1BjYQ5qb6Ez2GN2dWlcfl6-4-eOMrR-9dijkcNFJxxS3cOUBVRDlrcYD",
+          "site_name": "汽车媒体",
+          "publish_date": "2026-12-13",
+          "tags": [
+            "理想汽车",
+            "OTA",
+            "CarPlay",
+            "HiCar",
+            "多屏联动",
+            "手车互联"
+          ],
+          "summary": "【事件概述】理想汽车在2025年这轮OTA中一次性将Apple CarPlay、HUAWEI HiCar、ICCOA Carlink三大主流手车互联平台搬上车，覆盖全新理想L系列等车型。该更新使理想车机从相对封闭的自研生态转向开放兼容，用户可根据自身手机品牌选择对应的互联方案，实现导航、音乐、通话等核心应用的无缝接续。文章从多屏联动、手车互联、快拆屏三个维度拆解体验，并附FAQ。其软件创新点在于“一次OTA、三平台全覆盖”的策略，大幅降低了用户因手机品牌差异而产生的体验割裂，同时多屏联动让前排导航与后排娱乐形成协同。这标志着头部新势力在生态策略上从“全栈自研”向“自研+开放”并行的转变，对行业具有风向标意义。",
+          "summary_en": "【Event Overview】In its 2025 OTA round, Li Auto brought three mainstream phone-car connectivity platforms—Apple CarPlay, HUAWEI HiCar, and ICCOA Carlink—onto its vehicles at once, covering the new L series. This update shifts Li Auto's head unit from a relatively closed self-developed ecosystem to open compatibility, letting users choose the connectivity solution matching their phone brand for seamless continuity of navigation, music, and calls. The article breaks down the experience across multi-screen linkage, phone-car connectivity, and detachable screens, with an FAQ. The software innovation is the 'one OTA, three platforms' strategy, greatly reducing experience fragmentation caused by phone brand differences, while multi-screen linkage coordinates front navigation with rear entertainment. This marks a shift among leading new forces from 'full-stack self-development' to 'self-development plus openness,' a bellwether for the industry.",
+          "summary_en_placeholder": ""
+        },
+        {
+          "title": "哪些车有生态互联？4大阵营差距比想象中大，选错手机少一半功能+FAQ",
+          "url": "/go/v1/Aajinigj-_Slax16SAFc6UniXEo3w7rLimWS54XZgb5K7Mppgpl85QsoPESzMGS5VQS_6nw1MWNq8G6juw5duL0lPG-h7IteIeoEMKZo0jUqqOrh_dXfw-iecd3odP8V2aqXS9kLVw5PrPnvbj8lZHtpPtV7ZySMw0zHTc5IwAgs3p3i-qxeVUtwZNMc36lnrvH-UIlj_0NeU-_bHkWSCUcD",
+          "site_name": "汽车媒体",
+          "publish_date": "2026-12-10",
+          "tags": [
+            "比亚迪",
+            "小米澎湃OS",
+            "鸿蒙",
+            "手车互联",
+            "生态阵营",
+            "CarPlay"
+          ],
+          "summary": "【事件概述】该内容系统梳理了2026年12月国内手车互联的四大阵营格局。比亚迪全品牌上线手车互联，支持小米、vivo、荣耀、OPPO等主流手机；小米汽车以澎湃OS打通“人车家”全场景，同时提供CarPlay兼容；华为鸿蒙通过HiCar构建跨设备协同；另有ICCOA Carlink等标准化方案。文章指出，不同阵营在功能覆盖上差距显著，用户若选错手机品牌，可能导致车机功能缺失近一半。其核心价值在于揭示了“手机品牌选择”已成为影响车机体验的关键变量，生态互联不再是单一功能，而是涉及手机、车机、家居多端协同的系统工程。这对消费者购车决策和车企生态策略均具有参考意义，也反映出行业正从“车机自研”走向“生态站队”的竞争新阶段。",
+          "summary_en": "【Event Overview】This content systematically maps the four major phone-car connectivity camps in China as of December 2026. BYD rolled out connectivity across all brands, supporting Xiaomi, vivo, Honor, OPPO and other mainstream phones; Xiaomi Auto uses HyperOS to connect people, car, and home while also offering CarPlay compatibility; Huawei HarmonyOS builds cross-device synergy via HiCar; and standardized solutions like ICCOA Carlink also exist. The article notes significant gaps in feature coverage across camps—choosing the wrong phone brand could cost users nearly half of car functions. Its core value lies in revealing that 'phone brand choice' has become a key variable affecting car experience; ecosystem connectivity is no longer a single feature but a system engineering involving phone, car, and home. This is reference for both consumer purchase decisions and automaker ecosystem strategies, reflecting the industry's shift from 'in-house development' to 'ecosystem alignment' competition.",
+          "summary_en_placeholder": ""
+        },
+        {
+          "title": "长安启源q05的车机系统可以安装第三方软件吗？",
+          "url": "/go/v1/AWSQ8HiaiJeaax16SAEZsl5uNdQofVY52ka0DVDAhXT_x40gEGfNyUFTKQc14QQh9XqX4zhifGTQT5Pl8VP18HxgZNw9YehuC53v-_VGHqLLAlJJ6vfeQfiu9NxTbiIvpAUFxo0xtws8VDBRoY3dzbRMF4VHHK7XvdMqmvSW-xjmMN_b9uPn5OF0HA2CqS5KRo_DB2053EclkzLEw1n4zAoJ",
+          "site_name": "汽车问答",
+          "publish_date": "2026-12-13",
+          "tags": [
+            "长安启源",
+            "天枢座舱",
+            "第三方应用",
+            "语音交互",
+            "方言识别"
+          ],
+          "summary": "【事件概述】该问答聚焦长安启源Q05车机系统能否安装第三方软件这一用户高频疑问。根据目前公开物料，官方并未明确说明是否支持第三方应用安装，已知的天枢智能座舱功能主要集中在语音交互、方言识别与车控指令层面。这意味着该车机的软件能力更偏向“封闭可控”的垂直整合路线，而非开放应用生态。其交互创新点在于方言识别，试图降低不同地域用户与车机对话的门槛，让语音控制更贴近自然语言习惯。然而，缺乏第三方应用安装能力意味着用户无法自行扩展车机功能，导航、音乐等核心服务高度依赖预装方案。这一案例折射出部分传统车企在车机生态上的保守策略：优先保障稳定性与可控性，牺牲部分扩展性。",
+          "summary_en": "【Event Overview】This Q&A addresses a high-frequency user question: whether the Changan Qiyuan Q05 head unit can install third-party software. Based on public materials, the official stance is unclear; known TianShu smart cockpit features focus on voice interaction, dialect recognition, and vehicle control commands. This suggests the head unit leans toward a 'closed and controllable' vertically integrated approach rather than an open app ecosystem. The interaction innovation is dialect recognition, aiming to lower the barrier for users from different regions to talk to the car and make voice control closer to natural language habits. However, lacking third-party install capability means users cannot extend functions themselves, with navigation and music highly dependent on pre-installed solutions. This case reflects some traditional automakers' conservative ecosystem strategy: prioritizing stability and controllability at the cost of extensibility.",
+          "summary_en_placeholder": ""
+        }
+      ],
+      "created_at": "2026-12-13 00:46:45"
+    },
+    {
       "date": "2026-12-12",
       "date_display": "12月12日",
       "weekday": "周六",
@@ -4610,85 +4701,6 @@
         }
       ],
       "created_at": "2026-08-18 11:03:38"
-    },
-    {
-      "date": "2026-08-17",
-      "date_display": "08月17日",
-      "weekday": "周一",
-      "news_count": 5,
-      "news": [
-        {
-          "title": "长安汽车与荣耀手机共建实验室 深蓝S05将搭荣耀车联3.0系统",
-          "url": "https://news.yiche.com/zonghexinwen/20260813/21112258917.html",
-          "site_name": "易车",
-          "publish_date": "2026-08-13",
-          "tags": [
-            "长安",
-            "荣耀",
-            "手车互联",
-            "生态融合"
-          ],
-          "summary": "【事件概述】长安汽车与荣耀终端宣布共建“联合创新开放实验室”，并宣布深蓝S05将首发搭载荣耀车联3.0系统。此次合作的核心在于从传统的手机投屏互联，升级为系统级生态融合。荣耀车联3.0预计将深度整合手机与车机的应用生态，实现手机应用无缝流转至车机，并可能利用手机算力增强车机性能。此举标志着车企与手机厂商的合作从简单的硬件适配，走向底层系统与服务的深度共创，旨在打破设备壁垒，为用户提供跨终端的无缝数字体验。\n\n【体验价值】从UX角度看，系统级融合能显著降低用户的学习成本。用户无需区分手机和车机是两个独立设备，熟悉的手机应用界面和操作逻辑可直接映射到车机，实现“无缝接力”。这种连续性体验减少了在驾驶场景下的操作分心，提升了从上车前到行驶中的体验一致性。\n\n【潜在槽点】系统级融合可能带来隐私安全挑战，手机与车机深度互联意味着更多个人数据（如通讯录、日程、位置）在车内被调用，用户对数据使用范围的掌控力可能被削弱。此外，深度绑定荣耀生态，可能对非荣耀手机用户不友好，形成新的生态壁垒。",
-          "summary_en": "【Event Overview】Changan Automobile and Honor announced a joint innovation lab, with the Shenlan S05 set to debut Honor's Car Connect 3.0 system. The core of this collaboration is upgrading from simple phone projection to system-level ecosystem integration, enabling seamless app flow and potentially leveraging phone computing power for the car. This marks a deep collaboration from hardware adaptation to underlying system and service co-creation. \n\n【Experience Value】From a UX perspective, system-level integration can significantly reduce the user's learning curve. Users don't need to distinguish between phone and car systems; familiar app interfaces and interactions can be mapped directly to the car, providing a 'seamless handoff' experience that enhances consistency and reduces distraction. \n\n【Potential Friction】Deep integration may raise privacy concerns, as more personal data is accessed in the car, potentially reducing user control. Additionally, deep binding to the Honor ecosystem could be unfriendly to non-Honor phone users, creating new ecosystem barriers."
-        },
-        {
-          "title": "蔚来 firefly 萤火虫 aster 紫菀 2.0.0 开启推送：新增沉浸桌面、无麦...",
-          "url": "https://www.ithome.com/0/989/603.htm",
-          "site_name": "IT之家",
-          "publish_date": "2026-08-14",
-          "tags": [
-            "蔚来",
-            "萤火虫",
-            "OTA",
-            "AI生图"
-          ],
-          "summary": "【事件概述】蔚来旗下品牌firefly萤火虫正式向旗下车型推送aster紫菀2.0.0版本OTA升级。本次升级覆盖智能座舱、智能伙伴lumo、整车体验及智能辅助驾驶。其中，座舱升级亮点包括新增“百变小萤”AI生图功能，用户可上传自定义图片，结合系统预设的AI创意模板生成专属车机壁纸，实现高度个性化的座舱视觉定制。此外，更新还涉及沉浸式桌面体验优化，旨在通过视觉和交互层面的改进，提升座舱的整体氛围感和操作沉浸感。\n\n【体验价值】AI生图功能将个性化定制从“选择预设”推向“创造内容”，极大满足了用户对座舱专属感的心理需求。沉浸式桌面则通过优化信息层级和视觉动效，减少干扰，让用户更专注于当前任务或享受氛围，提升了交互的愉悦感和情感连接。\n\n【潜在槽点】AI生图功能可能被视为“炫技”而非刚需，用户新鲜感过后使用频率可能下降。同时，生成内容的版权和审核问题需要关注。沉浸式桌面若动效过于复杂，可能增加视觉负担，甚至影响关键信息的获取效率，存在交互冗余的风险。",
-          "summary_en": "【Event Overview】NIO's sub-brand firefly is pushing the aster 2.0.0 OTA update, covering smart cockpit, AI assistant lumo, vehicle experience, and ADAS. A key feature is the 'Bianbian Xiaoying' AI image generation, allowing users to upload custom images and use preset AI templates to create personalized wallpapers. The update also includes an immersive desktop experience for better ambiance and interaction. \n\n【Experience Value】The AI image generation feature elevates personalization from 'selecting presets' to 'creating content', fulfilling users' desire for a unique cabin. The immersive desktop optimizes information hierarchy and visual dynamics, reducing distraction and enhancing emotional connection and interaction pleasure. \n\n【Potential Friction】The AI image generation might be seen as a gimmick rather than a necessity, with potentially low long-term usage. Content copyright and moderation are also concerns. Overly complex immersive animations could increase visual load and hinder information access, posing a risk of interaction redundancy."
-        },
-        {
-          "title": "重磅！AI座舱再添猛将，一汽-大众纯电新星正式接入豆包大模型",
-          "url": "https://www.sohu.com/a/1062997627_122066679",
-          "site_name": "搜狐汽车",
-          "publish_date": "2026-08-14",
-          "tags": [
-            "一汽-大众",
-            "豆包",
-            "大模型",
-            "语音交互"
-          ],
-          "summary": "【事件概述】火山引擎宣布，一汽-大众全新纯电旗舰ID.AURA T6已深度接入豆包大模型。该车型定位为“AI座舱”，旨在通过大模型技术提升语音交互的智能化水平。豆包大模型在2025年曾获全球AIGC座舱推理速度第一，其接入意味着ID.AURA T6的语音助手将具备更强的自然语言理解、多轮对话和内容生成能力，能够处理更复杂的指令，如“帮我规划一个去郊区露营的路线，并推荐适合的营地”，从而从“执行命令”向“理解意图”进化。\n\n【体验价值】接入大模型后，语音交互将从“命令式”转向“对话式”，用户可以用更自然、更口语化的方式与车辆沟通，降低了交互门槛。同时，大模型带来的推理能力提升，使车机能够处理模糊指令和复杂需求，提供更智能、更主动的服务，显著提升了交互效率和便捷性。\n\n【潜在槽点】大模型在车内的应用面临“幻觉”问题，即可能生成不准确或虚构的信息，在导航、车辆控制等安全关键场景下风险较高。此外，大模型对网络连接的依赖性强，在弱网或离线环境下功能可能受限，影响体验的稳定性。",
-          "summary_en": "【Event Overview】Volcano Engine announced that FAW-Volkswagen's new pure electric flagship ID.AURA T6 has deeply integrated the Doubao large model. The model, which previously won first place in global AIGC cockpit inference speed, will empower the voice assistant with enhanced natural language understanding, multi-turn dialogue, and content generation. This allows the system to handle complex commands and evolve from 'executing commands' to 'understanding intent'. \n\n【Experience Value】With the large model, voice interaction shifts from 'command-based' to 'conversational', allowing users to communicate more naturally and lowering the interaction barrier. The improved reasoning enables the system to handle ambiguous instructions and complex needs, providing smarter, more proactive services and significantly enhancing efficiency and convenience. \n\n【Potential Friction】Large models in cars face the 'hallucination' problem, potentially generating inaccurate or fabricated information, which is risky in safety-critical scenarios like navigation. Additionally, heavy reliance on network connectivity means functionality may be limited in weak or offline environments, affecting stability."
-        },
-        {
-          "title": "2026智能座舱多模态交互体验测评体系与芯片算力需求预测报告.docx",
-          "url": "https://max.book118.com/html/2026/0815/5343020241013304.shtm",
-          "site_name": "原创力文档",
-          "publish_date": "2026-08-16",
-          "tags": [
-            "多模态交互",
-            "评测体系",
-            "芯片算力",
-            "行业报告"
-          ],
-          "summary": "【事件概述】一份关于2026年智能座舱多模态交互体验测评体系与芯片算力需求预测的报告发布。报告指出，多模态交互体验的评测范式正从传统的主观评价主导向主客观融合演进。核心在于将人类感知的细腻度与机器测量的精准性对齐，在复杂车内场景中形成可量化、可复现、可解释的体验度量。这意味着行业正在建立更科学、更严谨的标准来评估语音、手势、视线等多种交互方式融合后的综合体验，而非仅凭主观感受。\n\n【体验价值】建立科学的评测体系对用户体验有间接但深远的正向价值。它促使车企在设计多模态交互时，有据可依，从“凭感觉”转向“凭数据”，从而更精准地发现和解决交互痛点。最终，用户将受益于更流畅、更自然、更符合直觉的交互系统，减少因交互逻辑混乱带来的学习成本和误操作。\n\n【潜在槽点】过度依赖客观评测数据可能忽略个体差异和情感体验等主观因素，导致“数据好看但体验不佳”的情况。同时，建立评测体系需要大量投入，可能加剧行业“内卷”，对中小车企形成压力。评测标准的统一也可能限制交互设计的创新空间，导致产品同质化。",
-          "summary_en": "【Event Overview】A report on the 2026 evaluation system for multi-modal interaction experience in smart cockpits and chip computing power demand predictions was released. It highlights that the evaluation paradigm is shifting from subjective assessment to a fusion of subjective and objective methods. The core is aligning human perceptual nuance with machine measurement precision to create quantifiable, reproducible, and explainable experience metrics in complex in-car scenarios. This indicates the industry is establishing more scientific standards to evaluate integrated interactions like voice, gesture, and gaze. \n\n【Experience Value】A scientific evaluation system has an indirect but profound positive impact on UX. It encourages car manufacturers to base design decisions on data rather than intuition, helping to identify and solve interaction pain points more accurately. Ultimately, users benefit from more fluid, natural, and intuitive interaction systems, reducing learning costs and errors. \n\n【Potential Friction】Over-reliance on objective metrics may overlook individual differences and emotional aspects, leading to situations where 'data looks good but experience is poor'. Establishing such systems requires significant investment, potentially intensifying industry competition and pressuring smaller companies. Standardization might also limit design innovation, leading to product homogenization."
-        },
-        {
-          "title": "2026年多屏联动怎么选？新国标强制盲操、物理按键回归，一文看懂+FAQ",
-          "url": "https://k.sina.cn/article_7879923805_1d5ae185d06801oz7e.html",
-          "site_name": "新浪",
-          "publish_date": "2026-08-16",
-          "tags": [
-            "多屏联动",
-            "盲操",
-            "物理按键",
-            "法规标准"
-          ],
-          "summary": "【事件概述】文章指出，自2026年7月1日起，新生产车辆的空调、音量等关键操纵件必须“基本可盲操”。这一新国标对当前盛行的“大屏化”和“多屏联动”趋势提出了新要求。文章分析了多屏联动如何从“信息孤岛”走向“全舱可流转”，并探讨了在法规强制要求下，物理按键如何回归，以及屏幕与物理旋钮融合的新方案。这标志着座舱交互设计在追求科技感的同时，必须回归安全与实用的本质。\n\n【体验价值】新国标强制“盲操”能力，从法规层面保障了驾驶安全，减少了驾驶员因操作触屏而分神的风险。物理按键的回归或与屏幕的融合，提供了更可靠的触觉反馈，允许驾驶员在视线不离开道路的情况下完成关键操作，提升了驾驶的安心感和对车辆的掌控感。\n\n【潜在槽点】“基本可盲操”的定义可能模糊，导致车企在执行时标准不一。物理按键的回归可能占用宝贵的中控台空间，与“极简”设计趋势相悖。如何在有限的屏幕和按键之间平衡功能与美学，对设计师提出了更高要求，处理不当可能造成交互逻辑混乱。",
-          "summary_en": "【Event Overview】The article highlights that starting July 1, 2026, new vehicles must ensure key controls like air conditioning and volume are 'basically operable by touch without looking'. This new national standard challenges the current trend of large screens and multi-screen linkage. It analyzes how multi-screen linkage evolves from 'information silos' to 'cabin-wide flow', and discusses the return of physical buttons and new solutions integrating screens with physical knobs under regulatory pressure. This marks a return to safety and practicality in interaction design. \n\n【Experience Value】The mandatory 'blind operation' capability ensures driving safety by reducing distraction from touchscreen use. The return or integration of physical buttons provides reliable tactile feedback, allowing drivers to perform key operations without taking their eyes off the road, enhancing a sense of security and control. \n\n【Potential Friction】The definition of 'basically operable by touch' may be vague, leading to inconsistent implementation. The return of physical buttons might conflict with minimalist design trends and occupy valuable console space. Balancing functionality and aesthetics between screens and buttons poses a significant design challenge, and poor execution could lead to confusing interaction logic."
-        }
-      ],
-      "created_at": "2026-08-17 11:08:00"
     }
   ]
 }
