@@ -4,92 +4,73 @@
       "date": "2026-12-13",
       "date_display": "12月13日",
       "weekday": "周日",
-      "news_count": 5,
+      "news_count": 4,
       "news": [
         {
-          "title": "车机不做 App 商店不是画饼，是安全件，后排放动画片更实在|特斯拉|车机|App 商店_新浪新闻",
-          "url": "/go/v1/AWSQ8HiaiJeaax16SAEZsl5uNdQofVY52ka0DVDAgPuhgFzvWQk24MTNdu8C5PFZ_az7XAzpl0lIZ37ueXzKApAlqe94a1DRWC8PGYH97EhNdU21XPp4n0uQ6KqsFOfOIuemQxsaYkkRkt8KZiNR_dz9P7_eKwt-tF58SOt-_czQdJ7ZW0C9lX2OFkuA9YgvcnxuCPs_C9WKVHUPwQ6NbCcRHGYTVZ9ZBg",
-          "site_name": "新浪新闻",
-          "publish_date": "2026-12-08",
-          "tags": [
-            "特斯拉",
-            "App商店",
-            "安全策略",
-            "第三方生态",
-            "开发者生态"
-          ],
-          "summary": "【事件概述】汽车博主针对特斯拉车机长期未开放第三方 App 商店的现象进行深度分析，指出其背后并非产品规划上的“画饼”，而是基于安全与责任边界的主动取舍。核心论点在于：手机与汽车的用户基数差异巨大，导致开发者缺乏足够动力为车机单独适配应用；更关键的是，车机深度耦合刹车、转向等车辆控制功能，一旦开放第三方应用安装，将引入不可控的安全风险与事故责任归属难题。博主认为，与其追求开放应用商店，不如将资源投入到后排娱乐场景，例如为后排屏幕提供动画片等稳定、可控的内容服务，更符合家庭用户的实际需求。该观点实质上是对“车机是否应该复制手机生态”这一行业命题的冷静反思，强调车机软件生态应围绕安全边界与场景价值构建，而非盲目追求应用数量。",
-          "summary_en": "【Event Overview】An automotive blogger analyzes why Tesla has long refrained from opening a third-party app store on its infotainment system, arguing it is a deliberate safety and liability trade-off rather than a hollow promise. The core argument: the huge gap in user base between phones and cars leaves developers unmotivated to adapt apps for vehicles; more critically, the head unit is deeply coupled with braking and steering controls, so allowing third-party installs would introduce uncontrollable safety risks and accident liability issues. The blogger suggests resources are better spent on rear-seat entertainment such as cartoons for children, which is stable, controllable, and matches family user needs. This view is essentially a sober reflection on whether car infotainment should replicate the phone ecosystem, emphasizing that software ecology should be built around safety boundaries and scenario value rather than app quantity.",
-          "summary_en_placeholder": ""
-        },
-        {
-          "title": "哪些车有生态互联？哈弗H6手车互联实测，3个维度说透+FAQ",
-          "url": "/go/v1/Aajinigj-_Slax16SAFc6UniXEo3w7rLimWS54XZgEWg1y9Nv5O9aC06g1-aYzU7azNtb9QY-jvu6HY-n0av6hR1iWohiDFCOA5A67pl0_Fua24T2qa2_vFCUC9mBmtvVV7VkDlcQC6VDAczPyu1fs49G9AU2nslM5cr5bI5fj90ardYxKcILuheOWd4s8u2FWGAq-q7q1BkZXeAoQ1gUuIB",
-          "site_name": "汽车媒体",
+          "title": "小鹏推送XOS 6.4.0版本，26万双Orin车主升级第二代VLA Lite",
+          "url": "https://news.qq.com/rain/a/20261211A07VXA00",
+          "site_name": "腾讯新闻",
           "publish_date": "2026-12-11",
           "tags": [
-            "哈弗",
-            "HiCar",
-            "Carlink",
-            "手车互联",
-            "咖啡智能"
-          ],
-          "summary": "【事件概述】该内容对哈弗H6的手车互联能力进行了实测，重点覆盖HUAWEI HiCar与ICCOA Carlink两大主流互联方案。实测显示，车机与手机无需线材即可实现无线直连，连接后手机应用生态可映射至车机大屏，配合咖啡智能语音助手与DMS人脸识别，形成从身份识别到服务接续的完整链路。文章从连接稳定性、生态丰富度、交互流畅性三个维度展开评测，并附FAQ解答常见疑问。其创新点在于将“手机生态上车”作为核心卖点，通过标准化互联协议降低用户迁移成本，让用户在车机端延续手机的使用习惯，而非被迫学习一套全新的车机应用体系。这代表了传统车企在自研车机生态能力不足时，借助手机厂商生态快速补齐体验短板的务实路径。",
-          "summary_en": "【Event Overview】This content tests the phone-car connectivity of the Haval H6, focusing on HUAWEI HiCar and ICCOA Carlink. The test shows wireless direct connection without cables, with the phone app ecosystem mapped onto the head unit screen, combined with Coffee Smart voice assistant and DMS facial recognition to form a complete chain from identity recognition to service continuity. The review covers connection stability, ecosystem richness, and interaction fluency, with an FAQ section. The innovation lies in positioning 'phone ecosystem on board' as a core selling point, using standardized connectivity protocols to lower user migration costs and let users continue phone habits on the car screen rather than learning a new in-car app system. This represents a pragmatic path for traditional automakers to quickly fill experience gaps by leveraging phone makers' ecosystems when self-developed capabilities are insufficient.",
-          "summary_en_placeholder": ""
-        },
-        {
-          "title": "理想多屏联动值得等吗？3个维度拆透手车互联与快拆屏+FAQ",
-          "url": "/go/v1/Aajinigj-_Slax16SAFc6UniXEo3w7rLimWS54XZkcuBl1H_43M0ryOLUKKP6Gwth6zKl50lQKrmMxj77wTCkjqlFaMMsAOvelyqiBZPbwevfVb3qzm5lS96Xu_kuh6bL5_pyllYOG3VQd3u1k_furrSNPckvu-H1BjYQ5qb6Ez2GN2dWlcfl6-4-eOMrR-9dijkcNFJxxS3cOUBVRDlrcYD",
-          "site_name": "汽车媒体",
-          "publish_date": "2026-12-13",
-          "tags": [
-            "理想汽车",
+            "小鹏",
+            "XOS",
             "OTA",
+            "VLA Lite",
             "CarPlay",
-            "HiCar",
-            "多屏联动",
-            "手车互联"
+            "辅助驾驶"
           ],
-          "summary": "【事件概述】理想汽车在2025年这轮OTA中一次性将Apple CarPlay、HUAWEI HiCar、ICCOA Carlink三大主流手车互联平台搬上车，覆盖全新理想L系列等车型。该更新使理想车机从相对封闭的自研生态转向开放兼容，用户可根据自身手机品牌选择对应的互联方案，实现导航、音乐、通话等核心应用的无缝接续。文章从多屏联动、手车互联、快拆屏三个维度拆解体验，并附FAQ。其软件创新点在于“一次OTA、三平台全覆盖”的策略，大幅降低了用户因手机品牌差异而产生的体验割裂，同时多屏联动让前排导航与后排娱乐形成协同。这标志着头部新势力在生态策略上从“全栈自研”向“自研+开放”并行的转变，对行业具有风向标意义。",
-          "summary_en": "【Event Overview】In its 2025 OTA round, Li Auto brought three mainstream phone-car connectivity platforms—Apple CarPlay, HUAWEI HiCar, and ICCOA Carlink—onto its vehicles at once, covering the new L series. This update shifts Li Auto's head unit from a relatively closed self-developed ecosystem to open compatibility, letting users choose the connectivity solution matching their phone brand for seamless continuity of navigation, music, and calls. The article breaks down the experience across multi-screen linkage, phone-car connectivity, and detachable screens, with an FAQ. The software innovation is the 'one OTA, three platforms' strategy, greatly reducing experience fragmentation caused by phone brand differences, while multi-screen linkage coordinates front navigation with rear entertainment. This marks a shift among leading new forces from 'full-stack self-development' to 'self-development plus openness,' a bellwether for the industry.",
-          "summary_en_placeholder": ""
+          "summary": "【事件概述】12月11日，小鹏汽车正式开启XOS 6.4.0版本系统推送，首批搭载双Orin芯片的车型将升级第二代VLA Lite蒸馏版辅助驾驶系统。本次OTA覆盖2024款P7+、2025款G6、G7、G9、X9及MONA M03 Max版本，惠及约26万车主。核心软件创新包括：VLA Lite蒸馏版以更小算力实现第二代视觉-语言-动作模型能力，提升城区辅助驾驶的泛化性；同时新增CarPlay功能，补齐苹果生态互联短板；鹏友守望等功能同步上线。这是小鹏史上最大规模辅助驾驶OTA，强调“车不用换、芯片不用加钱换新”的软件定义汽车理念。\n\n【体验价值】对老车主而言，VLA Lite蒸馏版让旧硬件获得新能力，CarPlay的加入则直接回应了苹果用户的互联刚需，减少手机支架依赖。OTA覆盖广、免费升级，强化了“常用常新”的品牌信任，UX层面体现了对存量用户体验的持续投入。\n\n【潜在槽点】VLA Lite作为蒸馏版，能力上限与全量版存在差距，用户可能产生“被阉割”的感知落差。CarPlay在非原生深度集成的车机上，常出现连接稳定性与分辨率适配问题。26万辆分批推送的节奏若过慢，易引发等待焦虑。",
+          "summary_en": "【Event Overview】On December 11, XPeng began rolling out XOS 6.4.0 to dual-Orin models, upgrading them to the second-generation VLA Lite distilled assisted-driving system. The OTA covers 2024 P7+, 2025 G6, G7, G9, X9, and MONA M03 Max, benefiting about 260,000 owners. Key software innovations include VLA Lite distilled version achieving second-gen vision-language-action capabilities on smaller compute, improving urban ADAS generalization; CarPlay is newly added to fill the Apple ecosystem gap; and Pengyou Shouwang features launch simultaneously. This is XPeng's largest ADAS OTA, emphasizing software-defined vehicles without hardware swaps.\n\n【Experience Value】For existing owners, VLA Lite brings new capabilities to old hardware, while CarPlay directly addresses Apple users' connectivity needs, reducing phone-mount reliance. Broad, free OTA reinforces 'ever-new' brand trust and sustained UX investment in existing users.\n\n【Potential Friction】As a distilled version, VLA Lite's capability ceiling differs from the full version, potentially creating a 'cut-down' perception. CarPlay on non-natively integrated systems often suffers connection stability and resolution adaptation issues. A slow phased rollout across 260,000 vehicles may cause waiting anxiety."
         },
         {
-          "title": "哪些车有生态互联？4大阵营差距比想象中大，选错手机少一半功能+FAQ",
-          "url": "/go/v1/Aajinigj-_Slax16SAFc6UniXEo3w7rLimWS54XZgb5K7Mppgpl85QsoPESzMGS5VQS_6nw1MWNq8G6juw5duL0lPG-h7IteIeoEMKZo0jUqqOrh_dXfw-iecd3odP8V2aqXS9kLVw5PrPnvbj8lZHtpPtV7ZySMw0zHTc5IwAgs3p3i-qxeVUtwZNMc36lnrvH-UIlj_0NeU-_bHkWSCUcD",
-          "site_name": "汽车媒体",
-          "publish_date": "2026-12-10",
+          "title": "尊界MPV推送首次OTA升级，百万级MPV迎来体验刷新",
+          "url": "https://news.yiche.com/hao/wenzhang/115374557/",
+          "site_name": "易车",
+          "publish_date": "2026-12-11",
           "tags": [
-            "比亚迪",
-            "小米澎湃OS",
-            "鸿蒙",
-            "手车互联",
-            "生态阵营",
-            "CarPlay"
+            "尊界",
+            "OTA",
+            "鸿蒙座舱",
+            "高端MPV",
+            "常用常新"
           ],
-          "summary": "【事件概述】该内容系统梳理了2026年12月国内手车互联的四大阵营格局。比亚迪全品牌上线手车互联，支持小米、vivo、荣耀、OPPO等主流手机；小米汽车以澎湃OS打通“人车家”全场景，同时提供CarPlay兼容；华为鸿蒙通过HiCar构建跨设备协同；另有ICCOA Carlink等标准化方案。文章指出，不同阵营在功能覆盖上差距显著，用户若选错手机品牌，可能导致车机功能缺失近一半。其核心价值在于揭示了“手机品牌选择”已成为影响车机体验的关键变量，生态互联不再是单一功能，而是涉及手机、车机、家居多端协同的系统工程。这对消费者购车决策和车企生态策略均具有参考意义，也反映出行业正从“车机自研”走向“生态站队”的竞争新阶段。",
-          "summary_en": "【Event Overview】This content systematically maps the four major phone-car connectivity camps in China as of December 2026. BYD rolled out connectivity across all brands, supporting Xiaomi, vivo, Honor, OPPO and other mainstream phones; Xiaomi Auto uses HyperOS to connect people, car, and home while also offering CarPlay compatibility; Huawei HarmonyOS builds cross-device synergy via HiCar; and standardized solutions like ICCOA Carlink also exist. The article notes significant gaps in feature coverage across camps—choosing the wrong phone brand could cost users nearly half of car functions. Its core value lies in revealing that 'phone brand choice' has become a key variable affecting car experience; ecosystem connectivity is no longer a single feature but a system engineering involving phone, car, and home. This is reference for both consumer purchase decisions and automaker ecosystem strategies, reflecting the industry's shift from 'in-house development' to 'ecosystem alignment' competition.",
-          "summary_en_placeholder": ""
+          "summary": "【事件概述】12月，尊界MPV迎来上市后的首次OTA升级，覆盖尊界V800与尊界V680两款旗舰车型。作为百万级MPV，此次升级聚焦软件体验刷新，涉及座舱交互逻辑优化、场景模式扩展与系统稳定性提升。官方强调“硬件预埋与软件迭代重塑整车价值”，将“常用常新”作为高端用户判断车辆持续进化能力的核心标准。虽然具体功能清单未完全披露，但首次OTA对百万级产品具有象征意义：它标志着传统豪华MPV开始以软件迭代节奏参与竞争，而非依赖一次性硬件堆砌。升级内容预计包括后排娱乐系统交互优化、多音区语音控制细化以及商务场景一键联动等。\n\n【体验价值】对百万级MPV用户而言，首次OTA传递了“车辆会持续增值”的信号。后排商务场景的交互优化直接提升接待体验，多音区语音细化让不同座位乘客互不干扰，场景一键联动则降低商务出行的操作繁琐度，强化高端定位的仪式感。\n\n【潜在槽点】首次OTA功能深度有限，若仅为稳定性修补和少量场景扩展，难以匹配“百万级”用户对颠覆性体验的期待。高端用户对升级失败的容忍度极低，OTA过程中的车辆不可用状态若缺乏优雅的补偿方案，反而损害豪华感知。",
+          "summary_en": "【Event Overview】In December, Zunjie MPV received its first OTA update since launch, covering flagship V800 and V680 models. As a million-yuan-class MPV, the update focuses on cockpit interaction logic optimization, scenario mode expansion, and system stability. The official narrative emphasizes 'hardware pre-embedding and software iteration reshaping vehicle value,' positioning 'ever-new' as the core standard for high-end users judging continuous evolution. While the full feature list is undisclosed, the first OTA is symbolic: traditional luxury MPVs are beginning to compete on software iteration cadence rather than one-time hardware stacking. Expected updates include rear entertainment interaction optimization, refined multi-zone voice control, and one-tap business scenario linkage.\n\n【Experience Value】For million-yuan MPV users, the first OTA signals that the vehicle will continuously appreciate. Rear business scenario optimization directly improves reception experience, multi-zone voice refinement lets passengers interact without interference, and one-tap scenario linkage reduces business travel friction, reinforcing high-end ritual.\n\n【Potential Friction】First OTA depth is limited; if it's merely stability patches and minor scenario expansion, it fails to match million-yuan users' expectations for disruptive experience. High-end users have extremely low tolerance for update failures; an inelegant compensation plan during vehicle-unavailable OTA states would damage luxury perception."
         },
         {
-          "title": "长安启源q05的车机系统可以安装第三方软件吗？",
-          "url": "/go/v1/AWSQ8HiaiJeaax16SAEZsl5uNdQofVY52ka0DVDAhXT_x40gEGfNyUFTKQc14QQh9XqX4zhifGTQT5Pl8VP18HxgZNw9YehuC53v-_VGHqLLAlJJ6vfeQfiu9NxTbiIvpAUFxo0xtws8VDBRoY3dzbRMF4VHHK7XvdMqmvSW-xjmMN_b9uPn5OF0HA2CqS5KRo_DB2053EclkzLEw1n4zAoJ",
-          "site_name": "汽车问答",
+          "title": "奔驰EQE SUV 500评测：三屏零层级交互值不值？3个维度说透+FAQ",
+          "url": "https://auto.sina.cn/2026-12-08/detail-inkciwkh3185250.d.html",
+          "site_name": "新浪汽车",
+          "publish_date": "2026-12-08",
+          "tags": [
+            "奔驰",
+            "MBUX",
+            "零层级交互",
+            "三屏联动",
+            "UX设计"
+          ],
+          "summary": "【事件概述】奔驰EQE SUV 500的座舱评测聚焦其核心交互设计：超联屏将导航、车辆信息和娱乐分区显示，中控屏支持触摸，关键逻辑是“零层级菜单”——空调控制区常驻首屏，无需进入二级菜单反复切换。这一设计理念旨在减少驾驶时的操作分心，将高频功能（温度、风量）固定在视线与触手可及的位置。三块液晶屏各司其职，仪表屏专注驾驶信息，中控屏承担主要交互，副驾屏提供娱乐补充。评测从交互设计、屏幕分工、实际驾驶场景三个维度拆解，探讨零层级逻辑在豪华品牌中的落地完成度与用户适应成本。\n\n【体验价值】零层级菜单是UX领域的经典解法：将最高频操作从深层级中解放，直接降低驾驶分心风险。空调常驻首屏符合“最小认知负荷”原则，三屏分区避免信息过载，让驾驶员与乘客各取所需，整体交互逻辑清晰、可预期。\n\n【潜在槽点】零层级常驻区域会挤占首屏空间，导致其他功能入口被压缩，用户若想调整非常驻功能仍需进入菜单。三屏物理布局对副驾屏的利用率存疑，多数场景下副驾屏可能沦为装饰。触摸中控屏在颠簸路况下的盲操作精度仍不如实体按键。",
+          "summary_en": "【Event Overview】The Mercedes EQE SUV 500 cockpit review focuses on its core interaction design: the hyperscreen partitions navigation, vehicle info, and entertainment, with touch-enabled center display. The key logic is 'zero-layer menu'—climate controls stay permanently on the first screen, eliminating repeated二级 menu switching. This aims to reduce driving distraction by fixing high-frequency functions within sight and reach. Three LCD screens divide labor: instrument cluster for driving info, center screen for primary interaction, passenger screen for entertainment. The review dissects interaction design, screen division, and real driving scenarios across three dimensions, assessing zero-layer logic's implementation completeness and user adaptation cost in a luxury brand.\n\n【Experience Value】Zero-layer menu is a classic UX solution: liberating high-frequency operations from deep hierarchies directly reduces distraction risk. Persistent climate controls on the first screen follow the 'minimum cognitive load' principle, while three-screen partitioning avoids information overload, letting driver and passengers each get what they need with clear, predictable logic.\n\n【Potential Friction】Persistent zero-layer zones squeeze first-screen space, compressing other function entries; adjusting non-persistent features still requires menus. Passenger screen utilization is questionable—in most scenarios it may become decorative. Touch precision for blind operation on bumpy roads still lags behind physical buttons."
+        },
+        {
+          "title": "AI语音助手多模态交互技术升级|鸿蒙座舱|大模型|DeepSeek",
+          "url": "https://auto.sina.cn/2026-12-13/detail-inkcyipp3693955.d.html",
+          "site_name": "新浪汽车",
           "publish_date": "2026-12-13",
           "tags": [
-            "长安启源",
-            "天枢座舱",
-            "第三方应用",
-            "语音交互",
-            "方言识别"
+            "鸿蒙座舱",
+            "大模型",
+            "DeepSeek",
+            "多模态交互",
+            "自然对话",
+            "BMW"
           ],
-          "summary": "【事件概述】该问答聚焦长安启源Q05车机系统能否安装第三方软件这一用户高频疑问。根据目前公开物料，官方并未明确说明是否支持第三方应用安装，已知的天枢智能座舱功能主要集中在语音交互、方言识别与车控指令层面。这意味着该车机的软件能力更偏向“封闭可控”的垂直整合路线，而非开放应用生态。其交互创新点在于方言识别，试图降低不同地域用户与车机对话的门槛，让语音控制更贴近自然语言习惯。然而，缺乏第三方应用安装能力意味着用户无法自行扩展车机功能，导航、音乐等核心服务高度依赖预装方案。这一案例折射出部分传统车企在车机生态上的保守策略：优先保障稳定性与可控性，牺牲部分扩展性。",
-          "summary_en": "【Event Overview】This Q&A addresses a high-frequency user question: whether the Changan Qiyuan Q05 head unit can install third-party software. Based on public materials, the official stance is unclear; known TianShu smart cockpit features focus on voice interaction, dialect recognition, and vehicle control commands. This suggests the head unit leans toward a 'closed and controllable' vertically integrated approach rather than an open app ecosystem. The interaction innovation is dialect recognition, aiming to lower the barrier for users from different regions to talk to the car and make voice control closer to natural language habits. However, lacking third-party install capability means users cannot extend functions themselves, with navigation and music highly dependent on pre-installed solutions. This case reflects some traditional automakers' conservative ecosystem strategy: prioritizing stability and controllability at the cost of extensibility.",
-          "summary_en_placeholder": ""
+          "summary": "【事件概述】大模型正在加速上车，重塑车载语音助手的交互范式。新世代BMW i3的AI语音助手采用阿里与DeepSeek的大语言模型，并经过本土化定制，交互更聪明；天籁·鸿蒙座舱的语音助手无需用户记忆固定提示词，老人小孩都能以日常说话方式下达指令。核心升级在于上下文理解能力：传统语音助手在追问同一问题时容易断片，而大模型加持后可维持多轮对话的语义连贯性，支持模糊指令与口语化表达。多模态融合进一步将视觉、语音与车辆信号结合，使语音助手能结合场景（如“我冷了”自动调温）做出主动推断，而非机械匹配关键词。\n\n【体验价值】自然对话大幅降低语音交互门槛，老人小孩无需学习固定话术，多轮上下文让复杂指令（如“找一家附近不辣的川菜馆并导航”）一次完成。大模型带来的语义理解力使语音助手从“命令执行器”进化为“对话伙伴”，显著提升驾驶场景下的操作效率与情感体验。\n\n【潜在槽点】大模型推理的实时性与确定性是硬伤：云端往返延迟可能导致语音响应变慢，端侧算力受限则影响离线可用性。模型“幻觉”在车载场景风险极高，若错误理解导航或空调指令，可能引发安全隐患。此外，多轮对话产生的语音数据隐私边界需明确。",
+          "summary_en": "【Event Overview】Large models are accelerating into vehicles, reshaping voice assistant interaction. The new BMW i3's AI assistant uses Alibaba and DeepSeek LLMs with localization for smarter interaction; Nissan Altima's HarmonyOS cockpit assistant requires no fixed prompts, letting elderly and children issue commands in daily speech. The core upgrade is contextual understanding: traditional assistants lose track when follow-up questions arise, while LLM-powered ones maintain multi-turn semantic coherence, supporting fuzzy and colloquial expressions. Multimodal fusion combines vision, voice, and vehicle signals, enabling proactive inference (e.g., 'I'm cold' triggers temperature adjustment) rather than keyword matching.\n\n【Experience Value】Natural dialogue drastically lowers the voice interaction barrier; elderly and children need no fixed phrases, and multi-turn context completes complex commands (e.g., 'find a nearby non-spicy Sichuan restaurant and navigate') in one go. LLM semantic understanding evolves the assistant from 'command executor' to 'conversation partner,' significantly improving driving efficiency and emotional experience.\n\n【Potential Friction】LLM inference latency and determinism are pain points: cloud round-trips may slow responses, while on-device compute limits offline availability. Model 'hallucinations' are high-risk in driving scenarios—misunderstanding navigation or climate commands could cause safety hazards. Privacy boundaries for multi-turn voice data also need clarity."
         }
       ],
-      "created_at": "2026-12-13 00:46:45"
+      "created_at": "2026-12-13 00:46:45",
+      "updated_at": "2026-12-13 23:51:20"
     },
     {
       "date": "2026-12-12",
