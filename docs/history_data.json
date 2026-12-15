@@ -1,6 +1,80 @@
 {
   "records": [
     {
+      "date": "2026-12-16",
+      "date_display": "12月16日",
+      "weekday": "周三",
+      "news_count": 4,
+      "news": [
+        {
+          "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
+          "url": "https://news.qq.com/rain/a/20261210A0006700",
+          "site_name": "腾讯新闻",
+          "publish_date": "2026-12-10",
+          "tags": [
+            "吉利",
+            "AIOS",
+            "生成式UI",
+            "空间智能体",
+            "零层级交互",
+            "多模态"
+          ],
+          "summary": "【事件概述】吉利汽车研究院与Unity中国在上海签署协议成立联合研究中心，直接瞄准下一代车机交互范式。核心研究方向包括：面向AI原生座舱（AIOS）演进，推动从「人找服务」到「服务找人」的零层级交互变革；共建空间智能体架构，依托智能体记忆驱动实现千人千面的生成式UI、超级Launcher及AI 3D空间交互评价体系；在视听层面探索2D结合3D的空间渲染、空间音频与多感官联动；在主动服务层面通过多模态交互与记忆管理，让车机从被动应答转向主动预判用户需求。\n\n【体验价值】零层级交互与生成式UI有望从根本上消解传统车机多级菜单的导航负担，让界面主动适配用户习惯而非反之，对降低驾驶分心具有实质意义。\n\n【潜在槽点】生成式UI的千人千面意味着界面不可预期，用户学习成本与品牌一致性管控难度陡增；智能体记忆涉及大量用户行为数据，隐私边界与数据归属亟待明确；从研究到量产落地周期长，实际效果存疑。",
+          "summary_en": "【Event Overview】Geely Research Institute and Unity China established a joint research center in Shanghai targeting next-gen cockpit interaction. Key directions: AI-native cockpit (AIOS) evolution toward zero-level interaction where 'services find the user'; spatial agent architecture with memory-driven generative UI, super Launcher, and AI 3D spatial interaction evaluation; 2D+3D spatial rendering, spatial audio, and multi-sensory integration; proactive service via multimodal interaction and memory management.\n\n【Experience Value】Zero-level interaction and generative UI could fundamentally eliminate multi-level menu navigation burden, letting the interface adapt to users rather than vice versa—meaningful for reducing driving distraction.\n\n【Potential Friction】Generative UI's per-user variability makes interface unpredictable, raising learning costs and brand consistency challenges; agent memory involves massive behavioral data with unclear privacy boundaries; long path from research to production."
+        },
+        {
+          "title": "小鹏汽车 XOS 6.4.0 开启推送，首批双 Orin 车型升级第二代 VLA Lite",
+          "url": "https://www.ithome.com/1/040/236.htm",
+          "site_name": "IT之家",
+          "publish_date": "2026-12-11",
+          "tags": [
+            "小鹏",
+            "XOS",
+            "OTA",
+            "CarPlay",
+            "VLA",
+            "动态壁纸",
+            "座舱焕新"
+          ],
+          "summary": "【事件概述】小鹏汽车于12月11日开启XOS 6.4.0大规模OTA推送，覆盖2024款P7+、2025款G6/G7/G9/X9及MONA M03 Max版本共6款双Orin车型。本次升级核心包括：图灵VLA 2.0 Lite蒸馏版模型上车，提升辅助驾驶能力；座舱体验焕新，新增动态壁纸；Apple CarPlay正式上线，补齐iPhone用户互联短板；此外还包含鹏友守望等功能更新。这是小鹏史上最大规模辅助驾驶OTA，但硬门槛卡在Max版本，低配车型无法享受。\n\n【体验价值】CarPlay上线直接回应了iPhone用户长期诉求，降低手机车机切换摩擦；动态壁纸为座舱视觉个性化提供低门槛入口，提升日常新鲜感。\n\n【潜在槽点】功能升级与Max版本强绑定，低配车主被排除在外易引发不满；CarPlay作为第三方方案与自研生态存在入口竞争，可能分散用户对原生功能的注意力；VLA Lite为蒸馏版，实际体验与满血版差距需验证。",
+          "summary_en": "【Event Overview】XPeng launched XOS 6.4.0 OTA on Dec 11, covering 6 dual-Orin models (2024 P7+, 2025 G6/G7/G9/X9, MONA M03 Max). Core updates: Turing VLA 2.0 Lite distilled model for ADAS; cockpit refresh with dynamic wallpapers; Apple CarPlay officially added; Pengyou Watch features. Largest ADAS OTA in XPeng history, but gated to Max trims.\n\n【Experience Value】CarPlay addresses long-standing iPhone user demands, reducing phone-to-car switching friction; dynamic wallpapers offer low-barrier visual personalization.\n\n【Potential Friction】Feature gating to Max trims alienates lower-trim owners; CarPlay competes with native ecosystem for entry attention; VLA Lite's distilled version may underdeliver vs. full version."
+        },
+        {
+          "title": "比亚迪腾势 Z9S 新一轮 OTA 升级：新增电吸门解闭锁音效、下车泊入车位自选",
+          "url": "https://www.ithome.com/1/040/530.htm",
+          "site_name": "IT之家",
+          "publish_date": "2026-12-12",
+          "tags": [
+            "腾势",
+            "OTA",
+            "泊车辅助",
+            "哨兵模式",
+            "车载网络",
+            "音效"
+          ],
+          "summary": "【事件概述】比亚迪腾势Z9S推送新一轮OTA升级，覆盖泊车辅助、高快领航、闪充体验及车载网络稳定性等多项优化。亮点功能包括：下车泊入支持车位自选，泊车失败可自动下电并电话通知用户；领航辅助变道与减速策略更顺畅；哨兵模式耗电降低；新增电吸门解闭锁音效，提升仪式感与听觉反馈。此次升级体现了腾势在细节体验打磨上的持续投入，尤其是泊车失败自动通知机制，解决了用户离车后的信息盲区问题。\n\n【体验价值】泊车失败自动电话通知填补了用户离车后的信息断层，减少焦虑；电吸门音效虽小但强化了操作确认感，属于低成本高感知的体验优化。\n\n【潜在槽点】泊车失败自动拨打电话涉及用户联系方式调用，隐私授权与误拨风险需管控；音效类更新对部分用户可能构成听觉干扰，缺乏关闭选项则易引发反感；哨兵模式降耗幅度未量化，实际效果待验证。",
+          "summary_en": "【Event Overview】Denza Z9S pushed a new OTA covering parking assist, highway navigation, flash charging, and network stability. Highlights: self-selected parking spot for exit-park, auto power-off with phone notification on parking failure; smoother lane-change/deceleration in navigation assist; reduced sentry mode power draw; new soft-close door lock/unlock sound effects. The parking-failure phone notification addresses post-exit information gaps.\n\n【Experience Value】Auto phone notification on parking failure fills the post-exit information gap, reducing anxiety; door sound effects reinforce operation confirmation at low cost.\n\n【Potential Friction】Auto-dialing on parking failure involves phone number access—privacy authorization and misdial risks need control; sound effects may annoy some users without an off switch; sentry power reduction unquantified."
+        },
+        {
+          "title": "哈曼 Ready Link Marketplace 荣获高工金球奖「年度全球化标杆金奖」",
+          "url": "https://www.toutiao.com/article/7717493926294290985/",
+          "site_name": "今日头条",
+          "publish_date": "2026-12-10",
+          "tags": [
+            "哈曼",
+            "应用商店",
+            "生态平台",
+            "全球化",
+            "车载应用",
+            "三星"
+          ],
+          "summary": "【事件概述】三星电子旗下哈曼宣布，其面向海外市场的车载应用商店及生态管理平台Ready Link Marketplace荣获高工智能汽车第十届年会暨2026年度金球奖「年度全球化标杆金奖」。该平台定位为车载应用分发与生态管理基础设施，帮助车企在海外市场快速构建应用商店能力，解决不同区域应用合规、支付、内容审核等本地化难题。获奖反映了行业对车载应用生态平台化、全球化趋势的认可，也凸显了第三方生态服务商在车企出海过程中的价值。\n\n【体验价值】平台化应用商店可缩短车企海外市场应用生态建设周期，用户能更快获得本地化应用与服务，减少「车到了应用没到」的体验断层。\n\n【潜在槽点】第三方平台主导应用分发可能削弱车企对用户体验的直接掌控，界面风格与交互逻辑的一致性难保障；跨区域合规与数据跨境问题复杂，落地效率未必如宣传般顺畅；对国内用户而言该平台暂无直接感知。",
+          "summary_en": "【Event Overview】Harman (Samsung subsidiary) announced its overseas-focused in-vehicle app store and ecosystem management platform Ready Link Marketplace won the 'Globalization Benchmark Gold Award' at the 10th GGAI annual conference. The platform serves as app distribution and ecosystem infrastructure, helping automakers quickly build app store capabilities in overseas markets while addressing regional compliance, payment, and content review challenges. The award reflects industry recognition of platform-based, globalized in-vehicle app ecosystems.\n\n【Experience Value】Platform-based app stores shorten overseas ecosystem build cycles, letting users access localized apps faster and reducing the 'car arrived but apps didn't' gap.\n\n【Potential Friction】Third-party platform dominance may weaken automakers' direct control over UX consistency; cross-region compliance and data transfer complexities may slow real-world rollout; no direct impact for domestic users."
+        }
+      ],
+      "created_at": "2026-12-16 05:30:35"
+    },
+    {
       "date": "2026-12-13",
       "date_display": "12月13日",
       "weekday": "周日",
@@ -4631,57 +4705,6 @@
         }
       ],
       "created_at": "2026-08-20 11:04:54"
-    },
-    {
-      "date": "2026-08-18",
-      "date_display": "08月18日",
-      "weekday": "周二",
-      "news_count": 3,
-      "news": [
-        {
-          "title": "大模型在座舱领域的创新探讨",
-          "url": "https://www.eet-china.com/mp/a516943.html",
-          "site_name": "电子工程专辑",
-          "publish_date": "2026-08-14",
-          "tags": [
-            "AI大模型",
-            "语音交互",
-            "主动服务",
-            "场景智能"
-          ],
-          "summary": "【事件概述】本文深入探讨了大模型在智能座舱领域的创新应用，指出座舱助手已从简单的“聊天机器人”进化为能理解复杂意图、主动执行任务的“超级助手”。文章重点介绍了吉利银河M9搭载的阶跃星辰端到端语音大模型，该模型在2026年CES上被外国观众称为“最具活人感”的语音交互体验。此外，文章还提及了OpenClaw作为座舱Agent的“操作系统”的概念，预示着座舱软件架构正从功能堆叠向以AI为核心的智能体生态演进。这一转变的核心在于，大模型不再仅仅是语音识别的工具，而是成为理解用户需求、调度座舱功能、提供个性化服务的中央大脑，标志着座舱交互从“被动响应”向“主动服务”的关键跃迁。\n\n【体验价值】从UX视角看，端到端语音大模型的最大价值在于降低了交互成本。用户无需记忆特定指令，用自然语言即可完成复杂操作，如“我有点冷”系统自动调节空调并关闭车窗。这种“活人感”交互大幅提升了对话的流畅度和自然度，减少了认知负担，让驾驶者能更专注于驾驶，体验从“工具感”向“伙伴感”转变。\n\n【潜在槽点】端到端大模型存在“幻觉”风险，可能误解指令并执行错误操作，尤其在驾驶等高风险场景下后果严重。此外，大模型的运行需要消耗大量算力，可能导致车机发热和功耗增加，影响续航。用户对AI决策的不透明性也可能产生不信任感，需要车企在交互设计上提供清晰的反馈和撤销机制。",
-          "summary_en": "【Event Overview】This article explores the innovative application of large models in smart cockpits, noting that cockpit assistants have evolved from simple 'chatbots' to 'super assistants' capable of understanding complex intent and proactively executing tasks. It highlights the end-to-end voice large model by StepFun in Geely Galaxy M9, praised as the 'most human-like' voice interaction at CES 2026. The article also introduces OpenClaw as an 'operating system' for cockpit Agents, indicating a shift from feature-stacking to an AI-centric intelligent agent ecosystem. This transformation marks a key leap from 'passive response' to 'proactive service' in cockpit interaction.\n\n【Experience Value】From a UX perspective, the primary value of end-to-end voice large models is reducing interaction costs. Users can perform complex operations using natural language without memorizing specific commands, such as saying 'I'm a bit cold' to trigger automatic AC adjustment and window closing. This 'human-like' interaction significantly enhances conversational fluency and naturalness, reducing cognitive load and allowing drivers to focus more on driving.\n\n【Potential Friction】End-to-end large models risk 'hallucinations', potentially misinterpreting commands and executing wrong actions, which is critical in high-risk driving scenarios. Additionally, running large models consumes significant computing power, potentially causing device heating and increased energy consumption. Users may also distrust AI decision-making opacity, requiring clear feedback and undo mechanisms in interaction design."
-        },
-        {
-          "title": "小米澎湃OS 4，正式开启升级推送",
-          "url": "https://news.qq.com/rain/a/20260815A0CE1100",
-          "site_name": "腾讯新闻",
-          "publish_date": "2026-08-15",
-          "tags": [
-            "小米",
-            "澎湃OS",
-            "OTA",
-            "AI大模型"
-          ],
-          "summary": "【事件概述】小米新一代澎湃OS 4系列正式开启Beta招募升级，此次升级未提前预热或召开发布会，而是直接开放推送。据相关体验报道，澎湃OS 4是MIUI改名后升级最大的一代，不仅在UI设计、流畅程度、发热控制、系统功能上有了明显改善，还加入了小米最新的MiMo大模型。该系统预计将深度整合AI能力，在系统层面实现智能调度、个性化推荐和主动服务。对于小米汽车用户而言，澎湃OS 4的升级可能带来更流畅的手车互联体验、更智能的语音助手以及更丰富的跨端应用流转能力，进一步强化小米“人车家全生态”的战略布局。此次OTA推送也体现了小米在软件迭代速度和用户参与度上的新策略。\n\n【体验价值】澎湃OS 4的升级核心价值在于“流畅性”和“智能性”的双重提升。UI设计和系统流畅度的改善直接降低了用户的操作挫败感，提升了日常使用的愉悦度。MiMo大模型的加入则让系统具备更强的学习和预测能力，能够根据用户习惯智能预加载应用、优化资源分配，实现“越用越懂你”的个性化体验，减少用户主动设置的负担。\n\n【潜在槽点】大版本OTA升级可能带来兼容性问题，部分老款设备或第三方应用可能出现闪退、卡顿等不稳定现象。用户需要重新适应新的UI和交互逻辑，存在一定的学习成本。此外，MiMo大模型的本地运行可能占用更多存储空间和系统资源，对中低端设备的性能造成压力。Beta版本的稳定性也存疑，可能影响用户的日常使用。",
-          "summary_en": "【Event Overview】Xiaomi's new HyperOS 4 series has officially begun Beta recruitment upgrades, without prior hype or a launch event. Reports indicate it's the biggest upgrade since MIUI was renamed, with significant improvements in UI design, smoothness, heat control, and system functions, plus the integration of Xiaomi's latest MiMo large model. The system is expected to deeply integrate AI capabilities for intelligent scheduling, personalized recommendations, and proactive services. For Xiaomi car users, this upgrade may bring smoother phone-car connectivity, smarter voice assistants, and richer cross-device app flow capabilities, strengthening Xiaomi's 'Human x Car x Home' ecosystem strategy.\n\n【Experience Value】The core value of the HyperOS 4 upgrade lies in dual improvements in 'smoothness' and 'intelligence'. UI design and system fluency improvements directly reduce user frustration and enhance daily usage pleasure. The MiMo large model enables the system to learn and predict user habits, intelligently pre-loading apps and optimizing resource allocation for a personalized 'understands you better over time' experience, reducing the burden of manual settings.\n\n【Potential Friction】Major OTA upgrades may bring compatibility issues, with some older devices or third-party apps experiencing crashes or lag. Users need to adapt to new UI and interaction logic, incurring learning costs. Additionally, local operation of the MiMo model may consume more storage and system resources, pressuring mid-to-low-end devices. Beta version stability is also questionable, potentially affecting daily use."
-        },
-        {
-          "title": "沉浸式游戏座舱怎么选？3大维度拆解理想L8/荣威家越07/华为鸿蒙+FAQ",
-          "url": "https://auto.sina.cn/2026-08-16/detail-ininmtkf0232606.d.html?vt=4",
-          "site_name": "新浪汽车",
-          "publish_date": "2026-08-16",
-          "tags": [
-            "游戏座舱",
-            "生态",
-            "多屏互动",
-            "鸿蒙"
-          ],
-          "summary": "【事件概述】本文从3大维度拆解了如何选择沉浸式游戏座舱，对比了理想L8、荣威家越07和华为鸿蒙座舱。文章指出，沉浸式游戏座舱的核心不是堆屏幕，而是让全家人都能“陷”进去。理想L8凭借6K巨幕、9.3.6音响和四座零重力座椅成为家用天花板；荣威家越07以15万级价格提供了零重力座椅和母婴座舱；华为鸿蒙座舱则依靠一芯多屏和手机投屏赢在生态。文章强调，游戏座舱的体验取决于硬件（屏幕、音响、座椅）与软件（游戏生态、交互逻辑）的协同。这反映了座舱娱乐功能正从简单的视频播放向深度游戏体验演进，成为车企差异化竞争的新焦点，也推动了座舱SoC图形处理能力和游戏内容生态的发展。\n\n【体验价值】沉浸式游戏座舱的体验价值在于将车内空间转化为“第三生活空间”，满足用户在停车等待、充电等场景下的娱乐需求。高质量的音响和屏幕能提供沉浸式视听享受，零重力座椅则提升了长时间游戏的舒适性。华为鸿蒙的生态优势让用户能无缝访问手机游戏和应用，降低了内容获取门槛。这种体验增强了车辆的“可玩性”，提升了用户对车辆的情感依附和品牌忠诚度。\n\n【潜在槽点】游戏功能仅在P挡静止状态下可用，使用场景受限，且可能诱导用户在车内长时间停留，影响健康。游戏生态的丰富度取决于合作伙伴，初期可能内容不足。高性能游戏会大量消耗电量，对电动车续航造成影响。此外，游戏操作与车机交互逻辑的适配（如方向盘、踏板是否可用）需要精心设计，否则体验不佳。硬件成本也可能推高车价。",
-          "summary_en": "【Event Overview】This article analyzes how to choose an immersive gaming cockpit from three dimensions, comparing the Li Auto L8, Roewe Jiayue 07, and Huawei HarmonyOS cockpit. It argues that the core of a gaming cockpit is not stacking screens but engaging the whole family. The Li L8 is a home ceiling with a 6K screen, 9.3.6 audio, and four zero-gravity seats; the Roewe Jiayue 07 offers zero-gravity seats and a mother-infant cockpit at a 150k price point; Huawei's HarmonyOS cockpit wins on ecosystem with one-chip-multi-screen and phone projection. The article emphasizes that gaming experience depends on the synergy of hardware (screen, audio, seats) and software (game ecosystem, interaction logic). This reflects the evolution of cockpit entertainment from simple video playback to deep gaming experiences.\n\n【Experience Value】The value of an immersive gaming cockpit lies in transforming the car into a 'third living space', meeting entertainment needs during parking, waiting, or charging. High-quality audio and screens provide immersive audiovisual enjoyment, while zero-gravity seats enhance comfort during extended gaming. Huawei's ecosystem advantage allows seamless access to phone games and apps, lowering content acquisition barriers. This enhances the vehicle's 'playability', increasing emotional attachment and brand loyalty.\n\n【Potential Friction】Gaming is only available in Park, limiting usage scenarios and potentially encouraging prolonged in-car stays, affecting health. Game ecosystem richness depends on partners, with potential initial content shortages. High-performance games consume significant power, impacting EV range. Additionally, adapting game controls to car interaction logic (e.g., steering wheel, pedals) requires careful design to avoid poor experience. Hardware costs may also increase vehicle prices."
-        }
-      ],
-      "created_at": "2026-08-18 11:03:38"
     }
   ]
 }
