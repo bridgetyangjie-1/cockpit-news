@@ -1,6 +1,66 @@
 {
   "records": [
     {
+      "date": "2026-12-21",
+      "date_display": "12月21日",
+      "weekday": "周一",
+      "news_count": 3,
+      "news": [
+        {
+          "title": "小米HyperOS 1.20座舱升级：云游戏上车，智能座舱走向云端服务协同",
+          "url": "https://www.sohu.com/a/1117341503_128075",
+          "site_name": "Sohu",
+          "publish_date": "2026-12-20",
+          "tags": [
+            "小米",
+            "HyperOS",
+            "云游戏",
+            "OTA",
+            "边缘计算",
+            "服务协同",
+            "座舱生态"
+          ],
+          "summary": "【事件概述】小米HyperOS 1.20座舱升级引入腾讯云游戏、支付宝车载助手及汽水音乐天际屏歌词联动，标志着车机生态从本地应用向云端服务协同演进。该升级依托5G-A与边缘计算技术，将游戏渲染与计算负载转移至云端，降低对本地SoC的依赖，同时支付宝车载助手实现停车缴费等场景的无手机化操作，汽水音乐歌词与天际屏的联动则探索了多屏信息分发的沉浸式体验。这一系列动作表明小米正以“人车家”生态为底座，通过OTA持续扩展座舱服务边界，将车机从封闭系统推向开放的服务聚合平台。\n\n【体验价值】云游戏降低了本地硬件门槛，让中低配车型也能获得高质量娱乐体验；支付宝车载助手减少手机切换操作，提升缴费场景的连贯性；天际屏歌词联动则优化了驾驶时的视觉信息获取效率，减少视线偏移。\n\n【潜在槽点】云游戏对网络稳定性高度敏感，弱网环境下体验断崖式下降；第三方应用激增可能引发后台资源争抢与启动延迟；支付宝车载助手涉及支付授权与位置隐私，用户信任门槛较高。",
+          "summary_en": "【Event Overview】Xiaomi HyperOS 1.20 introduces Tencent cloud gaming, an Alipay in-car assistant, and lyric sync on the sky screen, marking a shift from local apps to cloud-service collaboration. Leveraging 5G-A and edge computing, rendering loads move to the cloud, reducing local SoC dependency. The Alipay assistant enables phone-free parking payments, while lyric sync explores multi-screen information distribution. This signals Xiaomi's push toward an open service aggregation platform via OTA.\n\n【Experience Value】Cloud gaming lowers hardware barriers for mid-to-low trims; the Alipay assistant reduces phone-switching friction in payment scenarios; lyric sync improves visual information access while driving.\n\n【Potential Friction】Cloud gaming is highly sensitive to network stability; surging third-party apps may cause background resource contention and launch delays; the Alipay assistant raises payment authorization and location privacy concerns."
+        },
+        {
+          "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析",
+          "url": "https://www.ithome.com/1/044/780.htm",
+          "site_name": "Ithome",
+          "publish_date": "2026-12-20",
+          "tags": [
+            "比亚迪",
+            "仰望",
+            "OTA",
+            "AI智能体",
+            "哨兵模式",
+            "语音交互",
+            "风险分析"
+          ],
+          "summary": "【事件概述】比亚迪仰望U8L三款车型推送全域OTA升级，核心新增覆盖多场景的AI超级智能体「迪迪虾」，并上线哨兵风险分析功能，同时优化车机通话与静谧性体验。「迪迪虾」作为AI智能体，试图从传统语音助手升级为具备场景理解与主动服务能力的交互入口，覆盖导航、车控、娱乐等多域指令。哨兵风险分析则对哨兵模式采集的视频数据进行智能研判，区分真实威胁与误报，降低用户回看筛查成本。此次OTA体现了比亚迪在高端车型上以AI智能体重构座舱交互逻辑、以数据智能优化安全服务体验的双线策略。\n\n【体验价值】AI智能体有望减少多轮指令的机械感，提升复杂场景下的自然交互效率；哨兵风险分析将被动录像转为主动预警，降低用户信息处理负担，增强驻车安全感。\n\n【潜在槽点】AI智能体“会聊天但办不准”是行业通病，执行可靠性存疑；哨兵风险分析涉及视频数据上传与算法研判，隐私合规与误判责任边界尚不清晰；OTA后功能入口层级可能增加学习成本。",
+          "summary_en": "【Event Overview】BYD's Yangwang U8L receives a full-domain OTA adding the AI agent 'Didi Xia' across multiple scenarios, plus sentinel risk analysis, with optimizations to in-car calls and NVH. 'Didi Xia' aims to evolve from a voice assistant into a proactive, context-aware interaction hub covering navigation, vehicle control, and entertainment. Sentinel risk analysis intelligently evaluates footage to distinguish real threats from false alarms. This OTA reflects BYD's dual strategy of AI-agent-driven interaction redesign and data-intelligence-enhanced safety services.\n\n【Experience Value】The AI agent may reduce mechanical multi-turn commands and improve natural interaction in complex scenarios; sentinel risk analysis shifts passive recording to proactive alerts, lowering information-processing burden.\n\n【Potential Friction】AI agents often chat well but execute poorly; sentinel analysis involves video upload and algorithmic judgment with unclear privacy and liability boundaries; new feature entry layers may increase learning cost."
+        },
+        {
+          "title": "小鹏汽车正式发布天玑AIOS 6.0系统 算力达750 Tops",
+          "url": "https://www.syai.cn/article/378416.html",
+          "site_name": "Syai",
+          "publish_date": "2026-12-20",
+          "tags": [
+            "小鹏",
+            "天玑AIOS",
+            "VLM",
+            "图灵芯片",
+            "多模态交互",
+            "AI座舱",
+            "OTA"
+          ],
+          "summary": "【事件概述】小鹏正式发布天玑AIOS 6.0系统，深度集成视觉语言模型（VLM），搭载自研图灵AI芯片，AI算力与CPU处理能力均实现20倍跃升，有效算力达750 TOPS，将率先搭载于2026款P7+与G7车型。该系统以VLM为核心交互引擎，试图让座舱从语音指令执行转向视觉-语言联合理解，例如通过摄像头感知乘员状态与环境信息，实现更主动的场景化服务。750 TOPS的算力配置为端侧多模态推理提供了硬件冗余，也意味着小鹏将座舱竞争焦点从“语音响应速度”推向“多模态理解深度”，是AI原生座舱的一次系统性架构升级。\n\n【体验价值】VLM集成使座舱具备视觉上下文理解能力，交互从“听指令”升级为“看懂场景”，有望减少显式指令依赖；高算力冗余为多模态并发与未来OTA留出空间，降低功能迭代的硬件天花板。\n\n【潜在槽点】750 TOPS的实际利用率与功耗散热平衡存疑；VLM端侧推理的时延与准确性在复杂光照、遮挡场景下待验证；多模态感知涉及车内摄像头数据，隐私告知与数据本地化策略需透明。",
+          "summary_en": "【Event Overview】XPeng launches Tianji AIOS 6.0, deeply integrating a vision-language model (VLM) on its self-developed Turing AI chip, with 20x gains in AI and CPU performance and 750 TOPS effective compute, debuting on 2026 P7+ and G7. VLM serves as the core interaction engine, shifting the cockpit from voice-command execution to vision-language joint understanding—perceiving occupant state and environment for proactive services. The compute headroom supports on-device multimodal inference and future OTA, marking a systemic upgrade toward an AI-native cockpit.\n\n【Experience Value】VLM enables visual context understanding, upgrading interaction from 'hearing commands' to 'seeing scenes' and reducing explicit instruction dependency; high compute headroom supports multimodal concurrency and future OTA.\n\n【Potential Friction】Actual utilization and power/thermal balance of 750 TOPS are questionable; VLM latency and accuracy under complex lighting and occlusion need validation; in-cabin camera data raises privacy disclosure and localization concerns."
+        }
+      ],
+      "created_at": "2026-12-21 16:42:54"
+    },
+    {
       "date": "2026-12-20",
       "date_display": "12月20日",
       "weekday": "周日",
@@ -4669,60 +4729,6 @@
         }
       ],
       "created_at": "2026-08-24 11:11:54"
-    },
-    {
-      "date": "2026-08-22",
-      "date_display": "08月22日",
-      "weekday": "周六",
-      "news_count": 3,
-      "news": [
-        {
-          "title": "特斯拉中国车机正式接入豆包大模型，采用豆包+DeepSeek双模型协同",
-          "url": "https://www.toast.com.cn/news/2026-08-20-特斯拉中国车机正式接入豆包大模型入华十余年首次深度集成第三方大模型",
-          "site_name": "Toast",
-          "publish_date": "2026-08-20",
-          "tags": [
-            "特斯拉",
-            "豆包大模型",
-            "DeepSeek",
-            "OTA",
-            "语音交互"
-          ],
-          "summary": "【事件概述】特斯拉中国车机系统通过2026.14.13版本OTA正式接入字节跳动旗下火山引擎的豆包大模型，覆盖Model 3/Y/S/X全系车型。此次升级采用“豆包+DeepSeek Chat”双模型协同架构：豆包大模型负责导航、车控等高频且对响应速度要求高的指令处理，而DeepSeek Chat则专注于闲聊、资讯查询等开放式对话场景。这是特斯拉入华十余年来首次深度集成第三方大模型，标志着其语音交互从封闭走向开放，也意味着特斯拉在华智能座舱战略的重大转向，旨在通过本土化AI能力提升用户体验。\n\n【体验价值】双模型分工明确，可显著提升语音交互的响应速度和准确性。高频指令由豆包快速处理，减少等待；闲聊场景由DeepSeek提供更丰富的知识储备和更自然的对话体验。这种“各司其职”的模式让用户既能高效完成操作，又能享受更智能的陪伴感，整体交互体验更流畅、更贴心。\n\n【潜在槽点】双模型切换可能带来交互逻辑的不一致，用户难以感知当前由哪个模型响应，可能产生困惑。此外，语音数据需上传至第三方云端处理，涉及用户隐私和数据安全问题，尤其在车内外对话被录音并传输的场景下，用户对数据使用的知情权和选择权需要明确保障。",
-          "summary_en": "【Event Overview】Tesla China's in-car system has officially integrated ByteDance's Doubao large model via OTA version 2026.14.13, covering all Model 3/Y/S/X. The upgrade adopts a 'Doubao + DeepSeek Chat' dual-model architecture: Doubao handles high-frequency commands like navigation and vehicle control, while DeepSeek Chat manages open-ended conversations and information queries. This marks Tesla's first deep integration of a third-party large model in China, signaling a strategic shift towards localized AI to enhance user experience.\n\n【Experience Value】The division of labor between the two models can significantly improve response speed and accuracy. High-frequency commands are processed quickly by Doubao, reducing wait times, while DeepSeek provides richer knowledge and more natural dialogue for casual chats. This 'each doing its job' model allows users to complete operations efficiently while enjoying more intelligent companionship, making the overall interaction smoother and more considerate.\n\n【Potential Friction】The switch between dual models may lead to inconsistent interaction logic, leaving users confused about which model is responding. Additionally, voice data must be uploaded to third-party clouds for processing, raising privacy and data security concerns. Users need clear information and control over how their in-car conversations are recorded and used."
-        },
-        {
-          "title": "小鹏第二代VLA蒸馏版下放Max老车主，分屏与CarPlay同步回归",
-          "url": "https://www.pageev.com/xinche/149281.html",
-          "site_name": "Pageev",
-          "publish_date": "2026-08-21",
-          "tags": [
-            "小鹏",
-            "天玑AIOS",
-            "VLA",
-            "OTA",
-            "CarPlay"
-          ],
-          "summary": "【事件概述】8月19日，小鹏汽车启动新一轮OTA内测，覆盖P7+与G6的Max版本，并同时适配双Orin-X和单颗图灵AI芯片两套硬件平台。此次更新的核心是将第二代VLA（Vision-Language-Action）蒸馏版正式推送给Max车型，使老车主也能体验到最新的端到端智驾能力。与此同时，天玑AIOS座舱系统恢复了分屏桌面功能，并同步上线了Apple CarPlay。这一举措不仅提升了智驾性能，还通过回归用户呼声较高的功能，优化了座舱交互体验，体现了小鹏在软件迭代上对老用户的关怀。\n\n【体验价值】VLA模型下放让老车主无需换车即可获得智驾能力升级，提升了产品生命周期价值。分屏桌面的回归增强了多任务处理效率，用户可同时查看导航和媒体信息。CarPlay的加入则为iPhone用户提供了熟悉的交互界面，降低了学习成本，实现了车机与手机生态的无缝衔接，整体提升了座舱的实用性和用户满意度。\n\n【潜在槽点】VLA蒸馏版在算力较弱的单芯片平台上的实际表现可能与双芯片存在差距，可能导致体验不一致。分屏功能与部分第三方应用可能存在适配问题，影响显示效果。CarPlay的回归虽好，但可能与小鹏自有的语音助手或地图服务产生功能重叠，造成交互冗余，用户需要在两套生态间做出选择。",
-          "summary_en": "【Event Overview】On August 19, XPeng initiated a new OTA beta test covering P7+ and G6 Max versions, adapting to both dual Orin-X and single Turing AI chip platforms. The core update is the rollout of the second-generation VLA (Vision-Language-Action) distilled version to Max models, bringing the latest end-to-end intelligent driving capabilities to existing owners. Concurrently, the Tianji AIOS cockpit system restored the split-screen desktop and introduced Apple CarPlay. This move not only enhances intelligent driving performance but also optimizes cockpit interaction by bringing back highly requested features, demonstrating XPeng's commitment to its existing user base.\n\n【Experience Value】The VLA model rollout allows old owners to upgrade their intelligent driving experience without changing cars, extending the product's lifecycle value. The return of split-screen enhances multitasking efficiency, allowing users to view navigation and media simultaneously. CarPlay provides a familiar interface for iPhone users, reducing the learning curve and enabling seamless integration between phone and car ecosystems, thereby improving overall practicality and user satisfaction.\n\n【Potential Friction】The performance of the distilled VLA on single-chip platforms with lower compute may differ from dual-chip versions, potentially leading to inconsistent experiences. Split-screen may have compatibility issues with some third-party apps, affecting display. While CarPlay's return is welcome, it may overlap with XPeng's own voice assistant or map services, creating interaction redundancy and forcing users to choose between two ecosystems."
-        },
-        {
-          "title": "方程豹钛7车机互联功能存在缺陷",
-          "url": "https://m.12365auto.com/zlts/20260818/1747735.shtml",
-          "site_name": "车质网",
-          "publish_date": "2026-08-18",
-          "tags": [
-            "方程豹",
-            "车机互联",
-            "质量缺陷",
-            "用户体验",
-            "售后"
-          ],
-          "summary": "【事件概述】车质网收到车主投诉，反映方程豹钛7车型的车机互联功能存在永久性功能缺失。车主指出，手车互联和车载影音作为车辆宣传的标配实用功能，在新车出厂时就存在系统设计缺陷，严重影响日常用车体验。车主多次往返4S店并致电客服，但厂家与4S店均未履行售后质保维修义务，互相推诿，未给出实质性处理方案。此事件暴露了部分车企在软件功能交付上“重宣传、轻验证”的问题，以及售后服务体系对软件类故障响应机制的缺失。\n\n【体验价值】此新闻虽为负面，但其体验价值在于警示行业：软件功能的稳定性和可用性是用户体验的基石。宣传中的亮点功能若无法正常使用，会严重损害品牌信任。此案例强调了车企在OTA和功能发布前需进行充分测试，并建立高效的软件问题反馈与解决渠道，确保用户为“智能”付出的溢价能获得相应的可靠体验。\n\n【潜在槽点】该事件的核心槽点在于车企的售后责任缺失。当软件功能出现缺陷时，用户往往陷入“举证难、维权难”的困境。厂家与4S店之间的推诿，反映出软件问题在传统售后体系中的权责不清。此外，若缺陷被定义为“永久性”，则意味着用户可能需要长期忍受功能缺失，而车企仅通过OTA推送不痛不痒的补丁，无法从根本上解决问题，这极大消耗了用户的耐心与信任。",
-          "summary_en": "【Event Overview】A car owner complaint on Chezhiwang reveals that the Fangchengbao Titan 7's car-connectivity features have permanent functional deficiencies. The owner states that hand-car connectivity and in-car audio/video, which are advertised as standard practical features, had system design flaws from the factory, severely impacting daily use. Despite multiple visits to the 4S store and calls to customer service, the manufacturer and dealer have not fulfilled their after-sales warranty obligations, shifting blame and failing to provide a substantive solution. This incident exposes the problem of 'heavy promotion, light verification' in software feature delivery by some car companies, and the lack of response mechanisms for software-related faults in after-sales service.\n\n【Experience Value】Although this news is negative, its experiential value lies in warning the industry: the stability and usability of software features are the cornerstone of user experience. If highlighted features fail to work, it severely damages brand trust. This case emphasizes the need for car companies to conduct thorough testing before OTA and feature releases, and to establish efficient channels for feedback and resolution of software issues, ensuring users receive reliable experiences for the premium they pay for 'intelligence'.\n\n【Potential Friction】The core friction in this case is the lack of after-sales responsibility. When software features fail, users often face difficulties in providing evidence and seeking recourse. The blame-shifting between the manufacturer and 4S stores reflects unclear responsibilities for software issues in the traditional after-sales system. Furthermore, if the defect is defined as 'permanent', it means users may have to endure the missing functionality long-term, while the company only pushes ineffective patches via OTA, failing to solve the root problem and greatly consuming user patience and trust."
-        }
-      ],
-      "created_at": "2026-08-22 11:01:52"
     }
   ]
 }
