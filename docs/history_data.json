@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-25",
+      "date_display": "12月25日",
+      "weekday": "周五",
+      "news_count": 5,
+      "news": [
+        {
+          "title": "支持中国主流手机品牌！腾势D9、腾势N9上线手车互联功能",
+          "url": "https://chejiahao.autohome.com.cn/info/21148975?isfrom=m",
+          "site_name": "Chejiahao",
+          "publish_date": "2026-12-22",
+          "tags": [
+            "腾势",
+            "手车互联",
+            "跨品牌协议",
+            "手机生态"
+          ],
+          "summary": "【事件概述】腾势D9与腾势N9正式上线手车互联功能，一次性打通华为、OPPO、真我、一加、vivo、iQOO、小米、红米、荣耀等主流手机品牌的生态壁垒。该功能基于多协议适配方案，覆盖国内绝大多数安卓手机用户群体，实现手机与车机之间的应用流转、导航同步、媒体续播等跨端协同能力。相比此前仅支持单一品牌或有限机型的互联方案，腾势此次以\"全品牌兼容\"为核心卖点，试图解决用户因手机品牌与车机生态不匹配而无法享受互联体验的痛点，标志着手车互联从\"生态绑定\"向\"协议开放\"的路线转变。\n\n【体验价值】对用户而言，手车互联的全品牌覆盖意味着无需因车机生态而被迫选择特定手机品牌，降低了生态锁定带来的决策成本。上车即连、导航与音乐无缝续接的体验，显著减少了驾驶场景下的重复操作，提升了多设备协同的流畅感与便利性。\n\n【潜在槽点】多品牌协议适配的稳定性与一致性难以保证，不同手机品牌的连接成功率、功能完整度可能存在差异；部分深度功能（如应用流转）或受限于手机厂商授权，实际体验可能打折扣；用户对\"全兼容\"的预期过高，易因个别机型适配不佳产生落差。",
+          "summary_en": "【Event Overview】Denza D9 and N9 have launched phone-to-vehicle connectivity supporting Huawei, OPPO, realme, OnePlus, vivo, iQOO, Xiaomi, Redmi, and Honor. The multi-protocol approach aims to eliminate ecosystem lock-in by enabling app handoff, navigation sync, and media continuation across brands, shifting the industry from single-brand binding toward open protocol compatibility.\n\n【Experience Value】Users no longer need to choose a phone brand to match their car's ecosystem. Seamless auto-connect and cross-device continuity reduce repetitive in-drive operations and enhance multi-device fluidity.\n\n【Potential Friction】Stability and feature parity across brands are hard to guarantee; deep features may be limited by phone vendor authorization; inflated \"full compatibility\" expectations risk user disappointment when specific models underperform."
+        },
+        {
+          "title": "座舱AI从\"听得懂\"走向\"办得成\"：IDC发布《智能座舱大模型能力评估，2026》",
+          "url": "https://www.idc.com/resource-center/blog/座舱ai从听得懂走向办得成：idc发布《智能/",
+          "site_name": "IDC",
+          "publish_date": "2026-12-22",
+          "tags": [
+            "IDC",
+            "座舱大模型",
+            "L3能力",
+            "意图执行"
+          ],
+          "summary": "【事件概述】IDC发布《智能座舱大模型能力评估，2026》研究报告，系统梳理中国智能座舱大模型的市场、技术与产品趋势。报告核心结论指出，座舱AI正从\"听得懂\"的语音识别阶段迈向\"办得成\"的任务执行阶段，初步具备L3级别的自主服务能力。评估体系覆盖多轮意图理解、上下文记忆、跨应用任务编排、车云协同推理等维度，对主流座舱大模型进行了分级评定。报告强调，大模型在座舱中的价值不再局限于对话交互，而是向主动服务、场景化决策、多模态融合方向演进，推动座舱从\"被动响应\"向\"主动理解与执行\"转型。\n\n【体验价值】L3级座舱AI意味着用户可以用自然语言下达复合指令（如\"找附近评分高的充电站并规划途经咖啡店的路线\"），系统自主拆解并执行，大幅降低驾驶中的操作层级与注意力分散，交互从\"点按\"进化为\"委托\"。\n\n【潜在槽点】\"办得成\"依赖跨应用权限与数据打通，实际落地受限于第三方服务开放程度；大模型推理延迟在弱网或端侧算力不足时可能影响体验；用户对AI自主执行的信任边界尚不清晰，误操作后的责任归属与纠错机制仍是难题。",
+          "summary_en": "【Event Overview】IDC released its 2026 Smart Cockpit LLM Capability Assessment, concluding that cockpit AI is shifting from voice recognition (\"understanding\") to task execution (\"getting things done\"), with preliminary L3 autonomous service capability. The framework evaluates multi-turn intent understanding, context memory, cross-app task orchestration, and cloud-edge collaborative reasoning, pushing cockpits from passive response toward proactive service.\n\n【Experience Value】L3-level AI lets users issue compound natural-language commands that the system decomposes and executes autonomously, reducing operation layers and driver distraction—interaction evolves from tapping to delegating.\n\n【Potential Friction】Execution depends on cross-app permissions and data integration limited by third-party openness; inference latency under weak networks or insufficient edge compute degrades experience; trust boundaries for autonomous AI actions and accountability for errors remain unresolved."
+        },
+        {
+          "title": "无麦K歌还能打游戏，2026年鸿蒙座舱合作车型娱乐体验盘点",
+          "url": "https://cj.sina.com.cn/articles/view/3660929192/da3558a8027020wg9",
+          "site_name": "Cj",
+          "publish_date": "2026-12-24",
+          "tags": [
+            "鸿蒙座舱",
+            "HarmonySpace",
+            "游戏空间",
+            "OTA娱乐"
+          ],
+          "summary": "【事件概述】2026年10月底，鸿蒙座舱HarmonySpace迎来OTA升级，适配车型新增\"游戏空间\"功能，支持下载安装车载游戏、连接多个游戏手柄，并可为不同手柄指定控制屏幕，实现多屏独立游戏体验。同时，鸿蒙座舱的无麦K歌功能持续迭代，无需外接麦克风即可通过车内音响与传感器实现K歌体验。此次盘点覆盖多款鸿蒙座舱合作车型，展示驻车场景下的娱乐生态布局：从听歌看视频到云游戏、本地游戏、K歌，座舱娱乐正从\"单向内容消费\"向\"多人互动娱乐\"演进，OTA持续解锁新玩法成为鸿蒙座舱娱乐体验的核心竞争力。\n\n【体验价值】游戏空间与多手柄分屏控制将座舱变为驻车时的多人娱乐终端，满足家庭出行、露营等场景的互动需求；无麦K歌降低使用门槛，无需额外硬件即可开唱，提升了娱乐功能的即时可用性与趣味性。\n\n【潜在槽点】车载游戏生态内容有限，下载安装流程与账号体系可能繁琐；多手柄连接与屏幕指定的配对逻辑对普通用户存在学习成本；驻车娱乐依赖电量与散热管理，长时间游戏可能触发降频或电量焦虑。",
+          "summary_en": "【Event Overview】HarmonySpace's October 2026 OTA added a \"Game Space\" supporting game downloads, multi-gamepad connection, and per-gamepad screen assignment for independent multi-screen play. Mic-free karaoke also iterates via in-car audio and sensors. The entertainment ecosystem evolves from one-way content consumption to multi-player interaction, with OTA unlocking new experiences as a core differentiator.\n\n【Experience Value】Game Space and multi-gamepad split-screen turn the cockpit into a multi-player entertainment terminal for family trips and camping; mic-free karaoke lowers the barrier to instant fun without extra hardware.\n\n【Potential Friction】In-car game content is limited and download/account flows may be cumbersome; gamepad pairing and screen assignment logic imposes learning cost; prolonged gaming raises power consumption and thermal throttling concerns."
+        },
+        {
+          "title": "2026款小鹏P7+和G7首发天玑AIOS 6.0 有效算力750Tops",
+          "url": "https://www.syai.cn/article/380082.html",
+          "site_name": "Syai",
+          "publish_date": "2026-12-20",
+          "tags": [
+            "小鹏",
+            "天玑AIOS",
+            "端侧大模型",
+            "主动服务"
+          ],
+          "summary": "【事件概述】2026款小鹏P7+与G7首发搭载天玑AIOS 6.0，座舱有效算力达750 TOPS，成为业内首个实现\"主动服务型座舱\"及\"端侧视觉语言大模型\"量产落地的操作系统。天玑AIOS 6.0的核心创新在于将视觉语言大模型部署至端侧，使座舱具备对车内环境、用户状态的多模态感知与理解能力，从而主动发起服务（如根据乘员状态调整空调、推荐内容等），而非等待用户指令。同时，系统强调\"主动服务\"逻辑，通过持续感知与意图预判，将交互从\"唤醒-指令-执行\"的被动模式转向\"感知-预判-服务\"的主动模式，标志着座舱OS从工具型向代理型演进。\n\n【体验价值】端侧视觉语言大模型使座舱能\"看见\"并理解车内场景，主动服务减少了用户显式操作，尤其在驾驶场景下降低了交互负担；750 TOPS算力保障了多模态并发与实时推理的流畅性，为复杂主动服务提供底层支撑。\n\n【潜在槽点】\"主动服务\"的触发逻辑若不够精准，易造成误判与打扰，用户对\"被服务\"的接受度因人而异；端侧视觉感知涉及车内摄像头持续运行，隐私顾虑与数据本地化处理透明度是关键挑战；高算力伴随高功耗与散热压力，长期稳定性待验证。",
+          "summary_en": "【Event Overview】XPeng P7+ and G7 debut Tianji AIOS 6.0 with 750 TOPS cockpit compute, claimed as the industry's first mass-produced \"proactive service cockpit\" and \"edge-side vision-language model.\" The VLM enables multi-modal perception of cabin environment and occupant state, shifting interaction from wake-command-execute to sense-predict-serve, evolving the cockpit OS from tool to agent.\n\n【Experience Value】Edge VLM lets the cockpit \"see\" and understand cabin context, reducing explicit user operations especially while driving; 750 TOPS ensures smooth multi-modal concurrency and real-time inference for complex proactive services.\n\n【Potential Friction】Imprecise proactive triggers risk misjudgment and annoyance; continuous in-cabin camera sensing raises privacy concerns and demands transparent local data handling; high compute brings power and thermal pressure with unproven long-term stability."
+        },
+        {
+          "title": "高德地图车机版9.5.0有哪些更新？2026年最新版功能与升级指南",
+          "url": "https://kuku.baidu.com/landing/tscp_doc/352d9b85b7a7b7ab2782f493f005d5fa",
+          "site_name": "Kuku",
+          "publish_date": "2026-12-23",
+          "tags": [
+            "高德地图",
+            "车机版",
+            "实景路口",
+            "64位架构"
+          ],
+          "summary": "【事件概述】高德地图车机版V9.5.0正式版发布，核心升级为新增\"实景路口大图\"功能，可在复杂路口还原真实道路场景进行引导，将导航从抽象地图示意升级为接近真实视觉的沉浸式指引。该版本采用纯64位架构，仅支持安卓5.0及以上系统的车机，32位车机无法安装，标志着车机导航软件向64位生态全面迁移。此外，2026年起车载软件开放政策落地，高德车机版在适配性、更新频率与功能深度上持续加码，实景路口大图结合AI导航能力（如车道级引导、动态路线规划），试图解决复杂路口走错、匝道识别困难等高频导航痛点，提升驾驶场景下的导航确定性与安全感。\n\n【体验价值】实景路口大图将真实道路视觉与导航指引融合，降低了复杂路口的认知负荷与走错风险，尤其对不熟悉路况的驾驶者友好；64位架构为后续更复杂的渲染与AI功能提供性能余量，导航体验更流畅。\n\n【潜在槽点】实景渲染对车机GPU与存储要求较高，低配车机可能出现卡顿或加载延迟；32位车机被排除在外，老车型用户无法享受升级，形成体验断层；实景大图的触发时机与屏幕占用若设计不当，可能遮挡其他关键导航信息，造成信息过载。",
+          "summary_en": "【Event Overview】Amap Auto V9.5.0 adds a \"real-scene intersection view\" that renders actual road scenes for guidance at complex junctions, upgrading navigation from abstract maps to immersive visual guidance. The pure 64-bit build requires Android 5.0+, excluding 32-bit head units. Combined with AI navigation (lane-level guidance, dynamic routing), it targets wrong-turn and ramp-recognition pain points.\n\n【Experience Value】Real-scene intersection views fuse actual road visuals with guidance, reducing cognitive load and wrong-turn risk at complex junctions; 64-bit architecture provides performance headroom for richer rendering and AI features.\n\n【Potential Friction】Real-scene rendering demands high GPU and storage, risking lag on low-spec head units; 32-bit vehicles are excluded, creating an experience gap; poorly timed or oversized real-scene views may obscure critical navigation info and cause information overload."
+        }
+      ],
+      "created_at": "2026-12-25 16:52:21"
+    },
+    {
       "date": "2026-12-21",
       "date_display": "12月21日",
       "weekday": "周一",
@@ -4692,43 +4771,6 @@
         }
       ],
       "created_at": "2026-08-26 11:13:46"
-    },
-    {
-      "date": "2026-08-24",
-      "date_display": "08月24日",
-      "weekday": "周一",
-      "news_count": 2,
-      "news": [
-        {
-          "title": "上汽奥迪E7X销量破万，quattro热爱版上市，OTA升级带来智能新体验",
-          "url": "https://www.sohu.com/a/1066183895_362225",
-          "site_name": "搜狐",
-          "publish_date": "2026-08-22",
-          "tags": [
-            "奥迪",
-            "Avatar",
-            "OTA",
-            "人机交互"
-          ],
-          "summary": "【事件概述】上汽奥迪E7X宣布销量破万，并推出quattro热爱版车型。在软件层面，奥迪E7X将于9月迎来首次OTA升级，此次更新聚焦人机交互优化。核心亮点包括：新增多款Avatar虚拟形象，增强互动趣味性；云端大模型持续迭代，提升语音识别准确率与响应速度。这表明传统豪华品牌正在加速软件定义汽车的转型步伐，通过OTA持续为已售车辆注入新功能，以提升用户体验和产品竞争力，而不仅仅是依赖硬件配置的堆砌。\n\n【体验价值】Avatar虚拟形象的引入为冰冷的机械交互增添了情感温度，使语音助手更具人格化特征，有助于建立用户与车辆的情感连接。云端大模型的迭代则直接提升了语音交互的效率和自然度，减少了因识别错误带来的挫败感。这种“软硬结合”的升级方式，让传统豪华品牌的座舱体验在保留质感的同时，也跟上了智能化浪潮。\n\n【潜在槽点】Avatar形象若设计不当，可能显得幼稚或与豪华品牌调性不符，引发用户反感。云端大模型依赖网络连接，在信号不佳的环境下可能导致语音响应延迟或功能降级。此外，OTA升级的推送策略和覆盖范围是否透明，以及升级后是否会出现新的交互逻辑变化导致用户需要重新适应，都是潜在槽点。",
-          "summary_en": "【Event Overview】SAIC Audi E7X announced sales exceeding 10,000 units and launched the quattro enthusiast edition. On the software front, the Audi E7X will receive its first OTA upgrade in September, focusing on human-machine interaction optimization. Key highlights include adding multiple Avatar virtual images to enhance interactive fun, and continuous iteration of the cloud large model to improve voice recognition accuracy and response speed. This indicates that traditional luxury brands are accelerating their software-defined vehicle transformation, using OTA to continuously inject new features into sold vehicles to enhance user experience and competitiveness. \n\n【Experience Value】The introduction of Avatar virtual images adds emotional warmth to cold mechanical interaction, making the voice assistant more personified and helping build an emotional connection between user and vehicle. The iteration of the cloud large model directly improves the efficiency and naturalness of voice interaction, reducing frustration from recognition errors. This 'software-hardware combined' upgrade approach allows traditional luxury brands to keep pace with the intelligence wave while retaining their sense of quality. \n\n【Potential Friction】If poorly designed, Avatar images may appear childish or inconsistent with the luxury brand's tone, potentially alienating users. Cloud large model reliance on network connectivity could lead to voice response delays or feature degradation in areas with poor signals. Additionally, the transparency of the OTA push strategy and coverage, and whether users will need to re-adapt to new interaction logic changes after the upgrade, are potential friction points."
-        },
-        {
-          "title": "2026款林肯冒险家：16.99万起，2.0T+8AT+27英寸大屏，豪华SUV性价比之选",
-          "url": "https://auto.sina.cn/2026-08-23/detail-iniphssu2509348.d.html?vt=4",
-          "site_name": "新浪汽车",
-          "publish_date": "2026-08-23",
-          "tags": [
-            "林肯",
-            "零层级交互",
-            "大屏",
-            "UI/UX"
-          ],
-          "summary": "【事件概述】2026款林肯冒险家正式上市，指导价23.78-29.88万元，终端优惠后入门价低至16.99万元。新车在智能座舱方面搭载了27英寸4K巨屏，并引入了“零层级交互系统”。该系统旨在摒弃传统车机复杂的菜单层级，通过卡片式布局和智能推荐，让用户在主界面即可完成大部分高频操作，减少操作步骤。这一设计理念体现了当前座舱交互从“功能堆砌”向“体验精简”的转变，尤其对于传统豪华品牌而言，是其在智能化浪潮中保持竞争力的关键尝试。\n\n【体验价值】“零层级交互”的核心价值在于降低认知负荷。27英寸4K巨屏提供了充足的信息展示空间，配合卡片式布局，用户无需在层层菜单中寻找功能，所有核心操作一目了然。这种设计对新手用户尤为友好，能显著缩短学习时间，提升驾驶过程中的操作安全性，让科技配置真正服务于“易用”而非“炫技”。\n\n【潜在槽点】“零层级”设计可能导致主界面信息过载，在驾驶时分散注意力。卡片式布局的灵活性若不足，可能无法满足用户的个性化需求。此外，27英寸巨屏的功耗和对系统流畅度的要求较高，若硬件优化不到位，可能出现卡顿或发热问题。传统豪华品牌在软件生态上的积累相对薄弱，其“零层级”系统的实际体验能否超越新势力，仍需市场检验。",
-          "summary_en": "【Event Overview】The 2026 Lincoln Corsair has officially launched with a guide price of 237,800-298,800 yuan, with an entry price as low as 169,900 yuan after terminal discounts. In terms of smart cockpit, the new car features a 27-inch 4K giant screen and introduces a 'zero-level interaction system'. This system aims to abandon the complex menu hierarchy of traditional infotainment systems, using card-based layouts and smart recommendations to allow users to complete most high-frequency operations on the main interface, reducing operational steps. This design philosophy reflects the current shift in cockpit interaction from 'feature stacking' to 'experience simplification'. \n\n【Experience Value】The core value of 'zero-level interaction' lies in reducing cognitive load. The 27-inch 4K giant screen provides ample space for information display, and with the card-based layout, users don't need to search through layers of menus; all core operations are clear at a glance. This design is particularly friendly to novice users, significantly shortening the learning curve and enhancing operational safety during driving, making technology serve 'ease of use' rather than 'showmanship'. \n\n【Potential Friction】The 'zero-level' design may lead to information overload on the main interface, distracting drivers. If the card-based layout lacks flexibility, it may fail to meet personalized user needs. Additionally, the 27-inch giant screen has high power consumption and system fluidity requirements; if hardware optimization is insufficient, lag or heating issues may occur. Traditional luxury brands have relatively weak software ecosystem accumulation, and whether the actual experience of their 'zero-level' system can surpass new forces remains to be tested by the market."
-        }
-      ],
-      "created_at": "2026-08-24 11:11:54"
     }
   ]
 }
